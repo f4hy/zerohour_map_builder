@@ -11,7 +11,7 @@ from zhmap.design import Canvas, box, ellipse, segment, step
 NAME = "[zulu] Frostbite Shelf"
 S = 4400
 ICE, FLOOR, SNOW, DEEP, TRACK, CLIFF = range(6)
-TEX = ["RocksMediumType1Snow2", "SnowType7b", "SnowType5", "SnowType6", "DirtMediumType14", "CliffMediumType8"]
+TEX = ["SnowType2", "SnowType7b", "SnowType5", "SnowType6", "DirtSnowType1", "CliffMediumType17bsnowy"]
 LOW, HIGH, EDGE = 48, 112, 480
 RAMPS = (-1550, -120, 1000)                       # position along the valley, for the south-west shelf
 
@@ -31,7 +31,7 @@ CRATES = at(-620, -230)                           # valley floor, below our midd
 
 
 def make():
-    c = Canvas(S, S, TEX, sym=2, seed=5, time=1, snow=True)
+    c = Canvas(S, S, TEX, sym=2, seed=5, time=2, snow=True)
     c.starts = [(430, 2800), (520, 1550), (1550, 520), (2800, 430)]
     quiet = c.quiet([(p,) for p in DOCKS + OIL + [CRATES]] + [(OIL[1], 330)])
     wx, wy = c.warp(26)
@@ -46,10 +46,12 @@ def make():
         return step(segment(x, y, (330, 330), (560, 560)) - 45, 30)
     z += c.all(spur, wx, wy) * (50 + 6 * rough)
     for k in range(2):
-        a, b = ts(*c.turn(c.X, c.Y, k))
+        a, b = ts(*c.turn(wx, wy, k))             # warped, so ramps are not ruler-straight
         for r in RAMPS:
             p = np.clip((-b - 140) / 420, 0, 1)
-            z = np.where((np.abs(a - r) < 95) & (b < -100) & (b > -640), LOW + (HIGH - LOW) * p, z)
+            flare = 95 + 45 * np.abs(2 * p - 1) ** 2      # wider at the top and the foot
+            w = step(np.abs(a - r) - flare, 28) * step(np.abs(b + 370) - 250, 60)
+            z += (LOW + (HIGH - LOW) * p - z) * w
     c.set_height(z, border=.25, rough=rough * 4)
 
     t, s = ts(wx + 5, wy + 5)
@@ -62,7 +64,9 @@ def make():
         x, y = c.turn(c.CX, c.CY, k)
         a, b = ts(x, y)
         for r in RAMPS:
-            cls[(np.abs(a - r) < 70 + 6 * patch) & (b < -120) & (b > -680)] = TRACK
+            u, v = c.turn(wx + 5, wy + 5, k)
+            u, v = ts(u, v)                       # worn track that frays out at both ends
+            cls[(ellipse(u, v, r, -390, 80, 400) < 18 * patch) & (patch > -1.6)] = TRACK
         for p in DOCKS + OIL[:3]:
             cls[np.hypot(x - p[0], y - p[1]) < 85 + 9 * patch] = TRACK
     steep = c.m.cliff_mask()
@@ -78,7 +82,7 @@ def make():
         c.place("CivilianBunker01", *at(r + 150, -570), 45)
     x, y = OIL[1]                                 # hamlet round the forward oil derrick
     c.village((x - 330, y - 330, x + 300, y + 300), ["Chalet", "Chalet", "BarnShed"], 7, lambda *_: c.rng.uniform(0, 360), 45, [(x, y, 75)])
-    trees = ["TreePine5snow", "TreePine3snow", "TreePineSnow", "TreeSpruceSnow", "TreePine5snow2", "TreeSpruce03Snow"]
+    trees = ["TreePine5snow", "TreePineSnow", "TreeSpruceSnow", "TreePine5snow2"]
     off_ramp = lambda x, y: all(not (abs(a - r) < 170 and -760 < b < 0) for k in (0, 1) for a, b in [ts(*c.turn(x, y, k))] for r in RAMPS)
     c.scatter(trees, 150, 10, on=TEX[1:4], ok=off_ramp)
     c.scatter(["RockClusterMediumSnow01", "RockClusterSmallSnow01", "RockClusterLargeSnow01"], 26, 2, on=TEX[1:4], ok=off_ramp)

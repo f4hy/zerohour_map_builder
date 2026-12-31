@@ -13,5 +13,5 @@
 1. Play round 2. Check: the opening caption, AI attack routes (these were reversed before),
    crate clusters being contested, tanks fitting between the turned buildings.
 2. Record feedback in `docs/maps.md`, edit the script, rebuild.
-3. As needed: bridges in the builder, 3-way texture blends, a diff
+3. As needed: bridges in the builder, a diff
    command, real textures in the renderer.

@@ -24,7 +24,7 @@ POND = (1180, 1180)
 
 
 def make():
-    c = Canvas(S, S, TEX, sym=4, seed=21, time=1)
+    c = Canvas(S, S, TEX, sym=4, seed=21, time=2)
     c.starts = [(520, 1180), (1180, 520)]
     quiet = c.quiet([(p,) for p in DOCKS + OIL])
     quiet = np.minimum(quiet, 1 - step(box(c.X, c.Y, *TOWN) - 40, 200))

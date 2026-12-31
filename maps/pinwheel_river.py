@@ -136,7 +136,9 @@ def terrain(m):
             t = np.clip(((WX - p[0]) * (q[0] - p[0]) + (WY - p[1]) * (q[1] - p[1])) / math.dist(p, q) ** 2, 0, 1)
             road |= np.hypot(WX - p[0] - t * (q[0] - p[0]), WY - p[1] - t * (q[1] - p[1])) < 34 + 7 * patch
     cls[road] = PATH
-    cls[(channel < 75) | ((ford < 40) & (channel < 170))] = SHORE
+    # sandy ford approaches: rounded, ragged tongues instead of rectangles
+    reach = 75 + 165 * np.exp(-((ford + 150) / 105) ** 2) + 26 * patch
+    cls[channel < np.maximum(reach, 75)] = SHORE
     cls[(channel < 5) & (ford > 40)] = BED
     for x, y in [d for d, _ in DOCKS] + OIL + [GUNS]:
         cls[both(lambda a, b: (np.hypot(a - x, b - y) < 85 + 9 * patch) * 1., X, Y) > 0] = PATH

@@ -1,6 +1,6 @@
 """Meridian City - 4v4, 5600 x 3400, west (1-4) against east (5-8).
 
-Urban, evening. Plenty of money but little room: a concrete canal cuts the city in
+Urban. Plenty of money but little room: a concrete canal cuts the city in
 half and only three wide bridges cross it, with a hospital on the middle one. Every
 city block has a dock, oil or crates among its buildings.
 """
@@ -25,7 +25,7 @@ MOUNDS = [(900, 1130, 60, 110, 25), (900, 2270, 60, 110, -25)]
 
 
 def make():
-    c = Canvas(W, H, TEX, sym=2, seed=33, time=3)
+    c = Canvas(W, H, TEX, sym=2, seed=33, time=2)
     c.starts = [(480, 900), (480, 2500), (1400, 760), (1400, 2640)]
     city = lambda x, y: box(x, y, 1900, -999, W - 1900, H + 999)
     quiet = np.minimum(c.quiet([(p,) for p in DOCKS + OIL]), 1 - step(city(c.X, c.Y), 200))
@@ -86,9 +86,10 @@ def make():
         c.village((2010, y0, 2475, y1), kinds, 13, lean, 48, avoid)
     for y0, y1 in ((830, 1420), (1980, 2570)):
         c.village((2560, y0, 2680, y1), ["WaterfrontWherehouse01", "WaterfrontWherehouse02"], 4, lambda *_: c.rng.normal(0, 9), 70)
+    # parked at the kerb, clear of the road
     cars = ["CarSedan01", "CarCompact", "CarSUV01", "CarTaxiCab01", "CarLuxury01"]
-    for i, (x0, y0, d) in enumerate(((1200, 607, 180), (1700, 633, 0), (2200, 607, 180), (1300, 1687, 180), (2300, 1713, 0), (1973, 900, 90),
-                                     (1947, 2050, 270), (2533, 1400, 90), (2507, 2480, 270), (1500, 2767, 180), (2250, 2793, 0))):
+    for i, (x0, y0, d) in enumerate(((1200, 568, 176), (1650, 566, 2), (2210, 567, 181), (1310, 1648, 183), (2300, 1646, 0),
+                                     (1909, 900, 92), (1908, 2050, 268), (1500, 2728, 178), (1590, 2726, 184), (2250, 2728, 1))):
         c.place(cars[i % len(cars)], x0, y0, d, "team")
     for a in AVENUES:
         for x0 in range(1100, 2700, 200): c.place("StreetLight03", x0, a + 52, 270, "team")

@@ -6,10 +6,10 @@ All are 4v4 by [zulu] Modus and exactly symmetric.
 
 | Map | Theme | Size | Layout | $/player | Docks | Oil | Front | Openness | Garrisons |
 |---|---|---|---|---|---|---|---|---|---|
-| [zulu] Frostbite Shelf | snow | 4400x4400 | two high shelves over a diagonal frozen valley | 42,188 (low) | 10 | 8 | 500 | tight | 20 |
+| [zulu] Frostbite Shelf | snow | 4400x4400 | two high shelves over a diagonal frozen valley | 42,188 (low) | 10 | 8 | 520 | tight | 20 |
 | [zulu] Lantern Crossing | Chinese town | 4200x4200 | two players per corner around a central town | 60,000 (medium) | 16 | 8 | 2,310 | open edges, dense middle | 64 |
 | [zulu] Pinwheel River | temperate river | 4800x4000 | S-shaped river, five ways across | 67,500 (medium) | 16 | 8 | 1,660 | medium | 4 |
-| [zulu] Meridian City | urban, evening | 5600x3400 | west v east over a canal with three bridges | 82,500 (high) | 20 | 8 | 1,180 | street fighting | 130 |
+| [zulu] Meridian City | urban | 5600x3400 | west v east over a canal with three bridges | 82,500 (high) | 20 | 8 | 1,180 | street fighting | 130 |
 | [zulu] Sirocco Basin | desert | 4800x4400 | facing arcs over open dunes | 95,625 (highest) | 24 | 10 | 2,900 | very open | 50 |
 
 Front is the narrowest total width between the teams. The 4v4 reference maps run
@@ -42,11 +42,20 @@ Each village holds a dock, an oil and six crates, halfway between the teams.
 - Allies always start together: the game spaces enemies as far apart as it can, then groups
   each team. Cross-spawn layouts do not work. `zhmap info` lists the splits it can pick.
 - Bridges and main crossings: 360 or wider.
+- Light: use afternoon (`time=2`). Morning turns snow into sand, evening is too dark to read.
+- No ruler-straight shapes: warp ramps, fords and worn ground. Park cars at the kerb.
 - Names start with `[zulu]`, and a caption credits [zulu] Modus at the start.
 
 `zhmap validate` checks the crate, building and team-split rules.
 
 ## Feedback log
+- **Developer playtest of the first versions** (15 headless 8-AI games, in-game screenshots).
+  Good: every expected route, dock and tech building was used on all five maps. Fixed: morning
+  and evening light, sawtooth diagonal texture edges (a blending bug, all maps), hard edges where
+  three textures meet, boxy ramps and fords, cars in the road, `graph()` leaking through
+  diagonal walls. Open: north won 3 of 3 on Pinwheel and east 3 of 3 on Lantern. Both maps are
+  exactly symmetric, so rerun with sides swapped. Faint seams between Meridian road pieces.
+  Harmless and left alone: empty sealed ridge tops.
 - **Round 1, all five maps:** lone crates, buildings in grids, nothing to fight for in the
   towns, narrow bridges on Meridian, no hospital, cross-spawn on Lantern impossible. All
   addressed above. AI attack routes also ran the wrong way round and were fixed.

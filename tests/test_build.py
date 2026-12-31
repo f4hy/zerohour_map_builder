@@ -97,6 +97,32 @@ def test_ai_routes(path):
         assert d[-1] < 45 and d[0] > d[-1]
 
 
+def test_painted_diagonal():
+    """A 45-degree edge needs long-diagonal blends on its inner steps, or it renders as a sawtooth."""
+    m = build.new_map(20, 20, 5, ["SnowType5", "DirtSnowType1"])
+    y, x = np.mgrid[:m.h, :m.w]
+    build.paint(m, (x > y).astype(int))
+    info = [(0,) * 8] + m.blends
+    step = [info[m.blend[i, i]] for i in range(5, 20)]
+    assert all(f[1:7] == build.blend_flags(0, 1, 1, 0, {}) and f[6] for f in step)
+
+
+@pytest.mark.parametrize("path", REFS[:4] + sorted((ROOT / "maps").glob("*.py")), ids=lambda p: p.stem)
+def test_two_blend_layers_share_a_diagonal(path):
+    m = load(path) if path.suffix == ".py" else ZHMap.load(path)
+    info = [(0,) * 8] + m.blends
+    flip = lambda f: bool(f[5] & 2 or f[3] and not f[5] & 1 or f[4] and f[5] & 1)
+    both = [(info[a], info[b]) for a, b in zip(m.blend[m.blend2 > 0], m.blend2[m.blend2 > 0])]
+    assert both and np.mean([flip(a) == flip(b) for a, b in both]) > (.999 if path.suffix == ".py" else .9)
+
+
+def test_diagonal_wall_blocks():
+    from zhmap.analyze import graph
+    from scipy.sparse import csgraph
+    ok = ~np.eye(6, dtype=bool)
+    assert csgraph.connected_components(graph(ok), directed=False)[1].reshape(6, 6)[0, 5] != csgraph.connected_components(graph(ok), directed=False)[1].reshape(6, 6)[5, 0]
+
+
 def test_credit(tmp_path):
     path = ROOT / "maps/pinwheel_river.py"
     f = build.export(load(path), tmp_path, "[zulu] Test")

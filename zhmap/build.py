@@ -111,18 +111,29 @@ def paint(m, cls):
     m.tile = tile_index(m, cls).astype("<i2")
     m.blend, m.blend2 = np.zeros(cls.shape, "<i2"), np.zeros(cls.shape, "<i2")
     ids = {}
-    done = np.zeros(cls.shape, int)
-    for k in range(n - 1, 0, -1):             # strongest neighbour gets the blend slot
-        s, sides, total = _around(cls == k)
-        over = tile_index(m, np.full(cls.shape, k))
-        for y, x in zip(*np.nonzero((cls < k) & (total > 0) & (done == 0))):
-            up, dn, rt, lf = s[1, 0][y, x], s[-1, 0][y, x], s[0, 1][y, x], s[0, -1][y, x]
-            flags = blend_flags(up, dn, rt, lf, {d: s[d][y, x] for d in ((-1, -1), (1, -1), (-1, 1), (1, 1))})
-            key = (int(over[y, x]), *flags, -1)
-            if key not in ids:
-                ids[key] = len(ids) + 1
-            m.blend[y, x] = ids[key]
-            done[y, x] = 1
+    slot = lambda key: ids.setdefault(key, len(ids) + 1)
+    near = [_around(cls == k) for k in range(n)]
+    tiles = [tile_index(m, np.full(cls.shape, k)) for k in range(n)]
+    above = np.array([(cls < k) & (near[k][2] > 0) for k in range(n)])
+    for y, x in zip(*np.nonzero(above.any(0))):
+        layers = []                           # up to two higher neighbours, strongest last (drawn on top)
+        for k in np.nonzero(above[:, y, x])[0][-2:]:
+            s = {d: int(v[y, x]) for d, v in near[k][0].items()}   # ints: numpy bools do not add up
+            layers.append((int(tiles[k][y, x]), blend_flags(s[1, 0], s[-1, 0], s[0, 1], s[0, -1], s)))
+        # Both layers of a cell must split along the same diagonal (blendSpecificTiles)
+        diagonal = lambda f: f[2] or f[3]
+        flip = lambda f: bool(f[2] and not f[4] or f[3] and f[4])
+        force = lambda f: (*f[:4], f[4] | 2, f[5])
+        if len(layers) == 2:
+            (t1, f1), (t2, f2) = layers
+            if diagonal(f1) and diagonal(f2) and flip(f1) != flip(f2):
+                layers = layers[1:]
+            elif flip(f1) and not diagonal(f2):
+                layers[1] = t2, force(f2)
+            elif flip(f2) and not diagonal(f1):
+                layers[0] = t1, force(f1)
+        for grid_, (t, f) in zip((m.blend, m.blend2), layers):
+            grid_[y, x] = slot((t, *f, -1))
     m.blends = list(ids)
     return cls
 

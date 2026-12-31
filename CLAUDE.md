@@ -37,6 +37,9 @@ These use the site as a logged-out visitor; the API itself needs a key.
 - Water is a trigger area with a whole-number z; ground below it is impassable. Use 4 points.
 - `new_map` arrays are cells + 1, so `a[::-1, ::-1]` is an exact 180-degree turn for heights.
   Cell data turns on `a[:-1, :-1]`.
+- Diagonal texture edges need long-diagonal blends, and cells touching two higher textures use
+  `blend2`; both layers must split along the same diagonal. `build.paint` handles this.
+- Units step diagonally only if one of the two side cells is open (`analyze.graph`).
 - Texture order in `new_map` is blend priority: later textures blend over earlier ones.
 - Teams are always players 1-4 v 5-8. Pass `--halves` to `info`, `render`, `validate` for our maps;
   without it teams are guessed.

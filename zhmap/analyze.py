@@ -107,6 +107,8 @@ def graph(ok):
         a = (slice(0, h - dy), slice(max(0, -dx), w - max(0, dx)))
         b = (slice(dy, h), slice(max(0, dx), w - max(0, -dx)))
         g = ok[a] & ok[b]
+        if dy and dx:      # a diagonal step needs one of its side cells open (examineNeighboringCells)
+            g &= ok[a[0], b[1]] | ok[b[0], a[1]]
         I.append(idx[a][g]); J.append(idx[b][g]); D.append(np.full(g.sum(), d * CELL))
     I, J, D = map(np.concatenate, (I, J, D))
     return sparse.csr_matrix((D, (I, J)), shape=(h * w, h * w))
