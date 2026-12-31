@@ -4,11 +4,46 @@ import math
 
 import numpy as np
 
-from .analyze import SUPPLY, TECH, analyze, cell_of, fields, passable, snap
+from .analyze import SUPPLY, TECH, analyze, buildings, cell_of, fields, passable, snap
 from .build import KNOWN
 
 
-def validate(m):
+def _overlap(p, q):
+    """Separating-axis test for two (object, half length, half width) boxes, 3 units of slack."""
+    def corners(o, a, b):
+        c, s = math.cos(o.angle), math.sin(o.angle)
+        return np.array([(o.x + u * a * c - v * b * s, o.y + u * a * s + v * b * c) for u, v in ((-1, -1), (1, -1), (1, 1), (-1, 1))])
+    P, Q = corners(*p), corners(*q)
+    for o in (p[0], q[0]):
+        for t in (o.angle, o.angle + math.pi / 2):
+            ax = np.array([math.cos(t), math.sin(t)])
+            a, b = P @ ax, Q @ ax
+            if a.max() - 3 < b.min() or b.max() - 3 < a.min():
+                return False
+    return True
+
+
+def _buildings(m, starts):
+    out, bs = [], buildings(m)
+    for i, p in enumerate(bs):
+        o, a, b = p
+        for q in bs[i + 1:]:
+            if o.name in SUPPLY and q[0].name in SUPPLY:   # often stacked on purpose
+                continue
+            if math.hypot(o.x - q[0].x, o.y - q[0].y) < math.hypot(a, b) + math.hypot(*q[1:]) and _overlap(p, q):
+                out.append(f"{o.name} and {q[0].name} overlap at {o.x:.0f},{o.y:.0f}")
+        r0, c0 = cell_of(m, o.x - min(a, b), o.y - min(a, b))
+        r1, c1 = cell_of(m, o.x + min(a, b), o.y + min(a, b))
+        h = m.height[max(r0, 0):r1 + 2, max(c0, 0):c1 + 2].astype(int)
+        if h.size and h.max() - h.min() > 16:
+            out.append(f"{o.name} at {o.x:.0f},{o.y:.0f} stands on a slope")
+        for n, s in starts.items():
+            if math.dist(s, (o.x, o.y)) < 200 + max(a, b):
+                out.append(f"{o.name} is within 200 of player {n}'s start")
+    return out[:6] + ([f"...{len(out) - 6} more building warnings"] if len(out) > 6 else [])
+
+
+def validate(m, teams=None):
     err, warn = [], []
     n = m.w * m.h
     if not (0 < m.w <= 8192 and 0 < m.h <= 8192 and n <= 4096 ** 2):
@@ -44,6 +79,7 @@ def validate(m):
     missing = int((m.cliff_mask() & ~m.stored_cliffs()).sum())
     if missing > 200:
         warn.append(f"{missing} steep cells are not flagged as cliffs (call pack_cliffs)")
+    warn += _buildings(m, starts)
     ok = passable(m)
     f = fields(m, ok, starts.values())
     for (p, (x, y)), d in zip(starts.items(), f):
@@ -59,7 +95,7 @@ def validate(m):
             c = snap(ok, *cell_of(m, o.x, o.y), radius=8)
             if c is None or not np.isfinite(f[:, c[0], c[1]]).all():
                 warn.append(f"{at} cannot be reached by ground from every start")
-    r = analyze(m)
+    r = analyze(m, teams)
     if not np.isfinite(r["dist"]).all():
         warn.append("some starts are not connected by ground")
     d1 = [p["first_dock"] for p in r["players"]]

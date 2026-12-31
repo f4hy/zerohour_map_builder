@@ -1,0 +1,6910 @@
+{
+"300MeterShroudClearObject": {
+"shape": "SPHERE",
+"major": 10.0,
+"structure": false
+},
+"55GallonDrum": {
+"structure": false
+},
+"AFG_AmericaVehicleChinook": {
+"structure": false
+},
+"AGenericSound": {
+"structure": false
+},
+"AirF_AmericaAirfield": {
+"structure": false
+},
+"AirF_AmericaBarracks": {
+"shape": "BOX",
+"major": 55.0,
+"minor": 45.0,
+"height": 20.0,
+"structure": true
+},
+"AirF_AmericaCommandCenter": {
+"shape": "BOX",
+"major": 60.0,
+"minor": 70.0,
+"height": 49.0,
+"structure": true
+},
+"AirF_AmericaInfantryColonelBurton": {
+"structure": false
+},
+"AirF_AmericaInfantryMissileDefender": {
+"structure": false
+},
+"AirF_AmericaInfantryPathfinder": {
+"structure": false
+},
+"AirF_AmericaInfantryRanger": {
+"structure": false
+},
+"AirF_AmericaJetA10Thunderbolt": {
+"structure": false
+},
+"AirF_AmericaJetAurora": {
+"structure": false
+},
+"AirF_AmericaJetB3": {
+"structure": false
+},
+"AirF_AmericaJetCargoPlane": {
+"shape": "BOX",
+"major": 40.0,
+"minor": 10.0,
+"height": 10.0,
+"structure": false
+},
+"AirF_AmericaJetRaptor": {
+"structure": false
+},
+"AirF_AmericaJetStealthFighter": {
+"structure": false
+},
+"AirF_AmericaPatriotBattery": {
+"structure": false
+},
+"AirF_AmericaPowerPlant": {
+"shape": "BOX",
+"major": 22.0,
+"minor": 30.0,
+"height": 46.0,
+"structure": true
+},
+"AirF_AmericaStrategyCenter": {
+"shape": "BOX",
+"major": 62.0,
+"minor": 44.0,
+"height": 24.0,
+"structure": true
+},
+"AirF_AmericaSupplyCenter": {
+"structure": false
+},
+"AirF_AmericaTankAvenger": {
+"structure": false
+},
+"AirF_AmericaVehicleChinook": {
+"structure": false
+},
+"AirF_AmericaVehicleComanche": {
+"structure": false
+},
+"AirF_AmericaVehicleDozer": {
+"shape": "BOX",
+"major": 15.0,
+"minor": 10.0,
+"height": 15.0,
+"structure": false
+},
+"AirF_AmericaVehicleHumvee": {
+"structure": false
+},
+"AirF_AmericaVehicleTomahawk": {
+"structure": false
+},
+"AirF_AmericaWarFactory": {
+"structure": false
+},
+"AircraftCessna": {
+"shape": "BOX",
+"major": 20.0,
+"minor": 4.0,
+"height": 7.0,
+"structure": false
+},
+"AircraftCropDuster": {
+"shape": "BOX",
+"major": 16.0,
+"minor": 4.0,
+"height": 7.0,
+"structure": false
+},
+"AirfieldHanger01": {
+"garrison": true,
+"shape": "BOX",
+"major": 53.0,
+"minor": 79.0,
+"height": 50.0,
+"structure": true
+},
+"AirfieldHanger02": {
+"garrison": true,
+"shape": "BOX",
+"major": 76.0,
+"minor": 115.0,
+"height": 30.0,
+"structure": true
+},
+"Amb_BattleSweetener": {
+"structure": false
+},
+"Amb_DesertFarmAmbience": {
+"structure": false
+},
+"Amb_DesertFarmCow": {
+"structure": false
+},
+"Amb_DesertFarmGoat": {
+"structure": false
+},
+"Amb_DesertFarmRooster": {
+"structure": false
+},
+"Amb_DesertFarmSheep": {
+"structure": false
+},
+"Amb_DesertMarketBell": {
+"structure": false
+},
+"Amb_DesertMarketCarHorn": {
+"structure": false
+},
+"Amb_DesertMarketDog": {
+"structure": false
+},
+"Amb_DesertMarketDog2": {
+"structure": false
+},
+"Amb_DesertMarketGoat": {
+"structure": false
+},
+"Amb_DesertMarketMoped": {
+"structure": false
+},
+"Amb_DesertMarketWallaLoop": {
+"structure": false
+},
+"Amb_DesertMarketWallaLoop2": {
+"structure": false
+},
+"Amb_DesertMarketWallaLoop3": {
+"structure": false
+},
+"Amb_DesertMarketWallaMusicLoop": {
+"structure": false
+},
+"Amb_DesertMarketWallaWomenLoop": {
+"structure": false
+},
+"Amb_DesertNatureDayBirds": {
+"structure": false
+},
+"Amb_DesertNatureDayBirds2": {
+"structure": false
+},
+"Amb_DesertNatureDayInsects": {
+"structure": false
+},
+"Amb_DesertNatureDayInsects2": {
+"structure": false
+},
+"Amb_DesertNatureDayInsects3": {
+"structure": false
+},
+"Amb_DesertNatureNightInsectLoop": {
+"structure": false
+},
+"Amb_DesertNatureWindNight": {
+"structure": false
+},
+"Amb_DesertNatureWindThickLoop": {
+"structure": false
+},
+"Amb_DesertNatureWindThinLoop": {
+"structure": false
+},
+"Amb_DesertNatureWindTreesLoop": {
+"structure": false
+},
+"Amb_DesertVillageDayBirds": {
+"structure": false
+},
+"Amb_DesertVillageDayBirds2": {
+"structure": false
+},
+"Amb_DesertVillageDayDog": {
+"structure": false
+},
+"Amb_DesertVillageDayDog2": {
+"structure": false
+},
+"Amb_DesertVillageDayMoped": {
+"structure": false
+},
+"Amb_DesertVillageDayRooster": {
+"structure": false
+},
+"Amb_DesertVillageDayWallaLoop": {
+"structure": false
+},
+"Amb_DesertVillageDayWallaLoop2": {
+"structure": false
+},
+"Amb_DesertVillageKids": {
+"structure": false
+},
+"Amb_DesertVillageKids2": {
+"structure": false
+},
+"Amb_DesertVillageMilitary": {
+"structure": false
+},
+"Amb_DesertVillageNightCat": {
+"structure": false
+},
+"Amb_DesertVillageNightDog": {
+"structure": false
+},
+"Amb_DesertVillageNightDog2": {
+"structure": false
+},
+"Amb_DesertVillageNightDrummerLoop": {
+"structure": false
+},
+"Amb_DesertVillageNightInsect": {
+"structure": false
+},
+"Amb_DesertVillageNightInsect2": {
+"structure": false
+},
+"Amb_DesertVillageNightMenLoop": {
+"structure": false
+},
+"Amb_DesertVillageNightTrash": {
+"structure": false
+},
+"Amb_JungleDayDenseAmbientBirds": {
+"structure": false
+},
+"Amb_JungleDayDenseAmbientLoop": {
+"structure": false
+},
+"Amb_JungleDayDenseAmbientLoop2": {
+"structure": false
+},
+"Amb_JungleDaySparseAmbientAnimal": {
+"structure": false
+},
+"Amb_JungleDaySparseAmbientLoop": {
+"structure": false
+},
+"Amb_JungleNightAmbientLoop": {
+"structure": false
+},
+"Amb_JungleNightAmbientLoop2": {
+"structure": false
+},
+"Amb_MountainBirds": {
+"structure": false
+},
+"Amb_MountainBirds2": {
+"structure": false
+},
+"Amb_MountainNatureAmbientLoop": {
+"structure": false
+},
+"Amb_TemperateForestBirds": {
+"structure": false
+},
+"Amb_TemperateForestBirdsLoop": {
+"structure": false
+},
+"Amb_TemperateForestTrees": {
+"structure": false
+},
+"Amb_TemperateForestTreesLoop": {
+"structure": false
+},
+"Amb_TemperateMarshAmbientLoop": {
+"structure": false
+},
+"Amb_TemperateMeadowAmbientLoop": {
+"structure": false
+},
+"Amb_TemperateMeadowBirds": {
+"structure": false
+},
+"Amb_TemperateMeadowBirdsLoop": {
+"structure": false
+},
+"Amb_TemperateMeadowBirdsLoop2": {
+"structure": false
+},
+"Amb_TemperateNightOwl": {
+"structure": false
+},
+"Amb_TemperateTownDayAmbientLoop": {
+"structure": false
+},
+"Amb_TemperateTownDayPig": {
+"structure": false
+},
+"Amb_TemperateTownDayPigDog": {
+"structure": false
+},
+"Amb_UrbanBusStationAmbientLoop": {
+"structure": false
+},
+"Amb_UrbanBusStationBuses": {
+"structure": false
+},
+"Amb_UrbanBusStationPAVoice": {
+"structure": false
+},
+"Amb_UrbanCemetaryBell": {
+"structure": false
+},
+"Amb_UrbanCemetaryDigging": {
+"structure": false
+},
+"Amb_UrbanChinaCourtyardBirds": {
+"structure": false
+},
+"Amb_UrbanChinaCourtyardLoop": {
+"structure": false
+},
+"Amb_UrbanChinaCourtyardWallaLoop": {
+"structure": false
+},
+"Amb_UrbanCityAmbientLoop": {
+"structure": false
+},
+"Amb_UrbanCityAmbientLoop2": {
+"structure": false
+},
+"Amb_UrbanDocksAmbientLoop": {
+"structure": false
+},
+"Amb_UrbanDocksBirds": {
+"structure": false
+},
+"Amb_UrbanDocksBouy": {
+"structure": false
+},
+"Amb_UrbanDocksFoghorn": {
+"structure": false
+},
+"Amb_UrbanDocksMachineryLoop": {
+"structure": false
+},
+"Amb_UrbanIndustrialYardAmbientLoop": {
+"structure": false
+},
+"Amb_UrbanIndustrialYardPileDriver": {
+"structure": false
+},
+"Amb_UrbanNightChinaBikeBell": {
+"structure": false
+},
+"Amb_UrbanNightChinaClub2": {
+"structure": false
+},
+"Amb_UrbanParkAmbientLoop": {
+"structure": false
+},
+"Amb_UrbanParkBirds": {
+"structure": false
+},
+"Amb_UrbanParkChimes": {
+"structure": false
+},
+"Amb_UrbanParkDucks": {
+"structure": false
+},
+"Amb_UrbanPoliceSiren": {
+"structure": false
+},
+"Amb_UrbanSwimmingPoolAmbientLoop": {
+"structure": false
+},
+"Amb_UrbanSwimmingPoolDiver": {
+"structure": false
+},
+"Amb_UrbanTrainStationAmbientLoop": {
+"structure": false
+},
+"Amb_UrbanTrainStationAmbientLoop2": {
+"structure": false
+},
+"Amb_WaterLakeAmbientLoop": {
+"structure": false
+},
+"Amb_WaterLakeLapping": {
+"structure": false
+},
+"Amb_WaterLakeLappingLoop": {
+"structure": false
+},
+"Amb_WaterOceanWaves": {
+"structure": false
+},
+"Amb_WaterRiverLoop": {
+"structure": false
+},
+"Amb_WaterStreamLoop": {
+"structure": false
+},
+"Amb_WinterNatureCrows": {
+"structure": false
+},
+"Amb_WinterNatureCrows2": {
+"structure": false
+},
+"Amb_WinterNatureNightWolves": {
+"structure": false
+},
+"Amb_WinterNatureWind": {
+"structure": false
+},
+"Amb_WinterNatureWindCold": {
+"structure": false
+},
+"Amb_WinterNatureWindLoop": {
+"structure": false
+},
+"Amb_WinterNatureWoodpecker": {
+"structure": false
+},
+"AmbientArabMarket1": {
+"structure": false
+},
+"AmbientArabMarket2": {
+"structure": false
+},
+"AmbientArabMarket3": {
+"structure": false
+},
+"AmbientCrowdAngryArabs1": {
+"structure": false
+},
+"AmbientDogBarking": {
+"structure": false
+},
+"AmbientGLABase": {
+"structure": false
+},
+"AmbientMarsh": {
+"structure": false
+},
+"AmbientMeadow": {
+"structure": false
+},
+"AmbientNightOwl": {
+"structure": false
+},
+"AmbientRiver": {
+"structure": false
+},
+"AmbientVillage1": {
+"structure": false
+},
+"AmbientWavesLake": {
+"structure": false
+},
+"AmbientWavesOcean1": {
+"structure": false
+},
+"AmbientWindCold": {
+"structure": false
+},
+"AmbientWindDesert": {
+"structure": false
+},
+"AmbientWindMountain": {
+"structure": false
+},
+"AmericaAircraftCarrier": {
+"shape": "BOX",
+"major": 112.0,
+"minor": 74.0,
+"height": 25.0,
+"structure": true
+},
+"AmericaAirfield": {
+"structure": false
+},
+"AmericaBarracks": {
+"shape": "BOX",
+"major": 55.0,
+"minor": 45.0,
+"height": 20.0,
+"structure": true
+},
+"AmericaBattleDroneHulk": {
+"structure": false
+},
+"AmericaBattleshipBogusTarget": {
+"shape": "SPHERE",
+"major": 10.0,
+"structure": false
+},
+"AmericaCheckpoint": {
+"structure": false
+},
+"AmericaCommandCenter": {
+"shape": "BOX",
+"major": 60.0,
+"minor": 70.0,
+"height": 49.0,
+"structure": true
+},
+"AmericaDeadDozerHulk": {
+"structure": false
+},
+"AmericaInfantryBiohazardTech": {
+"structure": false
+},
+"AmericaInfantryCIAOfficer": {
+"shape": "CYLINDER",
+"major": 10.0,
+"minor": 10.0,
+"height": 12.0,
+"structure": false
+},
+"AmericaInfantryColonelBurton": {
+"structure": false
+},
+"AmericaInfantryMissileDefender": {
+"structure": false
+},
+"AmericaInfantryOfficer": {
+"shape": "CYLINDER",
+"major": 10.0,
+"minor": 10.0,
+"height": 12.0,
+"structure": false
+},
+"AmericaInfantryPathfinder": {
+"structure": false
+},
+"AmericaInfantryPilot": {
+"shape": "CYLINDER",
+"major": 10.0,
+"minor": 10.0,
+"height": 12.0,
+"structure": false
+},
+"AmericaInfantryRanger": {
+"structure": false
+},
+"AmericaInfantrySecretService": {
+"structure": false
+},
+"AmericaJetA10Thunderbolt": {
+"structure": false
+},
+"AmericaJetAurora": {
+"structure": false
+},
+"AmericaJetAuroraHulk": {
+"structure": false
+},
+"AmericaJetB3": {
+"shape": "BOX",
+"major": 60.0,
+"minor": 10.0,
+"height": 10.0,
+"structure": false
+},
+"AmericaJetB52": {
+"shape": "BOX",
+"major": 60.0,
+"minor": 10.0,
+"height": 10.0,
+"structure": false
+},
+"AmericaJetCargoHulk": {
+"structure": false
+},
+"AmericaJetCargoPlane": {
+"shape": "BOX",
+"major": 40.0,
+"minor": 10.0,
+"height": 10.0,
+"structure": false
+},
+"AmericaJetRaptor": {
+"structure": false
+},
+"AmericaJetRaptorHulk": {
+"structure": false
+},
+"AmericaJetStealthFighter": {
+"structure": false
+},
+"AmericaJetStealthHulk": {
+"structure": false
+},
+"AmericaParticleCannonUplink": {
+"structure": false
+},
+"AmericaPatriotBattery": {
+"structure": false
+},
+"AmericaPowerPlant": {
+"shape": "BOX",
+"major": 22.0,
+"minor": 30.0,
+"height": 46.0,
+"structure": true
+},
+"AmericaStrategyCenter": {
+"shape": "BOX",
+"major": 62.0,
+"minor": 44.0,
+"height": 24.0,
+"structure": true
+},
+"AmericaSupplyCenter": {
+"structure": false
+},
+"AmericaSupplyDropZone": {
+"structure": false
+},
+"AmericaTankAvenger": {
+"structure": false
+},
+"AmericaTankCrusader": {
+"structure": false
+},
+"AmericaTankMicrowave": {
+"structure": false
+},
+"AmericaTankPaladin": {
+"structure": false
+},
+"AmericaVehicleAmbulanceDeadHull": {
+"structure": false
+},
+"AmericaVehicleBattleShip": {
+"shape": "BOX",
+"major": 200.0,
+"minor": 20.0,
+"height": 40.0,
+"structure": false
+},
+"AmericaVehicleBattleShipDemo": {
+"shape": "BOX",
+"major": 200.0,
+"minor": 20.0,
+"height": 40.0,
+"structure": false
+},
+"AmericaVehicleBattleShipReal": {
+"shape": "BOX",
+"major": 200.0,
+"minor": 20.0,
+"height": 40.0,
+"structure": false
+},
+"AmericaVehicleBattleShipUSSBender": {
+"shape": "BOX",
+"major": 200.0,
+"minor": 20.0,
+"height": 40.0,
+"structure": false
+},
+"AmericaVehicleChinook": {
+"structure": false
+},
+"AmericaVehicleComanche": {
+"structure": false
+},
+"AmericaVehicleDozer": {
+"shape": "BOX",
+"major": 15.0,
+"minor": 10.0,
+"height": 15.0,
+"structure": false
+},
+"AmericaVehicleGuardianDrone": {
+"structure": false
+},
+"AmericaVehicleHumvee": {
+"structure": false
+},
+"AmericaVehicleHumveeDeadHull": {
+"shape": "BOX",
+"major": 9.0,
+"minor": 6.0,
+"height": 7.5,
+"structure": false
+},
+"AmericaVehicleMedic": {
+"structure": false
+},
+"AmericaVehiclePOWTruck": {
+"shape": "BOX",
+"major": 15.0,
+"minor": 7.0,
+"height": 13.5,
+"structure": false
+},
+"AmericaVehicleRepairDrone": {
+"structure": false
+},
+"AmericaVehicleSentryDroneHulk": {
+"structure": false
+},
+"AmericaVehicleTomahawk": {
+"structure": false
+},
+"AmericaVehicleTomahawkHulk": {
+"structure": false
+},
+"AmericaWall": {
+"shape": "BOX",
+"major": 14.0,
+"minor": 3.0,
+"height": 20.0,
+"structure": true
+},
+"AmericaWallHub": {
+"structure": false
+},
+"AmericaWarFactory": {
+"structure": false
+},
+"AmericanAirport02": {
+"garrison": true,
+"shape": "BOX",
+"major": 48.0,
+"minor": 100.0,
+"height": 30.0,
+"structure": true
+},
+"AmericanDriveInEntrance": {
+"garrison": true,
+"shape": "BOX",
+"major": 28.0,
+"minor": 12.0,
+"height": 30.0,
+"structure": true
+},
+"AmericanDriveInScreen": {
+"shape": "BOX",
+"major": 78.0,
+"minor": 20.0,
+"height": 70.0,
+"structure": true
+},
+"AmericanDriveInSign": {
+"shape": "BOX",
+"major": 28.0,
+"minor": 8.0,
+"height": 30.0,
+"structure": true
+},
+"AmericanDriveInSnacks": {
+"garrison": true,
+"shape": "BOX",
+"major": 63.0,
+"minor": 37.0,
+"height": 20.0,
+"structure": true
+},
+"AmericanDriveInSpeaker": {
+"shape": "BOX",
+"major": 8.0,
+"minor": 8.0,
+"height": 10.0,
+"structure": true
+},
+"AmericanFarmer01": {
+"shape": "CYLINDER",
+"major": 3.0,
+"minor": 3.0,
+"height": 12.0,
+"structure": false
+},
+"AmericanFastFood": {
+"shape": "BOX",
+"major": 29.0,
+"minor": 28.0,
+"height": 24.0,
+"structure": true
+},
+"AmericanGasStation": {
+"shape": "BOX",
+"major": 48.0,
+"minor": 45.0,
+"height": 30.0,
+"structure": true
+},
+"AmericanHangar03": {
+"garrison": true,
+"shape": "BOX",
+"major": 57.0,
+"minor": 62.0,
+"height": 45.0,
+"structure": true
+},
+"AmericanHome01": {
+"garrison": true,
+"shape": "BOX",
+"major": 50.0,
+"minor": 30.0,
+"height": 60.0,
+"structure": true
+},
+"AmericanHome02": {
+"garrison": true,
+"shape": "BOX",
+"major": 52.0,
+"minor": 42.0,
+"height": 60.0,
+"structure": true
+},
+"AmericanShop01": {
+"garrison": true,
+"shape": "BOX",
+"major": 30.0,
+"minor": 41.0,
+"height": 71.0,
+"structure": true
+},
+"AmericanShop02": {
+"garrison": true,
+"shape": "BOX",
+"major": 30.0,
+"minor": 50.0,
+"height": 60.0,
+"structure": true
+},
+"AmmoCache": {
+"structure": false
+},
+"AmphibiousTransport": {
+"shape": "BOX",
+"major": 23.0,
+"minor": 17.0,
+"height": 20.0,
+"structure": false
+},
+"AncientGazebo": {
+"shape": "CYLINDER",
+"major": 10.0,
+"height": 2.0,
+"structure": false
+},
+"AncientGiantBell": {
+"shape": "BOX",
+"major": 16.0,
+"minor": 25.0,
+"height": 21.0,
+"structure": false
+},
+"AncientPondDock": {
+"structure": false
+},
+"AncientSoldierStatue01": {
+"structure": false
+},
+"AncientSoldierStatue02": {
+"shape": "BOX",
+"major": 8.0,
+"minor": 3.0,
+"height": 2.0,
+"structure": false
+},
+"AncientWoodenGate01": {
+"structure": false
+},
+"AncientWoodenGate02": {
+"structure": false
+},
+"ArborVitae01": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"ArborVitae02": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"AsiaApartment02": {
+"garrison": true,
+"shape": "BOX",
+"major": 27.0,
+"minor": 27.0,
+"height": 46.0,
+"structure": true
+},
+"AsiaGovernmentBuilding": {
+"garrison": true,
+"shape": "BOX",
+"major": 47.0,
+"minor": 28.0,
+"height": 58.0,
+"structure": true
+},
+"AsiaTownHall01": {
+"garrison": true,
+"shape": "BOX",
+"major": 26.0,
+"minor": 24.0,
+"height": 19.0,
+"structure": true
+},
+"AsianApartment01": {
+"garrison": true,
+"shape": "BOX",
+"major": 21.0,
+"minor": 18.0,
+"height": 68.0,
+"structure": true
+},
+"AsianApartment01Bib": {
+"structure": true
+},
+"AsianApartmentComplex": {
+"garrison": true,
+"shape": "BOX",
+"major": 105.0,
+"minor": 30.0,
+"height": 56.0,
+"structure": true
+},
+"AsianApartmentComplexBib": {
+"structure": true
+},
+"AsianApartmentSingle01": {
+"garrison": true,
+"shape": "BOX",
+"major": 50.0,
+"minor": 28.0,
+"height": 57.0,
+"structure": true
+},
+"AsianApartmentUnit": {
+"garrison": true,
+"shape": "BOX",
+"major": 21.0,
+"minor": 13.0,
+"height": 34.0,
+"structure": true
+},
+"AsianArcade": {
+"garrison": true,
+"shape": "BOX",
+"major": 20.0,
+"minor": 14.0,
+"height": 45.0,
+"structure": true
+},
+"AsianBank": {
+"garrison": true,
+"shape": "BOX",
+"major": 50.0,
+"minor": 35.0,
+"height": 100.0,
+"structure": true
+},
+"AsianBankBib": {
+"structure": true
+},
+"AsianDealership": {
+"garrison": true,
+"shape": "BOX",
+"major": 24.0,
+"minor": 35.0,
+"height": 31.0,
+"structure": true
+},
+"AsianElectricRetail": {
+"garrison": true,
+"shape": "BOX",
+"major": 28.0,
+"minor": 28.0,
+"height": 31.0,
+"structure": true
+},
+"AsianFarmer01": {
+"shape": "CYLINDER",
+"major": 3.0,
+"minor": 3.0,
+"height": 12.0,
+"structure": false
+},
+"AsianFarmer02": {
+"shape": "CYLINDER",
+"major": 3.0,
+"minor": 3.0,
+"height": 12.0,
+"structure": false
+},
+"AsianFarmer3": {
+"shape": "CYLINDER",
+"major": 3.0,
+"minor": 3.0,
+"height": 12.0,
+"structure": false
+},
+"AsianFruitStand01": {
+"shape": "BOX",
+"major": 8.0,
+"minor": 4.0,
+"height": 2.0,
+"structure": false
+},
+"AsianFruitStand02": {
+"shape": "BOX",
+"major": 8.0,
+"minor": 4.0,
+"height": 2.0,
+"structure": false
+},
+"AsianFruitStand03": {
+"shape": "BOX",
+"major": 8.0,
+"minor": 4.0,
+"height": 2.0,
+"structure": false
+},
+"AsianHotel01": {
+"garrison": true,
+"shape": "BOX",
+"major": 24.0,
+"minor": 20.0,
+"height": 72.0,
+"structure": true
+},
+"AsianMailBox": {
+"structure": false
+},
+"AsianMegaHotel01": {
+"garrison": true,
+"shape": "BOX",
+"major": 195.0,
+"minor": 126.0,
+"height": 150.0,
+"structure": true
+},
+"AsianMegaHotel01Bib": {
+"structure": true
+},
+"AsianMegaMall01": {
+"garrison": true,
+"shape": "BOX",
+"major": 42.0,
+"minor": 66.0,
+"height": 66.0,
+"structure": true
+},
+"AsianMegaMall01Bib": {
+"structure": true
+},
+"AsianNightClub": {
+"garrison": true,
+"shape": "BOX",
+"major": 37.0,
+"minor": 43.0,
+"height": 52.0,
+"structure": true
+},
+"AsianOffice01": {
+"garrison": true,
+"shape": "BOX",
+"major": 29.0,
+"minor": 19.0,
+"height": 67.0,
+"structure": true
+},
+"AsianOffice01Bib": {
+"structure": true
+},
+"AsianOffice02": {
+"garrison": true,
+"shape": "BOX",
+"major": 42.0,
+"minor": 42.0,
+"height": 110.0,
+"structure": true
+},
+"AsianPhoneBooth": {
+"structure": false
+},
+"AsianRetailStore01": {
+"garrison": true,
+"shape": "BOX",
+"major": 23.0,
+"minor": 16.0,
+"height": 47.0,
+"structure": true
+},
+"AsianRetailStore01Bib": {
+"structure": true
+},
+"AsianRetailStore02": {
+"garrison": true,
+"shape": "BOX",
+"major": 15.0,
+"minor": 15.0,
+"height": 52.0,
+"structure": true
+},
+"AsianSkyScraper01": {
+"garrison": true,
+"shape": "BOX",
+"major": 43.0,
+"minor": 43.0,
+"height": 170.0,
+"structure": true
+},
+"AsianStopLight": {
+"structure": false
+},
+"AsianStreetLight": {
+"structure": false
+},
+"AsianStreetSign": {
+"structure": false
+},
+"AsianTVStation": {
+"garrison": true,
+"shape": "BOX",
+"major": 50.0,
+"minor": 35.0,
+"height": 100.0,
+"structure": true
+},
+"AsianTrainStation": {
+"garrison": true,
+"shape": "BOX",
+"major": 47.0,
+"minor": 21.0,
+"height": 14.0,
+"structure": true
+},
+"AsianTrainStation02": {
+"garrison": true,
+"shape": "BOX",
+"major": 35.0,
+"minor": 40.0,
+"height": 31.0,
+"structure": true
+},
+"AsianTrashDumpster": {
+"shape": "BOX",
+"major": 8.0,
+"minor": 4.0,
+"height": 2.0,
+"structure": false
+},
+"AsianVendingMachine": {
+"structure": false
+},
+"AvalancheSound": {
+"structure": false
+},
+"BaghdadVictoryMemorial": {
+"shape": "BOX",
+"major": 10.0,
+"minor": 10.0,
+"height": 20.0,
+"structure": true
+},
+"BaghdadVictoryMemorial01": {
+"shape": "BOX",
+"major": 10.0,
+"minor": 10.0,
+"height": 20.0,
+"structure": true
+},
+"BaghdadVictoryMemorial02": {
+"shape": "BOX",
+"major": 10.0,
+"minor": 10.0,
+"height": 20.0,
+"structure": true
+},
+"BaikonurGroundControlCenter": {
+"shape": "BOX",
+"major": 40.0,
+"minor": 66.0,
+"height": 43.0,
+"structure": true
+},
+"BaikonurHanger": {
+"shape": "BOX",
+"major": 97.0,
+"minor": 116.0,
+"height": 60.0,
+"structure": true
+},
+"BaikonurRocketPad": {
+"shape": "BOX",
+"major": 45.0,
+"minor": 46.0,
+"height": 160.0,
+"structure": true
+},
+"BaikonurRocketPad_C": {
+"shape": "BOX",
+"major": 37.0,
+"minor": 46.0,
+"height": 130.0,
+"structure": true
+},
+"BambooPoleTower": {
+"structure": false
+},
+"Banners": {
+"structure": false
+},
+"BarnCoop": {
+"garrison": true,
+"shape": "BOX",
+"major": 26.0,
+"minor": 34.0,
+"height": 19.0,
+"structure": true
+},
+"BarnShed": {
+"garrison": true,
+"shape": "BOX",
+"major": 22.0,
+"minor": 26.0,
+"height": 28.0,
+"structure": true
+},
+"Barrel": {
+"shape": "CYLINDER",
+"major": 3.0,
+"minor": 3.0,
+"height": 6.0,
+"structure": false
+},
+"Barrel03": {
+"structure": false
+},
+"BigRig": {
+"shape": "BOX",
+"major": 22.0,
+"minor": 7.0,
+"height": 14.0,
+"structure": false
+},
+"BigWoodenBarrels": {
+"structure": false
+},
+"BikeRack": {
+"structure": false
+},
+"Billboard01": {
+"shape": "BOX",
+"major": 1.0,
+"minor": 15.0,
+"height": 1.0,
+"structure": false
+},
+"Billboard02": {
+"shape": "BOX",
+"major": 1.0,
+"minor": 11.0,
+"height": 1.0,
+"structure": false
+},
+"BioRocketPad": {
+"shape": "BOX",
+"major": 35.0,
+"minor": 36.0,
+"height": 60.0,
+"structure": true
+},
+"BioRocketPad_C": {
+"shape": "BOX",
+"major": 35.0,
+"minor": 36.0,
+"height": 60.0,
+"structure": true
+},
+"Bird": {
+"structure": false
+},
+"BlastCraterGenerator": {
+"shape": "CYLINDER",
+"major": 100.0,
+"minor": 100.0,
+"height": 1.0,
+"structure": true
+},
+"BlinkingLightBLUE": {
+"structure": false
+},
+"BlinkingLightRED": {
+"structure": false
+},
+"BoatAsianFishing": {
+"shape": "BOX",
+"major": 31.0,
+"minor": 12.0,
+"height": 12.0,
+"structure": false
+},
+"BoatDocks01": {
+"shape": "BOX",
+"major": 6.0,
+"minor": 39.0,
+"height": 3.0,
+"structure": true
+},
+"BoatDocks02": {
+"shape": "BOX",
+"major": 12.0,
+"minor": 36.0,
+"height": 8.0,
+"structure": true
+},
+"BoatFishingTrowler": {
+"shape": "BOX",
+"major": 27.0,
+"minor": 11.0,
+"height": 13.0,
+"structure": false
+},
+"BoatTugboat": {
+"shape": "BOX",
+"major": 26.0,
+"minor": 14.0,
+"height": 13.0,
+"structure": false
+},
+"Boss_Airfield": {
+"structure": false
+},
+"Boss_Barracks": {
+"shape": "BOX",
+"major": 36.0,
+"minor": 44.0,
+"height": 30.0,
+"structure": true
+},
+"Boss_Bunker": {
+"structure": false
+},
+"Boss_CommandCenter": {
+"shape": "BOX",
+"major": 60.0,
+"minor": 63.0,
+"height": 36.0,
+"structure": true
+},
+"Boss_JetMIG": {
+"structure": false
+},
+"Boss_NuclearMissileLauncher": {
+"structure": false
+},
+"Boss_PowerPlant": {
+"shape": "BOX",
+"major": 22.0,
+"minor": 30.0,
+"height": 46.0,
+"structure": true
+},
+"Boss_ScudStorm": {
+"structure": false
+},
+"Boss_SpeakerTower": {
+"structure": false
+},
+"Boss_SupplyCenter": {
+"structure": false
+},
+"Boss_TankAvenger": {
+"structure": false
+},
+"Boss_TankOverlord": {
+"structure": false
+},
+"Boss_VehicleDozer": {
+"shape": "BOX",
+"major": 15.0,
+"minor": 10.0,
+"height": 15.0,
+"structure": false
+},
+"Boss_VehicleHelix": {
+"structure": false
+},
+"Boss_WarFactory": {
+"structure": false
+},
+"Boulders": {
+"structure": false
+},
+"BrickWall01": {
+"shape": "BOX",
+"major": 15.0,
+"minor": 1.0,
+"height": 10.0,
+"structure": false
+},
+"BrickWall02": {
+"shape": "BOX",
+"major": 13.0,
+"minor": 1.0,
+"height": 10.0,
+"structure": false
+},
+"BrickWall03": {
+"shape": "BOX",
+"major": 13.0,
+"minor": 1.0,
+"height": 10.0,
+"structure": false
+},
+"BrickWall04": {
+"shape": "BOX",
+"major": 19.0,
+"minor": 1.0,
+"height": 10.0,
+"structure": false
+},
+"BrickWall05": {
+"shape": "BOX",
+"major": 19.0,
+"minor": 1.0,
+"height": 10.0,
+"structure": false
+},
+"BridgeScaffoldSupport01": {
+"shape": "BOX",
+"major": 37.0,
+"minor": 58.0,
+"height": 53.0,
+"structure": false
+},
+"BrokenWallPiece02": {
+"shape": "BOX",
+"major": 18.0,
+"minor": 1.0,
+"height": 10.0,
+"structure": false
+},
+"BrokenWallPiece03": {
+"shape": "BOX",
+"major": 18.0,
+"minor": 1.0,
+"height": 10.0,
+"structure": false
+},
+"BrokenWallPiece04": {
+"shape": "BOX",
+"major": 18.0,
+"minor": 1.0,
+"height": 10.0,
+"structure": false
+},
+"BrokenWallPiece05": {
+"shape": "BOX",
+"major": 18.0,
+"minor": 1.0,
+"height": 10.0,
+"structure": false
+},
+"BurningEmber": {
+"shape": "SPHERE",
+"major": 2.0,
+"structure": false
+},
+"BurningTrashPile": {
+"shape": "BOX",
+"major": 8.0,
+"minor": 7.0,
+"height": 2.0,
+"structure": false
+},
+"BurntCarHulk": {
+"structure": false
+},
+"BurntRubble01": {
+"structure": false
+},
+"BurntRubble02": {
+"structure": false
+},
+"BurntTruckHulk": {
+"shape": "BOX",
+"major": 14.0,
+"minor": 5.0,
+"height": 2.0,
+"structure": false
+},
+"BusStop": {
+"shape": "BOX",
+"major": 10.0,
+"minor": 5.0,
+"height": 2.0,
+"structure": false
+},
+"BusStop02": {
+"shape": "BOX",
+"major": 7.0,
+"minor": 5.0,
+"height": 2.0,
+"structure": false
+},
+"Bush01": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 5.0,
+"structure": false
+},
+"Bush02": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 5.0,
+"structure": false
+},
+"Bush03": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 5.0,
+"structure": false
+},
+"Bush04": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 5.0,
+"structure": false
+},
+"Bush05": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 5.0,
+"structure": false
+},
+"Bush06": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 5.0,
+"structure": false
+},
+"Bush07": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 5.0,
+"structure": false
+},
+"Bush08": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 5.0,
+"structure": false
+},
+"Bush09": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 5.0,
+"structure": false
+},
+"Bush10": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 5.0,
+"structure": false
+},
+"Bush11": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 5.0,
+"structure": false
+},
+"Bush12Snow": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 5.0,
+"structure": false
+},
+"Bush13Snow": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 5.0,
+"structure": false
+},
+"Bush14Snow": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 5.0,
+"structure": false
+},
+"Bush15": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 5.0,
+"structure": false
+},
+"Bush16": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 5.0,
+"structure": false
+},
+"CBGerbl01": {
+"garrison": true,
+"shape": "BOX",
+"major": 36.0,
+"minor": 36.0,
+"height": 50.0,
+"structure": true
+},
+"CBGerbl02": {
+"garrison": true,
+"shape": "BOX",
+"major": 31.0,
+"minor": 41.0,
+"height": 50.0,
+"structure": true
+},
+"CBGerbl03": {
+"garrison": true,
+"shape": "BOX",
+"major": 43.0,
+"minor": 38.0,
+"height": 53.0,
+"structure": true
+},
+"CBGerbl04": {
+"garrison": true,
+"shape": "BOX",
+"major": 30.0,
+"minor": 37.0,
+"height": 55.0,
+"structure": true
+},
+"CBGerbl05": {
+"garrison": true,
+"shape": "BOX",
+"major": 41.0,
+"minor": 41.0,
+"height": 55.0,
+"structure": true
+},
+"CBGerbl06": {
+"garrison": true,
+"shape": "BOX",
+"major": 41.0,
+"minor": 41.0,
+"height": 55.0,
+"structure": true
+},
+"CBNukeA": {
+"garrison": true,
+"shape": "BOX",
+"major": 55.0,
+"minor": 110.0,
+"height": 40.0,
+"structure": true
+},
+"CBNukeB": {
+"shape": "BOX",
+"major": 60.0,
+"minor": 150.0,
+"height": 60.0,
+"structure": true
+},
+"CBNukeC": {
+"garrison": true,
+"shape": "BOX",
+"major": 40.0,
+"minor": 45.0,
+"height": 40.0,
+"structure": true
+},
+"CBNukeD": {
+"shape": "BOX",
+"major": 150.0,
+"minor": 65.0,
+"height": 60.0,
+"structure": true
+},
+"CBNukeE": {
+"shape": "BOX",
+"major": 82.0,
+"minor": 40.0,
+"height": 40.0,
+"structure": true
+},
+"CINEExplBox": {
+"shape": "BOX",
+"major": 4.0,
+"minor": 4.0,
+"height": 4.0,
+"structure": false
+},
+"CINETreeDogwood1": {
+"shape": "CYLINDER",
+"major": 4.0,
+"height": 15.0,
+"structure": false
+},
+"CINETreeDogwood2": {
+"shape": "CYLINDER",
+"major": 4.0,
+"height": 15.0,
+"structure": false
+},
+"CINE_AircraftCarrier": {
+"shape": "BOX",
+"major": 10.0,
+"minor": 5.0,
+"height": 1.0,
+"structure": true
+},
+"CINE_AmericaInfantryBiohazardTech": {
+"structure": false
+},
+"CINE_AmericaInfantryOfficer": {
+"shape": "CYLINDER",
+"major": 10.0,
+"minor": 10.0,
+"height": 12.0,
+"structure": false
+},
+"CINE_Barrel01": {
+"shape": "CYLINDER",
+"major": 3.0,
+"minor": 3.0,
+"height": 6.0,
+"structure": false
+},
+"CINE_Barrel02": {
+"shape": "CYLINDER",
+"major": 3.0,
+"minor": 3.0,
+"height": 6.0,
+"structure": false
+},
+"CINE_Biak": {
+"shape": "BOX",
+"major": 45.0,
+"minor": 46.0,
+"height": 160.0,
+"structure": true
+},
+"CINE_CPlane": {
+"shape": "BOX",
+"major": 1.0,
+"minor": 1.0,
+"height": 1.0,
+"structure": true
+},
+"CINE_CPlane03": {
+"shape": "BOX",
+"major": 4.0,
+"minor": 4.0,
+"height": 4.0,
+"structure": false
+},
+"CINE_CarLimo3": {
+"shape": "BOX",
+"major": 11.0,
+"minor": 4.0,
+"height": 7.0,
+"structure": false
+},
+"CINE_CarLuxury03": {
+"structure": false
+},
+"CINE_CarLuxury03XXX": {
+"shape": "BOX",
+"major": 11.0,
+"minor": 4.0,
+"height": 7.0,
+"structure": false
+},
+"CINE_CarScrapSuicide": {
+"shape": "BOX",
+"major": 11.0,
+"minor": 1.0,
+"height": 7.0,
+"structure": false
+},
+"CINE_CarTaxiCab01": {
+"shape": "BOX",
+"major": 11.0,
+"minor": 4.0,
+"height": 7.0,
+"structure": false
+},
+"CINE_CarTaxiCab02": {
+"shape": "BOX",
+"major": 11.0,
+"minor": 4.0,
+"height": 7.0,
+"structure": false
+},
+"CINE_CheeringAsianFarmer3": {
+"shape": "CYLINDER",
+"major": 3.0,
+"minor": 3.0,
+"height": 12.0,
+"structure": false
+},
+"CINE_CheeringGenericFemale01": {
+"shape": "CYLINDER",
+"major": 3.0,
+"minor": 3.0,
+"height": 12.0,
+"structure": false
+},
+"CINE_CheeringGenericFemale02": {
+"shape": "CYLINDER",
+"major": 3.0,
+"minor": 3.0,
+"height": 12.0,
+"structure": false
+},
+"CINE_CheeringGenericMale01": {
+"shape": "CYLINDER",
+"major": 3.0,
+"minor": 3.0,
+"height": 12.0,
+"structure": false
+},
+"CINE_CheeringGenericMale02": {
+"shape": "CYLINDER",
+"major": 3.0,
+"minor": 3.0,
+"height": 12.0,
+"structure": false
+},
+"CINE_CheeringRebel02": {
+"structure": false
+},
+"CINE_CheeringTerrorist": {
+"structure": false
+},
+"CINE_ChemicalBunker": {
+"shape": "BOX",
+"major": 28.0,
+"minor": 36.0,
+"height": 22.0,
+"structure": true
+},
+"CINE_ChinaAmbassador": {
+"shape": "CYLINDER",
+"major": 10.0,
+"minor": 10.0,
+"height": 12.0,
+"structure": false
+},
+"CINE_Chinook": {
+"shape": "BOX",
+"major": 1.0,
+"minor": 1.0,
+"height": 1.0,
+"structure": true
+},
+"CINE_ConvoyNuke": {
+"shape": "BOX",
+"major": 36.0,
+"minor": 8.0,
+"height": 16.0,
+"structure": false
+},
+"CINE_ConvoyTruck": {
+"shape": "BOX",
+"major": 1.0,
+"minor": 1.0,
+"height": 1.0,
+"structure": false
+},
+"CINE_ConvoyTruckArmedWithNuke": {
+"shape": "BOX",
+"major": 20.0,
+"minor": 8.0,
+"height": 16.0,
+"structure": false
+},
+"CINE_EuroHighrise": {
+"garrison": true,
+"shape": "BOX",
+"major": 38.0,
+"minor": 36.0,
+"height": 100.0,
+"structure": true
+},
+"CINE_GLAInfantryJarmenKell": {
+"structure": false
+},
+"CINE_GLAInfantryRebel": {
+"structure": false
+},
+"CINE_GLAInfantryStingerSoldier": {
+"structure": false
+},
+"CINE_GLAVehicleCombatBike": {
+"structure": false
+},
+"CINE_GLAVehicleQuadCannon": {
+"structure": false
+},
+"CINE_GLAVehicleScudLauncher": {
+"structure": false
+},
+"CINE_GLAVehicleScudLauncherHd": {
+"structure": false
+},
+"CINE_GLAVehicleTechnical": {
+"structure": false
+},
+"CINE_GLAVehicleTechnicalChassisOne": {
+"structure": false
+},
+"CINE_Humvee": {
+"shape": "BOX",
+"major": 14.0,
+"minor": 7.0,
+"height": 11.5,
+"structure": false
+},
+"CINE_MH03": {
+"garrison": true,
+"shape": "BOX",
+"major": 20.0,
+"minor": 32.0,
+"height": 69.0,
+"structure": true
+},
+"CINE_MogadishuHighrise03": {
+"garrison": true,
+"shape": "BOX",
+"major": 20.0,
+"minor": 32.0,
+"height": 69.0,
+"structure": true
+},
+"CINE_PoliceCar": {
+"shape": "BOX",
+"major": 11.0,
+"minor": 4.0,
+"height": 9.0,
+"structure": false
+},
+"CINE_ShiekLimo": {
+"shape": "BOX",
+"major": 20.0,
+"minor": 5.0,
+"height": 7.0,
+"structure": false
+},
+"CINE_StanSovietOffice02": {
+"garrison": true,
+"shape": "BOX",
+"major": 55.0,
+"minor": 79.0,
+"height": 50.0,
+"structure": true
+},
+"CINE_Sun": {
+"shape": "BOX",
+"major": 4.0,
+"minor": 4.0,
+"height": 4.0,
+"structure": false
+},
+"CINE_TankerTruck": {
+"shape": "BOX",
+"major": 18.0,
+"minor": 7.0,
+"height": 14.0,
+"structure": false
+},
+"CINE_TrainCarFlat": {
+"shape": "BOX",
+"major": 32.0,
+"minor": 10.0,
+"height": 20.0,
+"structure": false
+},
+"CINE_TrainCarRocket": {
+"shape": "BOX",
+"major": 43.0,
+"minor": 10.0,
+"height": 20.0,
+"structure": false
+},
+"CINE_TrainEngine": {
+"shape": "BOX",
+"major": 40.0,
+"minor": 10.0,
+"height": 20.0,
+"structure": false
+},
+"CINE_TreeBirds": {
+"shape": "BOX",
+"major": 1.0,
+"minor": 1.0,
+"height": 1.0,
+"structure": false
+},
+"CINE_U05_PoliceCar": {
+"shape": "BOX",
+"major": 11.0,
+"minor": 4.0,
+"height": 9.0,
+"structure": false
+},
+"CINE_U05_TankerTruck": {
+"shape": "BOX",
+"major": 18.0,
+"minor": 7.0,
+"height": 14.0,
+"structure": false
+},
+"CINE_U06_BBus": {
+"shape": "BOX",
+"major": 45.0,
+"minor": 46.0,
+"height": 160.0,
+"structure": true
+},
+"CINE_USA08_AmericaJetB52": {
+"shape": "BOX",
+"major": 60.0,
+"minor": 10.0,
+"height": 10.0,
+"structure": false
+},
+"CINE_USA08_AmericaVehicleComanche": {
+"structure": false
+},
+"CINE_akStature": {
+"shape": "BOX",
+"major": 1.0,
+"minor": 1.0,
+"height": 1.0,
+"structure": true
+},
+"CanvasSunShader": {
+"structure": false
+},
+"CarAmbulance": {
+"shape": "BOX",
+"major": 15.0,
+"minor": 7.0,
+"height": 13.0,
+"structure": false
+},
+"CarAsian1": {
+"shape": "BOX",
+"major": 11.0,
+"minor": 4.0,
+"height": 7.0,
+"structure": false
+},
+"CarAsian2": {
+"shape": "BOX",
+"major": 11.0,
+"minor": 4.0,
+"height": 7.0,
+"structure": false
+},
+"CarBug1": {
+"shape": "BOX",
+"major": 11.0,
+"minor": 4.0,
+"height": 9.0,
+"structure": false
+},
+"CarBug2": {
+"shape": "BOX",
+"major": 11.0,
+"minor": 4.0,
+"height": 9.0,
+"structure": false
+},
+"CarBug3": {
+"shape": "BOX",
+"major": 11.0,
+"minor": 4.0,
+"height": 9.0,
+"structure": false
+},
+"CarCamaro": {
+"shape": "BOX",
+"major": 11.0,
+"minor": 4.0,
+"height": 7.0,
+"structure": false
+},
+"CarCompact": {
+"shape": "BOX",
+"major": 11.0,
+"minor": 4.0,
+"height": 7.0,
+"structure": false
+},
+"CarEuroPoliceVan": {
+"shape": "BOX",
+"major": 11.0,
+"minor": 4.0,
+"height": 12.0,
+"structure": false
+},
+"CarEuroVan1": {
+"shape": "BOX",
+"major": 11.0,
+"minor": 5.0,
+"height": 13.0,
+"structure": false
+},
+"CarEuroVan2": {
+"shape": "BOX",
+"major": 11.0,
+"minor": 5.0,
+"height": 13.0,
+"structure": false
+},
+"CarJunk01": {
+"shape": "BOX",
+"major": 20.0,
+"minor": 3.0,
+"height": 12.0,
+"structure": true
+},
+"CarJunk02": {
+"shape": "BOX",
+"major": 20.0,
+"minor": 3.0,
+"height": 12.0,
+"structure": true
+},
+"CarLimo03DeadHull": {
+"shape": "BOX",
+"major": 9.0,
+"minor": 6.0,
+"height": 7.5,
+"structure": false
+},
+"CarLimo1": {
+"shape": "BOX",
+"major": 21.0,
+"minor": 6.0,
+"height": 7.0,
+"structure": false
+},
+"CarLimo2": {
+"shape": "BOX",
+"major": 20.0,
+"minor": 5.0,
+"height": 7.0,
+"structure": false
+},
+"CarLimo3": {
+"shape": "BOX",
+"major": 19.0,
+"minor": 5.0,
+"height": 7.0,
+"structure": false
+},
+"CarLuxury01": {
+"shape": "BOX",
+"major": 11.0,
+"minor": 4.0,
+"height": 7.0,
+"structure": false
+},
+"CarLuxury02": {
+"shape": "BOX",
+"major": 11.0,
+"minor": 4.0,
+"height": 7.0,
+"structure": false
+},
+"CarLuxury03": {
+"shape": "BOX",
+"major": 11.0,
+"minor": 4.0,
+"height": 7.0,
+"structure": false
+},
+"CarLuxury04": {
+"shape": "BOX",
+"major": 11.0,
+"minor": 4.0,
+"height": 7.0,
+"structure": false
+},
+"CarSUV01": {
+"shape": "BOX",
+"major": 11.0,
+"minor": 4.0,
+"height": 7.0,
+"structure": false
+},
+"CarSUV01Nuke": {
+"shape": "BOX",
+"major": 11.0,
+"minor": 4.0,
+"height": 7.0,
+"structure": false
+},
+"CarSUV01Suicide": {
+"shape": "BOX",
+"major": 11.0,
+"minor": 4.0,
+"height": 7.0,
+"structure": false
+},
+"CarScrap": {
+"shape": "BOX",
+"major": 11.0,
+"minor": 4.0,
+"height": 7.0,
+"structure": false
+},
+"CarScrapSuicide": {
+"shape": "BOX",
+"major": 11.0,
+"minor": 4.0,
+"height": 7.0,
+"structure": false
+},
+"CarSedan01": {
+"shape": "BOX",
+"major": 11.0,
+"minor": 4.0,
+"height": 7.0,
+"structure": false
+},
+"CarSport01": {
+"shape": "BOX",
+"major": 11.0,
+"minor": 4.0,
+"height": 7.0,
+"structure": false
+},
+"CarSport02": {
+"shape": "BOX",
+"major": 11.0,
+"minor": 4.0,
+"height": 9.0,
+"structure": false
+},
+"CarSwatchEuro": {
+"shape": "BOX",
+"major": 11.0,
+"minor": 4.0,
+"height": 9.0,
+"structure": false
+},
+"CarTaxiCab01": {
+"shape": "BOX",
+"major": 11.0,
+"minor": 4.0,
+"height": 7.0,
+"structure": false
+},
+"CarTaxiCab02": {
+"shape": "BOX",
+"major": 11.0,
+"minor": 4.0,
+"height": 7.0,
+"structure": false
+},
+"CarTaxiCab05": {
+"shape": "BOX",
+"major": 11.0,
+"minor": 4.0,
+"height": 7.0,
+"structure": false
+},
+"CargoLoadingCranes": {
+"structure": false
+},
+"CargoNet": {
+"structure": false
+},
+"CargoNet02": {
+"structure": false
+},
+"Cart": {
+"structure": false
+},
+"CementChunks01": {
+"structure": false
+},
+"CementChunks02": {
+"structure": false
+},
+"ChainLinkFence": {
+"shape": "BOX",
+"major": 14.0,
+"minor": 1.0,
+"height": 10.0,
+"structure": false
+},
+"ChainLinkFence01": {
+"shape": "BOX",
+"major": 14.0,
+"minor": 1.0,
+"height": 10.0,
+"structure": false
+},
+"ChainLinkFence02": {
+"shape": "BOX",
+"major": 14.0,
+"minor": 1.0,
+"height": 10.0,
+"structure": false
+},
+"ChainLinkFence03": {
+"shape": "BOX",
+"major": 14.0,
+"minor": 1.0,
+"height": 10.0,
+"structure": false
+},
+"ChainLinkFence04": {
+"shape": "BOX",
+"major": 14.0,
+"minor": 1.0,
+"height": 10.0,
+"structure": false
+},
+"ChainLinkFence05": {
+"shape": "BOX",
+"major": 14.0,
+"minor": 1.0,
+"height": 10.0,
+"structure": false
+},
+"ChainLinkFence06": {
+"shape": "BOX",
+"major": 14.0,
+"minor": 1.0,
+"height": 10.0,
+"structure": false
+},
+"ChainLinkFenceNoTrespassing": {
+"shape": "BOX",
+"major": 14.0,
+"minor": 1.0,
+"height": 10.0,
+"structure": false
+},
+"Chalet": {
+"garrison": true,
+"shape": "BOX",
+"major": 25.0,
+"minor": 55.0,
+"height": 50.0,
+"structure": true
+},
+"Chalet2": {
+"garrison": true,
+"shape": "BOX",
+"major": 25.0,
+"minor": 55.0,
+"height": 50.0,
+"structure": true
+},
+"Chalet3": {
+"garrison": true,
+"shape": "BOX",
+"major": 25.0,
+"minor": 55.0,
+"height": 50.0,
+"structure": true
+},
+"CheckPointCrossingGuard": {
+"structure": false
+},
+"Chem_GLABarracks": {
+"shape": "BOX",
+"major": 42.0,
+"minor": 52.0,
+"height": 20.0,
+"structure": true
+},
+"Chem_GLASupplyStash": {
+"shape": "BOX",
+"major": 36.0,
+"minor": 35.0,
+"height": 30.0,
+"structure": true
+},
+"Chem_GLAVehicleToxinTruck": {
+"structure": false
+},
+"ChemicalBunker": {
+"shape": "BOX",
+"major": 28.0,
+"minor": 36.0,
+"height": 22.0,
+"structure": true
+},
+"ChemicalFactory": {
+"shape": "BOX",
+"major": 36.0,
+"minor": 61.0,
+"height": 73.0,
+"structure": true
+},
+"ChinaAirfield": {
+"structure": false
+},
+"ChinaAmbassador": {
+"shape": "CYLINDER",
+"major": 10.0,
+"minor": 10.0,
+"height": 12.0,
+"structure": false
+},
+"ChinaBarracks": {
+"shape": "BOX",
+"major": 36.0,
+"minor": 44.0,
+"height": 30.0,
+"structure": true
+},
+"ChinaBunker": {
+"structure": false
+},
+"ChinaClusterMine": {
+"shape": "CYLINDER",
+"major": 30.0,
+"height": 1.0,
+"structure": false
+},
+"ChinaCommandCenter": {
+"shape": "BOX",
+"major": 60.0,
+"minor": 63.0,
+"height": 36.0,
+"structure": true
+},
+"ChinaDeadDozerHulk": {
+"structure": false
+},
+"ChinaEMPMine": {
+"shape": "CYLINDER",
+"major": 30.0,
+"height": 1.0,
+"structure": false
+},
+"ChinaGattlingCannon": {
+"structure": false
+},
+"ChinaInfantryOfficer": {
+"structure": false
+},
+"ChinaInfantryRedguard": {
+"structure": false
+},
+"ChinaInfantryTankHunter": {
+"structure": false
+},
+"ChinaInternetCenter": {
+"structure": false
+},
+"ChinaJetCargoPlane": {
+"shape": "BOX",
+"major": 40.0,
+"minor": 10.0,
+"height": 10.0,
+"structure": false
+},
+"ChinaJetCarpetBomber": {
+"shape": "BOX",
+"major": 40.0,
+"minor": 10.0,
+"height": 10.0,
+"structure": false
+},
+"ChinaJetMIG": {
+"structure": false
+},
+"ChinaJetMIGHulk": {
+"structure": false
+},
+"ChinaNuclearMissileLauncher": {
+"structure": false
+},
+"ChinaPowerPlant": {
+"shape": "BOX",
+"major": 27.0,
+"minor": 34.0,
+"height": 40.0,
+"structure": true
+},
+"ChinaPropagandaCenter": {
+"structure": false
+},
+"ChinaRetail01": {
+"garrison": true,
+"shape": "BOX",
+"major": 32.0,
+"minor": 20.0,
+"height": 47.0,
+"structure": true
+},
+"ChinaRetail02": {
+"garrison": true,
+"shape": "BOX",
+"major": 25.0,
+"minor": 20.0,
+"height": 38.0,
+"structure": true
+},
+"ChinaRetail03": {
+"garrison": true,
+"shape": "BOX",
+"major": 24.0,
+"minor": 22.0,
+"height": 62.0,
+"structure": true
+},
+"ChinaSpeakerTower": {
+"structure": false
+},
+"ChinaStandardMine": {
+"shape": "CYLINDER",
+"major": 30.0,
+"height": 1.0,
+"structure": false
+},
+"ChinaSupplyCenter": {
+"structure": false
+},
+"ChinaTankBattleMaster": {
+"structure": false
+},
+"ChinaTankDragon": {
+"structure": false
+},
+"ChinaTankECM": {
+"structure": false
+},
+"ChinaTankGattling": {
+"structure": false
+},
+"ChinaTankOverlord": {
+"structure": false
+},
+"ChinaVehicleBattleMasterDeadHull": {
+"shape": "BOX",
+"major": 9.0,
+"minor": 6.0,
+"height": 7.5,
+"structure": false
+},
+"ChinaVehicleDozer": {
+"shape": "BOX",
+"major": 17.0,
+"minor": 10.0,
+"height": 15.0,
+"structure": false
+},
+"ChinaVehicleHelix": {
+"structure": false
+},
+"ChinaVehicleInfernoCannon": {
+"structure": false
+},
+"ChinaVehicleListeningOutpost": {
+"structure": false
+},
+"ChinaVehicleNukeCannonHulk": {
+"structure": false
+},
+"ChinaVehicleNukeLauncher": {
+"structure": false
+},
+"ChinaVehicleSupplyTruck": {
+"structure": false
+},
+"ChinaVehicleTroopCrawler": {
+"structure": false
+},
+"ChinaVehicleTroopCrawlerDeadHull": {
+"shape": "BOX",
+"major": 9.0,
+"minor": 6.0,
+"height": 7.5,
+"structure": false
+},
+"ChinaVehicleTroopCrawlerEmpty": {
+"structure": false
+},
+"ChinaWall": {
+"shape": "BOX",
+"major": 4.0,
+"minor": 6.0,
+"height": 12.0,
+"structure": true
+},
+"ChinaWallHub": {
+"structure": false
+},
+"ChinaWarFactory": {
+"structure": false
+},
+"ChineeseFireworksFactory": {
+"garrison": true,
+"shape": "BOX",
+"major": 36.0,
+"minor": 17.0,
+"height": 30.0,
+"structure": true
+},
+"ChineeseSpyPost": {
+"garrison": true,
+"shape": "BOX",
+"major": 22.0,
+"minor": 19.0,
+"height": 53.0,
+"structure": true
+},
+"ChinookRubbleHull": {
+"structure": false
+},
+"Cin_AngryMobAmbientLoop": {
+"structure": false
+},
+"Cin_DirtRollingLoop": {
+"structure": false
+},
+"Cin_ParadeAmbientLoop": {
+"structure": false
+},
+"Cin_ParadeMarchingLoop": {
+"structure": false
+},
+"CivilianAirport": {
+"garrison": true,
+"shape": "BOX",
+"major": 45.0,
+"minor": 106.0,
+"height": 28.0,
+"structure": true
+},
+"CivilianBunker01": {
+"garrison": true,
+"shape": "BOX",
+"major": 20.0,
+"minor": 16.0,
+"height": 12.0,
+"structure": true
+},
+"CivilianHangar": {
+"garrison": true,
+"shape": "BOX",
+"major": 76.0,
+"minor": 115.0,
+"height": 30.0,
+"structure": true
+},
+"CivilianHighrise01": {
+"garrison": true,
+"shape": "BOX",
+"major": 29.0,
+"minor": 18.0,
+"height": 81.0,
+"structure": true
+},
+"CivilianHighrise01Bib": {
+"structure": true
+},
+"CivilianHighrise02": {
+"garrison": true,
+"shape": "BOX",
+"major": 31.0,
+"minor": 29.0,
+"height": 90.0,
+"structure": true
+},
+"CivilianHighrise02Bib": {
+"structure": true
+},
+"CivilianTEROilDepot": {
+"shape": "BOX",
+"major": 38.0,
+"minor": 40.0,
+"height": 17.0,
+"structure": true
+},
+"CivilianTEROutPost": {
+"garrison": true,
+"shape": "BOX",
+"major": 33.0,
+"minor": 39.0,
+"height": 20.0,
+"structure": true
+},
+"CivilianVehicleFerry": {
+"shape": "BOX",
+"major": 72.0,
+"minor": 25.0,
+"height": 20.0,
+"structure": false
+},
+"CivilianVehiclePTBoat": {
+"shape": "BOX",
+"major": 48.0,
+"minor": 12.0,
+"height": 14.0,
+"structure": false
+},
+"Clete": {
+"structure": false
+},
+"CliffFacade": {
+"structure": false
+},
+"CliffFacadeS": {
+"structure": false
+},
+"ClothesLine": {
+"shape": "BOX",
+"major": 37.0,
+"minor": 1.0,
+"height": 1.0,
+"structure": false
+},
+"ClusterMinesBomb": {
+"shape": "SPHERE",
+"major": 1.0,
+"minor": 1.0,
+"height": 1.0,
+"structure": false
+},
+"ComancheRubbleHull": {
+"structure": false
+},
+"CommercialAirliner": {
+"shape": "CYLINDER",
+"major": 7.0,
+"minor": 7.0,
+"height": 7.0,
+"structure": false
+},
+"ConcreteBarricade": {
+"shape": "CYLINDER",
+"major": 12.0,
+"height": 11.0,
+"structure": false
+},
+"ConcreteWall01": {
+"shape": "BOX",
+"major": 15.0,
+"minor": 1.0,
+"height": 10.0,
+"structure": false
+},
+"ConcreteWall02": {
+"shape": "BOX",
+"major": 15.0,
+"minor": 1.0,
+"height": 10.0,
+"structure": false
+},
+"ConstructionBarricade": {
+"structure": false
+},
+"ConstructionSupplyPile": {
+"structure": false
+},
+"ConvienceStore": {
+"garrison": true,
+"shape": "BOX",
+"major": 20.0,
+"minor": 22.0,
+"height": 57.0,
+"structure": true
+},
+"ConvoyTruck01": {
+"shape": "BOX",
+"major": 25.0,
+"minor": 6.0,
+"height": 16.0,
+"structure": false
+},
+"ConvoyTruck02": {
+"shape": "BOX",
+"major": 25.0,
+"minor": 6.0,
+"height": 16.0,
+"structure": false
+},
+"ConvoyTruck04": {
+"shape": "BOX",
+"major": 30.0,
+"minor": 8.0,
+"height": 16.0,
+"structure": false
+},
+"ConvoyTruckArmedWithNuke": {
+"shape": "BOX",
+"major": 20.0,
+"minor": 8.0,
+"height": 16.0,
+"structure": false
+},
+"Crane": {
+"shape": "BOX",
+"major": 25.0,
+"minor": 16.0,
+"height": 50.0,
+"structure": true
+},
+"Crate": {
+"structure": false
+},
+"Crate01": {
+"structure": false
+},
+"Crate02": {
+"structure": false
+},
+"CropBundle": {
+"structure": false
+},
+"CropPile": {
+"structure": false
+},
+"CrossingGuard": {
+"structure": false
+},
+"Crypt01": {
+"garrison": true,
+"shape": "BOX",
+"major": 15.0,
+"minor": 25.0,
+"height": 30.0,
+"structure": true
+},
+"Dam": {
+"shape": "BOX",
+"major": 150.0,
+"minor": 25.0,
+"height": 200.0,
+"structure": true
+},
+"DeadAvengerHulk": {
+"structure": false
+},
+"DeadBattleBusHulk": {
+"structure": false
+},
+"DeadBombTruckHulk": {
+"structure": false
+},
+"DeadChinaECMTankHulk": {
+"structure": false
+},
+"DeadChinaGattlingTankHulk": {
+"structure": false
+},
+"DeadChinaSupplyTruckHulk": {
+"structure": false
+},
+"DeadCombatBikeHulk": {
+"structure": false
+},
+"DeadCrusaderHulk": {
+"structure": false
+},
+"DeadGLAToxicSupplyTruckHulk": {
+"structure": false
+},
+"DeadPaladinHulk": {
+"structure": false
+},
+"DeadQuadCannonHulk": {
+"structure": false
+},
+"DeadRadarVanHulk": {
+"structure": false
+},
+"DeadRocketBuggyHulk": {
+"structure": false
+},
+"DeadSCUDLauncherHulk": {
+"structure": false
+},
+"DeadScorpionHulk": {
+"structure": false
+},
+"DeadTankHulk": {
+"structure": false
+},
+"DeadTechnicalJeepHulk": {
+"structure": false
+},
+"DeadTechnicalTruckHulk": {
+"structure": false
+},
+"DeadTechnicalVanHulk": {
+"structure": false
+},
+"DeadToxinTractorHulk": {
+"structure": false
+},
+"DecorativeBanners": {
+"structure": false
+},
+"Demo_GLAArmsDealer": {
+"structure": false
+},
+"Demo_GLABarracks": {
+"shape": "BOX",
+"major": 42.0,
+"minor": 52.0,
+"height": 20.0,
+"structure": true
+},
+"Demo_GLABlackMarket": {
+"structure": false
+},
+"Demo_GLACommandCenter": {
+"shape": "BOX",
+"major": 65.0,
+"minor": 65.0,
+"height": 54.0,
+"structure": true
+},
+"Demo_GLADemoTrap": {
+"structure": false
+},
+"Demo_GLAInfantryRebel": {
+"structure": false
+},
+"Demo_GLAInfantryTerrorist": {
+"structure": false
+},
+"Demo_GLAInfantryTunnelDefender": {
+"shape": "CYLINDER",
+"major": 10.0,
+"minor": 10.0,
+"height": 12.0,
+"structure": false
+},
+"Demo_GLAStingerSite": {
+"structure": false
+},
+"Demo_GLASupplyStash": {
+"shape": "BOX",
+"major": 36.0,
+"minor": 35.0,
+"height": 30.0,
+"structure": true
+},
+"Demo_GLATankMarauder": {
+"structure": false
+},
+"Demo_GLATankScorpion": {
+"structure": false
+},
+"Demo_GLATunnelNetwork": {
+"structure": false
+},
+"Demo_GLAVehicleBattleBus": {
+"structure": false
+},
+"Demo_GLAVehicleBombTruck": {
+"structure": false
+},
+"Demo_GLAVehicleCombatBike": {
+"structure": false
+},
+"Demo_GLAVehicleQuadCannon": {
+"structure": false
+},
+"Demo_GLAVehicleRadarVan": {
+"structure": false
+},
+"Demo_GLAVehicleRocketBuggy": {
+"structure": false
+},
+"Demo_GLAVehicleScudLauncher": {
+"structure": false
+},
+"Demo_GLAVehicleTechnical": {
+"structure": false
+},
+"DesertShrub01": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 5.0,
+"structure": false
+},
+"DesertShrub02": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 5.0,
+"structure": false
+},
+"DesertShrub03": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 5.0,
+"structure": false
+},
+"DesertShrub04": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 5.0,
+"structure": false
+},
+"DesertShrub05": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 5.0,
+"structure": false
+},
+"DesertShrub06": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 5.0,
+"structure": false
+},
+"DesertShrub07": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 5.0,
+"structure": false
+},
+"DesertShrub08": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 5.0,
+"structure": false
+},
+"DesertShrub09": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 5.0,
+"structure": false
+},
+"DesertShrub10": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 5.0,
+"structure": false
+},
+"DesertShrub11": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 5.0,
+"structure": false
+},
+"DesertShrub12": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 5.0,
+"structure": false
+},
+"DesertShrub13": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 5.0,
+"structure": false
+},
+"DestroyedMilitiaTank": {
+"structure": false
+},
+"DirtMound": {
+"structure": false
+},
+"DockCommercial": {
+"structure": false
+},
+"DockMilitaryClean": {
+"structure": false
+},
+"DockMilitaryCleanDk": {
+"structure": false
+},
+"DockMilitaryCorner": {
+"structure": false
+},
+"DockMilitaryCornerD": {
+"structure": false
+},
+"DockMilitaryFiller": {
+"structure": false
+},
+"DockMilitaryFillerD": {
+"structure": false
+},
+"DockMilitaryStraight": {
+"structure": false
+},
+"DockMilitaryStraightDk": {
+"structure": false
+},
+"DockPeiceCorner1": {
+"structure": false
+},
+"DockPeiceCorner1short": {
+"structure": false
+},
+"DockPeiceCorner2": {
+"structure": false
+},
+"DockPeiceCorner2short": {
+"structure": false
+},
+"DockPeiceStraightEnd1": {
+"structure": false
+},
+"DockPeiceStraightEnd2": {
+"structure": false
+},
+"DockPieceStraight": {
+"structure": false
+},
+"DockPieceStraightShort": {
+"structure": false
+},
+"DoubleDeckerTourBus": {
+"shape": "BOX",
+"major": 27.0,
+"minor": 6.0,
+"height": 25.0,
+"structure": false
+},
+"DrainPipe": {
+"structure": false
+},
+"DrainPipeFlowing": {
+"structure": false
+},
+"Dumpster": {
+"shape": "BOX",
+"major": 9.0,
+"minor": 6.0,
+"height": 2.0,
+"structure": false
+},
+"EgyptianPyramidLarge": {
+"shape": "BOX",
+"major": 325.0,
+"minor": 325.0,
+"height": 240.0,
+"structure": true
+},
+"EgyptianPyramidSmall": {
+"shape": "BOX",
+"major": 208.0,
+"minor": 208.0,
+"height": 203.0,
+"structure": true
+},
+"EgyptianSphinx": {
+"shape": "BOX",
+"major": 161.0,
+"minor": 61.0,
+"height": 120.0,
+"structure": true
+},
+"ElectricalTransformer": {
+"structure": false
+},
+"EnglishTVStatio": {
+"garrison": true,
+"shape": "BOX",
+"major": 40.0,
+"minor": 39.0,
+"height": 15.0,
+"structure": true
+},
+"EuroHighrise": {
+"garrison": true,
+"shape": "BOX",
+"major": 43.0,
+"minor": 36.0,
+"height": 100.0,
+"structure": true
+},
+"EuroHighrise2": {
+"garrison": true,
+"shape": "BOX",
+"major": 15.0,
+"minor": 21.0,
+"height": 50.0,
+"structure": true
+},
+"EuroHighriseBib": {
+"structure": true
+},
+"EuropeanLandmarkBridge": {
+"shape": "BOX",
+"major": 105.0,
+"minor": 40.0,
+"height": 5.0,
+"structure": true
+},
+"EuropeanMuseum": {
+"garrison": true,
+"shape": "BOX",
+"major": 65.0,
+"minor": 101.0,
+"height": 62.0,
+"structure": true
+},
+"EuropeanParkingGarage": {
+"garrison": true,
+"shape": "BOX",
+"major": 46.0,
+"minor": 24.0,
+"height": 46.0,
+"structure": true
+},
+"FarmHouse": {
+"garrison": true,
+"shape": "BOX",
+"major": 25.0,
+"minor": 16.0,
+"height": 50.0,
+"structure": true
+},
+"FarmerChickenTruck": {
+"shape": "BOX",
+"major": 16.0,
+"minor": 7.0,
+"height": 12.0,
+"structure": false
+},
+"FarmerTruck": {
+"shape": "BOX",
+"major": 11.0,
+"minor": 4.0,
+"height": 7.0,
+"structure": false
+},
+"FeedingTroughs": {
+"structure": false
+},
+"FireFieldSmall": {
+"shape": "CYLINDER",
+"major": 1.0,
+"minor": 1.0,
+"height": 1.0,
+"structure": false
+},
+"FireHydrantRed": {
+"shape": "BOX",
+"major": 2.0,
+"minor": 2.0,
+"height": 2.0,
+"structure": false
+},
+"FireHydrantYellow": {
+"shape": "BOX",
+"major": 2.0,
+"minor": 2.0,
+"height": 2.0,
+"structure": false
+},
+"FirePit": {
+"structure": false
+},
+"Firetruck": {
+"shape": "BOX",
+"major": 23.0,
+"minor": 6.0,
+"height": 15.0,
+"structure": false
+},
+"FlamingInfantry": {
+"shape": "CYLINDER",
+"major": 3.0,
+"minor": 3.0,
+"height": 12.0,
+"structure": false
+},
+"FoodCart": {
+"shape": "BOX",
+"major": 6.0,
+"minor": 5.0,
+"height": 2.0,
+"structure": false
+},
+"FoodCart02": {
+"shape": "BOX",
+"major": 4.0,
+"minor": 4.0,
+"height": 2.0,
+"structure": false
+},
+"ForbiddenCityGates": {
+"garrison": true,
+"shape": "BOX",
+"major": 58.0,
+"minor": 85.0,
+"height": 70.0,
+"structure": true
+},
+"ForbiddenCityTower": {
+"garrison": true,
+"shape": "BOX",
+"major": 25.0,
+"minor": 25.0,
+"height": 60.0,
+"structure": true
+},
+"ForbiddenCityWall": {
+"garrison": true,
+"shape": "BOX",
+"major": 18.0,
+"minor": 72.0,
+"height": 30.0,
+"structure": true
+},
+"ForkliftLarge": {
+"shape": "BOX",
+"major": 17.0,
+"minor": 5.0,
+"height": 7.0,
+"structure": false
+},
+"ForkliftSmall": {
+"shape": "BOX",
+"major": 11.0,
+"minor": 4.0,
+"height": 7.0,
+"structure": false
+},
+"FortressWall45Degree": {
+"shape": "BOX",
+"major": 29.0,
+"minor": 32.0,
+"height": 30.0,
+"structure": true
+},
+"FortressWallBuilding": {
+"garrison": true,
+"shape": "BOX",
+"major": 33.0,
+"minor": 28.0,
+"height": 37.0,
+"structure": true
+},
+"FortressWallCorner": {
+"garrison": true,
+"shape": "BOX",
+"major": 33.0,
+"minor": 37.0,
+"height": 31.0,
+"structure": true
+},
+"FortressWallLargeArch": {
+"shape": "BOX",
+"major": 33.0,
+"minor": 41.0,
+"height": 1.0,
+"structure": true
+},
+"FortressWallMiddle": {
+"shape": "BOX",
+"major": 31.0,
+"minor": 58.0,
+"height": 34.0,
+"structure": true
+},
+"FortressWallSmallArch": {
+"shape": "BOX",
+"major": 26.0,
+"minor": 32.0,
+"height": 1.0,
+"structure": true
+},
+"Fountain1": {
+"shape": "CYLINDER",
+"major": 16.0,
+"height": 13.0,
+"structure": false
+},
+"Fountain2": {
+"shape": "CYLINDER",
+"major": 16.0,
+"height": 19.0,
+"structure": false
+},
+"FuelTank": {
+"shape": "BOX",
+"major": 11.0,
+"minor": 28.0,
+"height": 18.0,
+"structure": false
+},
+"GC_Chem_GLADemoTrap": {
+"structure": false
+},
+"GC_Slth_GLABarracks": {
+"shape": "BOX",
+"major": 42.0,
+"minor": 52.0,
+"height": 20.0,
+"structure": true
+},
+"GC_Slth_GLAInfantrySniper": {
+"structure": false
+},
+"GC_Slth_GLASupplyStash": {
+"shape": "BOX",
+"major": 36.0,
+"minor": 35.0,
+"height": 30.0,
+"structure": true
+},
+"GLAArmsDealer": {
+"structure": false
+},
+"GLABarracks": {
+"shape": "BOX",
+"major": 42.0,
+"minor": 52.0,
+"height": 20.0,
+"structure": true
+},
+"GLABlackMarket": {
+"structure": false
+},
+"GLABurningBarrier": {
+"structure": false
+},
+"GLACommandCenter": {
+"shape": "BOX",
+"major": 65.0,
+"minor": 65.0,
+"height": 54.0,
+"structure": true
+},
+"GLADemoTrap": {
+"structure": false
+},
+"GLAInfantryAngryMobMolotov02": {
+"structure": false
+},
+"GLAInfantryAngryMobNexus": {
+"structure": false
+},
+"GLAInfantryHijacker": {
+"structure": false
+},
+"GLAInfantryJarmenKell": {
+"structure": false
+},
+"GLAInfantryRebel": {
+"structure": false
+},
+"GLAInfantrySaboteur": {
+"structure": false
+},
+"GLAInfantryStingerSoldier": {
+"structure": false
+},
+"GLAInfantryTerrorist": {
+"structure": false
+},
+"GLAInfantryTunnelDefender": {
+"shape": "CYLINDER",
+"major": 10.0,
+"minor": 10.0,
+"height": 12.0,
+"structure": false
+},
+"GLAInfantryWorker": {
+"shape": "CYLINDER",
+"major": 10.0,
+"minor": 10.0,
+"height": 12.0,
+"structure": false
+},
+"GLAJetCargoPlane": {
+"shape": "BOX",
+"major": 40.0,
+"minor": 10.0,
+"height": 10.0,
+"structure": false
+},
+"GLAPalace": {
+"structure": false
+},
+"GLAScudStorm": {
+"structure": false
+},
+"GLAStingerSite": {
+"structure": false
+},
+"GLASupplyStash": {
+"shape": "BOX",
+"major": 36.0,
+"minor": 35.0,
+"height": 30.0,
+"structure": true
+},
+"GLATankMarauder": {
+"structure": false
+},
+"GLATankScorpion": {
+"structure": false
+},
+"GLAToxinTank": {
+"shape": "BOX",
+"major": 15.0,
+"minor": 10.0,
+"height": 10.0,
+"structure": true
+},
+"GLATrap": {
+"structure": false
+},
+"GLATunnelNetwork": {
+"structure": false
+},
+"GLAVehicleBattleBus": {
+"structure": false
+},
+"GLAVehicleBattleBusHighDef": {
+"structure": false
+},
+"GLAVehicleBombTruck": {
+"structure": false
+},
+"GLAVehicleCombatBike": {
+"structure": false
+},
+"GLAVehicleDozer": {
+"shape": "BOX",
+"major": 15.0,
+"minor": 10.0,
+"height": 15.0,
+"structure": false
+},
+"GLAVehicleQuadCannon": {
+"structure": false
+},
+"GLAVehicleRadarVan": {
+"structure": false
+},
+"GLAVehicleRocketBuggy": {
+"structure": false
+},
+"GLAVehicleScudLauncher": {
+"structure": false
+},
+"GLAVehicleTechnical": {
+"structure": false
+},
+"GLAVehicleTechnicalChassisOne": {
+"structure": false
+},
+"GLAVehicleTechnicalChassisThree": {
+"shape": "BOX",
+"major": 14.0,
+"minor": 9.0,
+"height": 9.5,
+"structure": false
+},
+"GLAVehicleTechnicalChassisTwo": {
+"shape": "BOX",
+"major": 16.0,
+"minor": 8.0,
+"height": 7.5,
+"structure": false
+},
+"GLAVehicleToxinTruck": {
+"structure": false
+},
+"GLAVictoryStatue": {
+"structure": false
+},
+"GLAVictoryStatue_Topple": {
+"shape": "CYLINDER",
+"major": 12.0,
+"minor": 12.0,
+"height": 50.0,
+"structure": true
+},
+"GLAWall": {
+"shape": "BOX",
+"major": 11.0,
+"minor": 8.0,
+"height": 12.0,
+"structure": true
+},
+"GLAWallHub": {
+"structure": false
+},
+"GLA_StatueSm": {
+"structure": true
+},
+"GardenPathLantern01": {
+"structure": false
+},
+"GardenPathLantern02": {
+"structure": false
+},
+"GardenWell": {
+"structure": false
+},
+"Gargoyle": {
+"structure": false
+},
+"GasStation": {
+"garrison": true,
+"shape": "BOX",
+"major": 30.0,
+"minor": 30.0,
+"height": 20.0,
+"structure": true
+},
+"GasStation03": {
+"garrison": true,
+"shape": "BOX",
+"major": 16.0,
+"minor": 34.0,
+"height": 23.0,
+"structure": true
+},
+"GasStorageFacility": {
+"garrison": true,
+"shape": "BOX",
+"major": 75.0,
+"minor": 96.0,
+"height": 20.0,
+"structure": true
+},
+"GasStorageTank01": {
+"shape": "BOX",
+"major": 25.0,
+"minor": 15.0,
+"height": 23.0,
+"structure": true
+},
+"GasStorageTank02": {
+"shape": "CYLINDER",
+"major": 40.0,
+"height": 60.0,
+"structure": true
+},
+"GenericFemale01": {
+"shape": "CYLINDER",
+"major": 3.0,
+"minor": 3.0,
+"height": 12.0,
+"structure": false
+},
+"GenericFemale02": {
+"shape": "CYLINDER",
+"major": 3.0,
+"minor": 3.0,
+"height": 12.0,
+"structure": false
+},
+"GenericMale01": {
+"shape": "CYLINDER",
+"major": 3.0,
+"minor": 3.0,
+"height": 12.0,
+"structure": false
+},
+"GenericMale02": {
+"shape": "CYLINDER",
+"major": 3.0,
+"minor": 3.0,
+"height": 12.0,
+"structure": false
+},
+"GenericOptTree": {
+"shape": "CYLINDER",
+"major": 4.0,
+"height": 15.0,
+"structure": false
+},
+"GenericTree": {
+"shape": "CYLINDER",
+"major": 4.0,
+"height": 15.0,
+"structure": false
+},
+"GermanCastle": {
+"garrison": true,
+"shape": "BOX",
+"major": 90.0,
+"minor": 90.0,
+"height": 70.0,
+"structure": true
+},
+"GermanCotage01": {
+"garrison": true,
+"shape": "BOX",
+"major": 39.0,
+"minor": 37.0,
+"height": 46.0,
+"structure": true
+},
+"GermanCottageBib1": {
+"structure": true
+},
+"GermanMuseum": {
+"garrison": true,
+"shape": "BOX",
+"major": 70.0,
+"minor": 87.0,
+"height": 65.0,
+"structure": true
+},
+"GermanPub01": {
+"garrison": true,
+"shape": "BOX",
+"major": 16.0,
+"minor": 19.0,
+"height": 43.0,
+"structure": true
+},
+"GermanPub02": {
+"garrison": true,
+"shape": "BOX",
+"major": 29.0,
+"minor": 19.0,
+"height": 38.0,
+"structure": true
+},
+"GermanPubBib2": {
+"structure": true
+},
+"GermanTownHall": {
+"garrison": true,
+"shape": "BOX",
+"major": 35.0,
+"minor": 49.0,
+"height": 52.0,
+"structure": true
+},
+"GermanTownHouse1": {
+"garrison": true,
+"shape": "BOX",
+"major": 25.0,
+"minor": 16.0,
+"height": 50.0,
+"structure": true
+},
+"GermanTownHouse2": {
+"garrison": true,
+"shape": "BOX",
+"major": 27.0,
+"minor": 16.0,
+"height": 50.0,
+"structure": true
+},
+"GermanTownHouseBib1": {
+"structure": true
+},
+"GermanTownHouseBib2": {
+"structure": true
+},
+"GermanWindMill01": {
+"garrison": true,
+"shape": "BOX",
+"major": 15.0,
+"minor": 29.0,
+"height": 20.0,
+"structure": true
+},
+"GrassHut01": {
+"garrison": true,
+"shape": "BOX",
+"major": 15.0,
+"minor": 28.0,
+"height": 10.0,
+"structure": true
+},
+"GrassHut02": {
+"garrison": true,
+"shape": "BOX",
+"major": 10.0,
+"minor": 15.0,
+"height": 12.0,
+"structure": true
+},
+"GrassHut03": {
+"garrison": true,
+"shape": "BOX",
+"major": 12.0,
+"minor": 13.0,
+"height": 20.0,
+"structure": true
+},
+"GrassHut04": {
+"garrison": true,
+"shape": "BOX",
+"major": 14.0,
+"minor": 22.0,
+"height": 19.0,
+"structure": true
+},
+"Gravel": {
+"structure": false
+},
+"GreatWallBuilding": {
+"shape": "BOX",
+"major": 33.0,
+"minor": 26.0,
+"height": 33.0,
+"structure": true
+},
+"GreatWallCorner": {
+"shape": "BOX",
+"major": 28.0,
+"minor": 25.0,
+"height": 33.0,
+"structure": true
+},
+"GreatWallLargeArch": {
+"shape": "BOX",
+"major": 26.0,
+"minor": 50.0,
+"height": 1.0,
+"structure": true
+},
+"GreatWallMiddle": {
+"shape": "BOX",
+"major": 28.0,
+"minor": 54.0,
+"height": 30.0,
+"structure": true
+},
+"GreekAmpitheatre": {
+"structure": false
+},
+"GreekHouse1": {
+"garrison": true,
+"shape": "BOX",
+"major": 35.0,
+"minor": 55.0,
+"height": 50.0,
+"structure": true
+},
+"GreekHouse2": {
+"garrison": true,
+"shape": "BOX",
+"major": 50.0,
+"minor": 50.0,
+"height": 50.0,
+"structure": true
+},
+"GreekHouse3": {
+"garrison": true,
+"shape": "BOX",
+"major": 55.0,
+"minor": 60.0,
+"height": 60.0,
+"structure": true
+},
+"GreekRuin01": {
+"structure": true
+},
+"GreekRuin02": {
+"structure": true
+},
+"GreekRuin03": {
+"structure": true
+},
+"GreekRuin04": {
+"structure": true
+},
+"GreekShop": {
+"garrison": true,
+"shape": "BOX",
+"major": 38.0,
+"minor": 38.0,
+"height": 50.0,
+"structure": true
+},
+"GuardTower": {
+"garrison": true,
+"shape": "BOX",
+"major": 10.0,
+"minor": 12.0,
+"height": 49.0,
+"structure": true
+},
+"HangingPlatform": {
+"structure": false
+},
+"Haystack": {
+"structure": false
+},
+"Hedge1": {
+"shape": "BOX",
+"major": 9.0,
+"minor": 1.0,
+"height": 10.0,
+"structure": false
+},
+"HighwaySign01": {
+"structure": false
+},
+"HighwaySign02": {
+"structure": false
+},
+"HomelessGuy": {
+"shape": "CYLINDER",
+"major": 3.0,
+"minor": 3.0,
+"height": 12.0,
+"structure": false
+},
+"HorseDrawnCart": {
+"shape": "BOX",
+"major": 11.0,
+"minor": 4.0,
+"height": 7.0,
+"structure": false
+},
+"Humvee1": {
+"shape": "BOX",
+"major": 14.0,
+"minor": 7.0,
+"height": 11.5,
+"structure": false
+},
+"IndustrialBuilding01": {
+"garrison": true,
+"shape": "BOX",
+"major": 72.0,
+"minor": 31.0,
+"height": 44.0,
+"structure": true
+},
+"IndustrialBuilding01Bib": {
+"structure": true
+},
+"IndustrialBuilding02": {
+"garrison": true,
+"shape": "BOX",
+"major": 61.0,
+"minor": 33.0,
+"height": 45.0,
+"structure": true
+},
+"IndustrialBuilding02Bib": {
+"structure": true
+},
+"Infa_ChinaBarracks": {
+"shape": "BOX",
+"major": 36.0,
+"minor": 44.0,
+"height": 30.0,
+"structure": true
+},
+"Infa_ChinaBunker": {
+"structure": false
+},
+"Infa_ChinaCommandCenter": {
+"shape": "BOX",
+"major": 60.0,
+"minor": 63.0,
+"height": 36.0,
+"structure": true
+},
+"Infa_ChinaGattlingCannon": {
+"structure": false
+},
+"Infa_ChinaInfantryHacker": {
+"structure": false
+},
+"Infa_ChinaInfantryMiniGunner": {
+"structure": false
+},
+"Infa_ChinaInfantryTankHunter": {
+"structure": false
+},
+"Infa_ChinaPowerPlant": {
+"shape": "BOX",
+"major": 27.0,
+"minor": 34.0,
+"height": 40.0,
+"structure": true
+},
+"Infa_ChinaPropagandaCenter": {
+"structure": false
+},
+"Infa_ChinaSupplyCenter": {
+"structure": false
+},
+"Infa_ChinaTankDragon": {
+"structure": false
+},
+"Infa_ChinaTankECM": {
+"structure": false
+},
+"Infa_ChinaVehicleDozer": {
+"shape": "BOX",
+"major": 17.0,
+"minor": 10.0,
+"height": 15.0,
+"structure": false
+},
+"Infa_ChinaVehicleHelix": {
+"structure": false
+},
+"Infa_ChinaVehicleListeningOutpost": {
+"structure": false
+},
+"Infa_ChinaVehicleNukeLauncher": {
+"structure": false
+},
+"Infa_ChinaVehicleTroopCrawler": {
+"structure": false
+},
+"Infa_ChinaWarFactory": {
+"structure": false
+},
+"InfernoCannonHulk": {
+"structure": false
+},
+"InternationalHotel01": {
+"garrison": true,
+"shape": "BOX",
+"major": 82.0,
+"minor": 72.0,
+"height": 150.0,
+"structure": true
+},
+"JapaneeseLatern": {
+"structure": false
+},
+"JunkDealer": {
+"shape": "BOX",
+"major": 17.0,
+"minor": 5.0,
+"height": 2.0,
+"structure": false
+},
+"JunkDealerStand": {
+"shape": "BOX",
+"major": 13.0,
+"minor": 6.0,
+"height": 2.0,
+"structure": false
+},
+"Lazr_AmericaPatriotBattery": {
+"structure": false
+},
+"Lazr_AmericaPowerPlant": {
+"shape": "BOX",
+"major": 22.0,
+"minor": 30.0,
+"height": 46.0,
+"structure": true
+},
+"Lazr_AmericaTankAvenger": {
+"structure": false
+},
+"Lazr_AmericaTankCrusader": {
+"structure": false
+},
+"LongTable01": {
+"structure": false
+},
+"Lumber": {
+"structure": false
+},
+"MailBox": {
+"structure": false
+},
+"ManHoleCover": {
+"structure": false
+},
+"MarketVender01": {
+"shape": "BOX",
+"major": 10.0,
+"minor": 9.0,
+"height": 2.0,
+"structure": false
+},
+"MarketVender02": {
+"shape": "CYLINDER",
+"major": 3.0,
+"minor": 3.0,
+"height": 12.0,
+"structure": false
+},
+"MarketVender03": {
+"shape": "BOX",
+"major": 10.0,
+"minor": 8.0,
+"height": 2.0,
+"structure": false
+},
+"MidEastCathedral02": {
+"garrison": true,
+"shape": "BOX",
+"major": 45.0,
+"minor": 65.0,
+"height": 52.0,
+"structure": true
+},
+"MilitiaTank": {
+"structure": false
+},
+"MissleCacheRack": {
+"structure": false
+},
+"MogadishuArchedHouse": {
+"garrison": true,
+"shape": "BOX",
+"major": 20.0,
+"minor": 16.0,
+"height": 27.0,
+"structure": true
+},
+"MogadishuDome": {
+"garrison": true,
+"shape": "BOX",
+"major": 16.0,
+"minor": 16.0,
+"height": 20.0,
+"structure": true
+},
+"MogadishuFemaleCivilian01": {
+"shape": "CYLINDER",
+"major": 3.0,
+"minor": 3.0,
+"height": 12.0,
+"structure": false
+},
+"MogadishuFemaleCivilian02": {
+"shape": "CYLINDER",
+"major": 3.0,
+"minor": 3.0,
+"height": 12.0,
+"structure": false
+},
+"MogadishuGarage": {
+"garrison": true,
+"shape": "BOX",
+"major": 20.0,
+"minor": 20.0,
+"height": 25.0,
+"structure": true
+},
+"MogadishuGarage02": {
+"garrison": true,
+"shape": "BOX",
+"major": 20.0,
+"minor": 20.0,
+"height": 25.0,
+"structure": true
+},
+"MogadishuHighrise01": {
+"garrison": true,
+"shape": "BOX",
+"major": 30.0,
+"minor": 40.0,
+"height": 75.0,
+"structure": true
+},
+"MogadishuHighrise02": {
+"garrison": true,
+"shape": "BOX",
+"major": 20.0,
+"minor": 32.0,
+"height": 69.0,
+"structure": true
+},
+"MogadishuHighrise03": {
+"garrison": true,
+"shape": "BOX",
+"major": 20.0,
+"minor": 32.0,
+"height": 69.0,
+"structure": true
+},
+"MogadishuHouse01": {
+"garrison": true,
+"shape": "BOX",
+"major": 26.0,
+"minor": 21.0,
+"height": 35.0,
+"structure": true
+},
+"MogadishuHouse02": {
+"garrison": true,
+"shape": "BOX",
+"major": 23.0,
+"minor": 32.0,
+"height": 50.0,
+"structure": true
+},
+"MogadishuHouse02Bib": {
+"structure": true
+},
+"MogadishuHouse03": {
+"garrison": true,
+"shape": "BOX",
+"major": 56.0,
+"minor": 45.0,
+"height": 33.0,
+"structure": true
+},
+"MogadishuHouse03Bib": {
+"structure": true
+},
+"MogadishuHouse04": {
+"garrison": true,
+"shape": "BOX",
+"major": 38.0,
+"minor": 24.0,
+"height": 32.0,
+"structure": true
+},
+"MogadishuHouse04Bib": {
+"structure": true
+},
+"MogadishuHouse05": {
+"garrison": true,
+"shape": "BOX",
+"major": 25.0,
+"minor": 28.0,
+"height": 40.0,
+"structure": true
+},
+"MogadishuHouse06": {
+"garrison": true,
+"shape": "BOX",
+"major": 30.0,
+"minor": 21.0,
+"height": 24.0,
+"structure": true
+},
+"MogadishuHouse07": {
+"garrison": true,
+"shape": "BOX",
+"major": 54.0,
+"minor": 27.0,
+"height": 40.0,
+"structure": true
+},
+"MogadishuHouse08": {
+"garrison": true,
+"shape": "BOX",
+"major": 56.0,
+"minor": 45.0,
+"height": 33.0,
+"structure": true
+},
+"MogadishuHouse09": {
+"garrison": true,
+"shape": "BOX",
+"major": 38.0,
+"minor": 24.0,
+"height": 32.0,
+"structure": true
+},
+"MogadishuHouse10": {
+"garrison": true,
+"shape": "BOX",
+"major": 25.0,
+"minor": 28.0,
+"height": 40.0,
+"structure": true
+},
+"MogadishuHouse11": {
+"garrison": true,
+"shape": "BOX",
+"major": 30.0,
+"minor": 21.0,
+"height": 24.0,
+"structure": true
+},
+"MogadishuHouse12": {
+"garrison": true,
+"shape": "BOX",
+"major": 54.0,
+"minor": 27.0,
+"height": 40.0,
+"structure": true
+},
+"MogadishuHouse13": {
+"garrison": true,
+"shape": "BOX",
+"major": 32.0,
+"minor": 39.0,
+"height": 45.0,
+"structure": true
+},
+"MogadishuHouse15": {
+"garrison": true,
+"shape": "BOX",
+"major": 22.0,
+"minor": 32.0,
+"height": 32.0,
+"structure": true
+},
+"MogadishuHouse16": {
+"garrison": true,
+"shape": "BOX",
+"major": 23.0,
+"minor": 31.0,
+"height": 32.0,
+"structure": true
+},
+"MogadishuHouse17": {
+"garrison": true,
+"shape": "BOX",
+"major": 21.0,
+"minor": 24.0,
+"height": 39.0,
+"structure": true
+},
+"MogadishuMaleCivilian01": {
+"shape": "CYLINDER",
+"major": 3.0,
+"minor": 3.0,
+"height": 12.0,
+"structure": false
+},
+"MogadishuMaleCivilian02": {
+"shape": "CYLINDER",
+"major": 3.0,
+"minor": 3.0,
+"height": 12.0,
+"structure": false
+},
+"MogadishuMaleCivilian03": {
+"shape": "CYLINDER",
+"major": 3.0,
+"minor": 3.0,
+"height": 12.0,
+"structure": false
+},
+"MogadishuShop01": {
+"garrison": true,
+"shape": "BOX",
+"major": 20.0,
+"minor": 20.0,
+"height": 25.0,
+"structure": true
+},
+"MogadishuShop02": {
+"garrison": true,
+"shape": "BOX",
+"major": 20.0,
+"minor": 20.0,
+"height": 25.0,
+"structure": true
+},
+"MogadishuSmallApartment": {
+"garrison": true,
+"shape": "BOX",
+"major": 20.0,
+"minor": 20.0,
+"height": 20.0,
+"structure": true
+},
+"MogadishuSmallApartmentBib": {
+"structure": true
+},
+"MogadishuTower04": {
+"garrison": true,
+"shape": "BOX",
+"major": 10.0,
+"minor": 10.0,
+"height": 50.0,
+"structure": true
+},
+"MogadishuTower04Bib": {
+"structure": true
+},
+"MogadishuTower05": {
+"garrison": true,
+"shape": "BOX",
+"major": 10.0,
+"minor": 10.0,
+"height": 80.0,
+"structure": true
+},
+"MogadishuTower05Bib": {
+"structure": true
+},
+"MogadishuWell": {
+"shape": "BOX",
+"major": 20.0,
+"minor": 20.0,
+"height": 4.0,
+"structure": true
+},
+"MogodishuHighrise01Bib": {
+"structure": true
+},
+"MonumentTrainBridge": {
+"shape": "BOX",
+"major": 200.0,
+"minor": 18.0,
+"height": 2.0,
+"structure": true
+},
+"MonumentTrainBridgeHigh": {
+"shape": "BOX",
+"major": 200.0,
+"minor": 18.0,
+"height": 2.0,
+"structure": true
+},
+"MoundRubble": {
+"structure": false
+},
+"MoundSand": {
+"structure": false
+},
+"MultiplayerBeacon": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"NuclearBunker": {
+"shape": "BOX",
+"major": 48.0,
+"minor": 66.0,
+"height": 22.0,
+"structure": true
+},
+"NukeBunker01": {
+"garrison": true,
+"shape": "BOX",
+"major": 25.0,
+"minor": 36.0,
+"height": 22.0,
+"structure": true
+},
+"Nuke_ChinaAirfield": {
+"structure": false
+},
+"Nuke_ChinaCommandCenter": {
+"shape": "BOX",
+"major": 60.0,
+"minor": 63.0,
+"height": 36.0,
+"structure": true
+},
+"Nuke_ChinaJetMIG": {
+"structure": false
+},
+"Nuke_ChinaNuclearMissileLauncher": {
+"structure": false
+},
+"Nuke_ChinaPowerPlant": {
+"shape": "BOX",
+"major": 27.0,
+"minor": 34.0,
+"height": 40.0,
+"structure": true
+},
+"Nuke_ChinaSpeakerTower": {
+"structure": false
+},
+"Nuke_ChinaTankBattleMaster": {
+"structure": false
+},
+"Nuke_ChinaTankECM": {
+"structure": false
+},
+"Nuke_ChinaTankOverlord": {
+"structure": false
+},
+"Nuke_ChinaVehicleHelix": {
+"structure": false
+},
+"Nuke_ChinaVehicleNukeLauncher": {
+"structure": false
+},
+"OceanConventionCenter": {
+"garrison": true,
+"shape": "BOX",
+"major": 115.0,
+"minor": 166.0,
+"height": 110.0,
+"structure": true
+},
+"OilRefinery": {
+"garrison": true,
+"shape": "BOX",
+"major": 66.0,
+"minor": 71.0,
+"height": 50.0,
+"structure": true
+},
+"OilStorageTank01": {
+"shape": "CYLINDER",
+"major": 35.0,
+"height": 50.0,
+"structure": true
+},
+"OldStreetLamppost": {
+"structure": false
+},
+"OldWoodenTelephonePoll": {
+"structure": false
+},
+"OldWoodenWagon": {
+"structure": false
+},
+"OutHouse": {
+"shape": "BOX",
+"major": 4.0,
+"minor": 5.0,
+"height": 2.0,
+"structure": false
+},
+"Outhouse01": {
+"garrison": true,
+"shape": "BOX",
+"major": 4.0,
+"minor": 3.0,
+"height": 15.0,
+"structure": true
+},
+"Outhouse02": {
+"garrison": true,
+"shape": "BOX",
+"major": 4.0,
+"minor": 5.0,
+"height": 18.0,
+"structure": true
+},
+"Ox": {
+"structure": false
+},
+"OxPlow": {
+"shape": "BOX",
+"major": 11.0,
+"minor": 4.0,
+"height": 7.0,
+"structure": false
+},
+"POWPit": {
+"structure": false
+},
+"ParkBench": {
+"structure": false
+},
+"ParkGazebo": {
+"shape": "BOX",
+"major": 8.0,
+"minor": 4.0,
+"height": 2.0,
+"structure": false
+},
+"ParkPavilion": {
+"shape": "CYLINDER",
+"major": 14.0,
+"height": 2.0,
+"structure": false
+},
+"ParkingMeter": {
+"structure": false
+},
+"Partisan01": {
+"shape": "CYLINDER",
+"major": 3.0,
+"minor": 3.0,
+"height": 12.0,
+"structure": false
+},
+"Partisan02": {
+"shape": "CYLINDER",
+"major": 3.0,
+"minor": 3.0,
+"height": 12.0,
+"structure": false
+},
+"Partisan03": {
+"shape": "CYLINDER",
+"major": 3.0,
+"minor": 3.0,
+"height": 12.0,
+"structure": false
+},
+"PharmaceuticalFactory": {
+"shape": "BOX",
+"major": 36.0,
+"minor": 61.0,
+"height": 73.0,
+"structure": true
+},
+"PhoneBooth": {
+"structure": false
+},
+"PhoneBoothRed": {
+"shape": "CYLINDER",
+"major": 3.0,
+"minor": 3.0,
+"height": 12.0,
+"structure": false
+},
+"PhoneBoothYellow": {
+"structure": false
+},
+"PicketFence01": {
+"shape": "BOX",
+"major": 16.0,
+"minor": 1.0,
+"height": 10.0,
+"structure": false
+},
+"PicketFence02": {
+"shape": "BOX",
+"major": 15.0,
+"minor": 1.0,
+"height": 10.0,
+"structure": false
+},
+"PlanterRound": {
+"structure": false
+},
+"PlanterSquare": {
+"structure": false
+},
+"PlaygroundSet": {
+"structure": false
+},
+"PoisonFieldSmall": {
+"shape": "CYLINDER",
+"major": 6.0,
+"height": 1.0,
+"structure": false
+},
+"PoliceBarracades": {
+"structure": false
+},
+"PoliceCar": {
+"shape": "BOX",
+"major": 11.0,
+"minor": 4.0,
+"height": 9.0,
+"structure": false
+},
+"Pump": {
+"shape": "BOX",
+"major": 6.0,
+"minor": 5.0,
+"height": 2.0,
+"structure": false
+},
+"QuonsetHut01": {
+"garrison": true,
+"shape": "BOX",
+"major": 19.0,
+"minor": 14.0,
+"height": 12.0,
+"structure": true
+},
+"RRCrossingGate": {
+"structure": false
+},
+"RRSign": {
+"structure": false
+},
+"RadiationFieldLarge": {
+"shape": "CYLINDER",
+"major": 100.0,
+"height": 1.0,
+"structure": false
+},
+"RadiationFieldMedium": {
+"shape": "CYLINDER",
+"major": 25.0,
+"height": 1.0,
+"structure": false
+},
+"RadiationFieldSmall": {
+"shape": "CYLINDER",
+"major": 10.0,
+"height": 1.0,
+"structure": false
+},
+"RailTie": {
+"shape": "BOX",
+"major": 7.0,
+"minor": 9.0,
+"height": 7.0,
+"structure": false
+},
+"Rickshaw": {
+"shape": "BOX",
+"major": 11.0,
+"minor": 4.0,
+"height": 7.0,
+"structure": false
+},
+"RiverHouse01": {
+"garrison": true,
+"shape": "BOX",
+"major": 12.0,
+"minor": 16.0,
+"height": 25.0,
+"structure": true
+},
+"RiverHouse02": {
+"garrison": true,
+"shape": "BOX",
+"major": 20.0,
+"minor": 32.0,
+"height": 22.0,
+"structure": true
+},
+"RoadBarricade01": {
+"shape": "BOX",
+"major": 4.0,
+"minor": 16.0,
+"height": 4.0,
+"structure": false
+},
+"RoadBarricade02": {
+"shape": "BOX",
+"major": 4.0,
+"minor": 20.0,
+"height": 4.0,
+"structure": false
+},
+"RoadBarricade03": {
+"shape": "BOX",
+"major": 4.0,
+"minor": 24.0,
+"height": 4.0,
+"structure": false
+},
+"RoadCone": {
+"structure": false
+},
+"RockClusterLarge01": {
+"structure": false
+},
+"RockClusterLargeSnow01": {
+"structure": false
+},
+"RockClusterMedium01": {
+"structure": false
+},
+"RockClusterMediumSnow01": {
+"structure": false
+},
+"RockClusterSmall01": {
+"structure": false
+},
+"RockClusterSmallSnow01": {
+"structure": false
+},
+"Rocks1": {
+"structure": false
+},
+"Rocks10": {
+"structure": false
+},
+"Rocks1Brown": {
+"structure": false
+},
+"Rocks2": {
+"structure": false
+},
+"Rocks2Brown": {
+"structure": false
+},
+"Rocks3": {
+"structure": false
+},
+"Rocks3Brown": {
+"structure": false
+},
+"Rocks4": {
+"structure": false
+},
+"Rocks5": {
+"structure": false
+},
+"Rocks6": {
+"structure": false
+},
+"Rocks7": {
+"structure": false
+},
+"Rocks8": {
+"structure": false
+},
+"Rocks9": {
+"structure": false
+},
+"RocksG01": {
+"structure": false
+},
+"RocksG02": {
+"structure": false
+},
+"RocksG03": {
+"structure": false
+},
+"RocksG04": {
+"structure": false
+},
+"RocksG05": {
+"structure": false
+},
+"RocksG06": {
+"structure": false
+},
+"RocksG07": {
+"structure": false
+},
+"RocksG08": {
+"structure": false
+},
+"RocksG09": {
+"structure": false
+},
+"RocksG10": {
+"structure": false
+},
+"RocksG11": {
+"structure": false
+},
+"RocksG12": {
+"structure": false
+},
+"RocksG13": {
+"structure": false
+},
+"RocksG14": {
+"structure": false
+},
+"RocksG15": {
+"structure": false
+},
+"RocksG16": {
+"structure": false
+},
+"RocksG17": {
+"structure": false
+},
+"RocksG18": {
+"structure": false
+},
+"RocksG19": {
+"structure": false
+},
+"RopeCoil": {
+"structure": false
+},
+"RubbleMound": {
+"structure": false
+},
+"SandBagWall01": {
+"shape": "BOX",
+"major": 13.0,
+"minor": 4.0,
+"height": 10.0,
+"structure": false
+},
+"SandBagWall02": {
+"shape": "BOX",
+"major": 13.0,
+"minor": 4.0,
+"height": 10.0,
+"structure": false
+},
+"SandBagWallSmall": {
+"shape": "BOX",
+"major": 9.5,
+"minor": 5.0,
+"height": 10.0,
+"structure": false
+},
+"SandbagPile01": {
+"shape": "BOX",
+"major": 5.0,
+"minor": 1.0,
+"height": 1.0,
+"structure": false
+},
+"SandbagPile02": {
+"shape": "BOX",
+"major": 4.0,
+"minor": 1.0,
+"height": 1.0,
+"structure": false
+},
+"SandbagPile03": {
+"shape": "BOX",
+"major": 5.0,
+"minor": 1.0,
+"height": 1.0,
+"structure": false
+},
+"SandbagWall": {
+"shape": "BOX",
+"major": 4.0,
+"minor": 1.0,
+"height": 10.0,
+"structure": false
+},
+"SandbagWallEnd": {
+"shape": "BOX",
+"major": 18.5,
+"minor": 4.0,
+"height": 10.0,
+"structure": false
+},
+"ScareCrow": {
+"structure": false
+},
+"Scooter": {
+"shape": "BOX",
+"major": 11.0,
+"minor": 4.0,
+"height": 7.0,
+"structure": false
+},
+"SearchLight": {
+"structure": false
+},
+"SecretLab": {
+"garrison": true,
+"shape": "BOX",
+"major": 41.0,
+"minor": 44.0,
+"height": 75.0,
+"structure": true
+},
+"SecretResearchLab": {
+"shape": "BOX",
+"major": 30.0,
+"minor": 50.0,
+"height": 25.0,
+"structure": true
+},
+"Shack": {
+"garrison": true,
+"shape": "BOX",
+"major": 12.0,
+"minor": 16.0,
+"height": 14.0,
+"structure": true
+},
+"ShiekLimo": {
+"shape": "BOX",
+"major": 19.0,
+"minor": 5.0,
+"height": 7.0,
+"structure": false
+},
+"ShippingContainer01": {
+"shape": "BOX",
+"major": 29.0,
+"minor": 8.0,
+"height": 15.0,
+"structure": false
+},
+"ShippingContainer02": {
+"shape": "BOX",
+"major": 29.0,
+"minor": 8.0,
+"height": 15.0,
+"structure": false
+},
+"ShippingContainer03": {
+"shape": "BOX",
+"major": 29.0,
+"minor": 8.0,
+"height": 15.0,
+"structure": false
+},
+"ShippingCrate": {
+"structure": false
+},
+"SidewalkCafeSet": {
+"structure": false
+},
+"SignalLights": {
+"structure": false
+},
+"Slide": {
+"structure": false
+},
+"Slth_GLAArmsDealer": {
+"structure": false
+},
+"Slth_GLABarracks": {
+"shape": "BOX",
+"major": 42.0,
+"minor": 52.0,
+"height": 20.0,
+"structure": true
+},
+"Slth_GLABlackMarket": {
+"structure": false
+},
+"Slth_GLACommandCenter": {
+"shape": "BOX",
+"major": 65.0,
+"minor": 65.0,
+"height": 54.0,
+"structure": true
+},
+"Slth_GLADemoTrap": {
+"structure": false
+},
+"Slth_GLAInfantryAngryMobNexus": {
+"structure": false
+},
+"Slth_GLAInfantryRebel": {
+"structure": false
+},
+"Slth_GLAInfantryTunnelDefender": {
+"shape": "CYLINDER",
+"major": 10.0,
+"minor": 10.0,
+"height": 12.0,
+"structure": false
+},
+"Slth_GLAInfantryWorker": {
+"shape": "CYLINDER",
+"major": 10.0,
+"minor": 10.0,
+"height": 12.0,
+"structure": false
+},
+"Slth_GLAStingerSite": {
+"structure": false
+},
+"Slth_GLASupplyStash": {
+"shape": "BOX",
+"major": 36.0,
+"minor": 35.0,
+"height": 30.0,
+"structure": true
+},
+"Slth_GLATankMarauder": {
+"structure": false
+},
+"Slth_GLATankScorpion": {
+"structure": false
+},
+"Slth_GLATunnelNetwork": {
+"structure": false
+},
+"Slth_GLAVehicleQuadCannon": {
+"structure": false
+},
+"Slth_GLAVehicleRadarVan": {
+"structure": false
+},
+"Slth_GLAVehicleRocketBuggy": {
+"structure": false
+},
+"Slth_GLAVehicleScudLauncher": {
+"structure": false
+},
+"SoccerStadiumBleacherEnd": {
+"shape": "BOX",
+"major": 25.0,
+"minor": 16.0,
+"height": 50.0,
+"structure": true
+},
+"SoccerStadiumEntrance": {
+"shape": "BOX",
+"major": 6.0,
+"minor": 17.0,
+"height": 17.0,
+"structure": true
+},
+"SoccerStadiumField": {
+"shape": "BOX",
+"major": 0.0,
+"minor": 0.0,
+"height": 0.0,
+"structure": true
+},
+"SoccerStadiumGoal": {
+"shape": "BOX",
+"major": 6.0,
+"minor": 16.0,
+"height": 17.0,
+"structure": true
+},
+"SoccerStadiumLight": {
+"structure": false
+},
+"SoccerStadiumSideBleachers": {
+"shape": "BOX",
+"major": 22.0,
+"minor": 33.0,
+"height": 39.0,
+"structure": true
+},
+"SovietBuilding": {
+"garrison": true,
+"shape": "BOX",
+"major": 51.0,
+"minor": 36.0,
+"height": 70.0,
+"structure": true
+},
+"SovietBuildingBib": {
+"structure": true
+},
+"SovietGovernmentBuildingSmall": {
+"garrison": true,
+"shape": "BOX",
+"major": 43.0,
+"minor": 16.0,
+"height": 33.0,
+"structure": true
+},
+"SovietRadioBuilding": {
+"garrison": true,
+"shape": "BOX",
+"major": 61.0,
+"minor": 26.0,
+"height": 45.0,
+"structure": true
+},
+"SovietRadioBuildingBib": {
+"structure": true
+},
+"SpectreHulk": {
+"structure": false
+},
+"Sprinkler": {
+"structure": false
+},
+"StackedBoxes": {
+"structure": false
+},
+"StanApartment01": {
+"garrison": true,
+"shape": "BOX",
+"major": 50.0,
+"minor": 25.0,
+"height": 50.0,
+"structure": true
+},
+"StanApartment01Bib": {
+"structure": true
+},
+"StanApartment02": {
+"garrison": true,
+"shape": "BOX",
+"major": 26.0,
+"minor": 22.0,
+"height": 45.0,
+"structure": true
+},
+"StanApartment02Bib": {
+"structure": true
+},
+"StanApartmentSingle01": {
+"garrison": true,
+"shape": "BOX",
+"major": 46.0,
+"minor": 24.0,
+"height": 47.0,
+"structure": true
+},
+"StanConvenienceStore01": {
+"garrison": true,
+"shape": "BOX",
+"major": 15.0,
+"minor": 15.0,
+"height": 30.0,
+"structure": true
+},
+"StanConvenienceStore01Bib": {
+"structure": true
+},
+"StanConvenienceStore02": {
+"garrison": true,
+"shape": "BOX",
+"major": 20.0,
+"minor": 20.0,
+"height": 35.0,
+"structure": true
+},
+"StanConvenienceStore02Bib": {
+"structure": true
+},
+"StanGasStation": {
+"garrison": true,
+"shape": "BOX",
+"major": 42.0,
+"minor": 42.0,
+"height": 22.0,
+"structure": true
+},
+"StanGasStation02": {
+"garrison": true,
+"shape": "BOX",
+"major": 35.0,
+"minor": 33.0,
+"height": 20.0,
+"structure": true
+},
+"StanHanger01": {
+"garrison": true,
+"shape": "BOX",
+"major": 48.0,
+"minor": 23.0,
+"height": 20.0,
+"structure": true
+},
+"StanHanger02": {
+"garrison": true,
+"shape": "BOX",
+"major": 22.0,
+"minor": 36.0,
+"height": 23.0,
+"structure": true
+},
+"StanHotel01": {
+"garrison": true,
+"shape": "BOX",
+"major": 37.0,
+"minor": 29.0,
+"height": 47.0,
+"structure": true
+},
+"StanHotel01Bib": {
+"structure": true
+},
+"StanHotel02": {
+"garrison": true,
+"shape": "BOX",
+"major": 90.0,
+"minor": 85.0,
+"height": 40.0,
+"structure": true
+},
+"StanNewsStand": {
+"shape": "BOX",
+"major": 10.0,
+"minor": 10.0,
+"height": 2.0,
+"structure": false
+},
+"StanOilTank01": {
+"shape": "BOX",
+"major": 38.0,
+"minor": 19.0,
+"height": 40.0,
+"structure": true
+},
+"StanOilTank02": {
+"shape": "BOX",
+"major": 38.0,
+"minor": 19.0,
+"height": 40.0,
+"structure": true
+},
+"StanRestaurant01": {
+"garrison": true,
+"shape": "BOX",
+"major": 20.0,
+"minor": 25.0,
+"height": 55.0,
+"structure": true
+},
+"StanRestaurant02": {
+"garrison": true,
+"shape": "BOX",
+"major": 20.0,
+"minor": 20.0,
+"height": 50.0,
+"structure": true
+},
+"StanSchoolhouse02": {
+"garrison": true,
+"shape": "BOX",
+"major": 16.0,
+"minor": 16.0,
+"height": 22.0,
+"structure": true
+},
+"StanSmallRetail01": {
+"garrison": true,
+"shape": "BOX",
+"major": 18.0,
+"minor": 20.0,
+"height": 46.0,
+"structure": true
+},
+"StanSmallRetail02": {
+"garrison": true,
+"shape": "BOX",
+"major": 24.0,
+"minor": 20.0,
+"height": 40.0,
+"structure": true
+},
+"StanSmallRetail03": {
+"garrison": true,
+"shape": "BOX",
+"major": 18.0,
+"minor": 20.0,
+"height": 40.0,
+"structure": true
+},
+"StanSmallRetail03Bib": {
+"structure": true
+},
+"StanSovietOffice01": {
+"garrison": true,
+"shape": "BOX",
+"major": 38.0,
+"minor": 79.0,
+"height": 50.0,
+"structure": true
+},
+"StanSovietOffice02": {
+"garrison": true,
+"shape": "BOX",
+"major": 55.0,
+"minor": 79.0,
+"height": 50.0,
+"structure": true
+},
+"StanTallTower": {
+"garrison": true,
+"shape": "BOX",
+"major": 7.0,
+"minor": 7.0,
+"height": 80.0,
+"structure": true
+},
+"StanTallTowerBib": {
+"structure": true
+},
+"StanTownHall01": {
+"garrison": true,
+"shape": "BOX",
+"major": 75.0,
+"minor": 60.0,
+"height": 32.0,
+"structure": true
+},
+"StanTownHall02": {
+"garrison": true,
+"shape": "BOX",
+"major": 42.0,
+"minor": 58.0,
+"height": 51.0,
+"structure": true
+},
+"StanTownHall02Bib": {
+"structure": true
+},
+"StanTownHall03": {
+"garrison": true,
+"shape": "BOX",
+"major": 60.0,
+"minor": 47.0,
+"height": 52.0,
+"structure": true
+},
+"StanWatchTowerTall": {
+"garrison": true,
+"shape": "BOX",
+"major": 15.0,
+"minor": 15.0,
+"height": 120.0,
+"structure": true
+},
+"StanWatchTowerTallBib": {
+"structure": true
+},
+"StatueAngel": {
+"shape": "BOX",
+"major": 3.0,
+"minor": 3.0,
+"height": 7.0,
+"structure": false
+},
+"StatueLenin": {
+"shape": "BOX",
+"major": 4.0,
+"minor": 4.0,
+"height": 25.0,
+"structure": false
+},
+"StatueRoman": {
+"shape": "BOX",
+"major": 4.0,
+"minor": 4.0,
+"height": 7.0,
+"structure": false
+},
+"StoneArch01": {
+"shape": "BOX",
+"major": 0.0,
+"minor": 0.0,
+"height": 0.0,
+"structure": false
+},
+"StoneWall01": {
+"shape": "BOX",
+"major": 10.0,
+"minor": 2.0,
+"height": 7.0,
+"structure": false
+},
+"StoneWall01_Column": {
+"shape": "BOX",
+"major": 1.5,
+"minor": 1.5,
+"height": 10.0,
+"structure": false
+},
+"StoneWall02": {
+"shape": "BOX",
+"major": 15.0,
+"minor": 2.0,
+"height": 10.0,
+"structure": false
+},
+"StoneWall03": {
+"shape": "BOX",
+"major": 15.0,
+"minor": 2.0,
+"height": 10.0,
+"structure": false
+},
+"StoneWall04": {
+"shape": "BOX",
+"major": 15.0,
+"minor": 2.0,
+"height": 10.0,
+"structure": false
+},
+"StoneWall05": {
+"shape": "BOX",
+"major": 15.0,
+"minor": 2.0,
+"height": 10.0,
+"structure": false
+},
+"StoneWall06": {
+"shape": "BOX",
+"major": 15.0,
+"minor": 2.0,
+"height": 10.0,
+"structure": false
+},
+"StoneWall06_Arch": {
+"shape": "BOX",
+"major": 15.0,
+"minor": 2.0,
+"height": 10.0,
+"structure": false
+},
+"StoneWall06_Corner": {
+"shape": "BOX",
+"major": 4.0,
+"minor": 4.0,
+"height": 7.0,
+"structure": false
+},
+"StopLight": {
+"structure": false
+},
+"StreetLamp": {
+"structure": false
+},
+"StreetLamp02": {
+"structure": false
+},
+"StreetLamp03": {
+"structure": false
+},
+"StreetLight03": {
+"structure": false
+},
+"StreetLight04": {
+"structure": false
+},
+"StreetSign": {
+"structure": false
+},
+"StreetSign01": {
+"structure": false
+},
+"StreetSign02": {
+"structure": false
+},
+"StreetSign03": {
+"structure": false
+},
+"StreetSign04": {
+"structure": false
+},
+"Subway01": {
+"garrison": true,
+"shape": "BOX",
+"major": 12.0,
+"minor": 50.0,
+"height": 16.0,
+"structure": true
+},
+"SupW_AmericaAirfield": {
+"structure": false
+},
+"SupW_AmericaCommandCenter": {
+"shape": "BOX",
+"major": 60.0,
+"minor": 70.0,
+"height": 49.0,
+"structure": true
+},
+"SupW_AmericaCruiseMissileLauncher": {
+"structure": false
+},
+"SupW_AmericaFireBase": {
+"structure": false
+},
+"SupW_AmericaInfantryColonelBurton": {
+"structure": false
+},
+"SupW_AmericaInfantryMissileDefender": {
+"structure": false
+},
+"SupW_AmericaInfantryPathfinder": {
+"structure": false
+},
+"SupW_AmericaInfantryRanger": {
+"structure": false
+},
+"SupW_AmericaJetAurora": {
+"structure": false
+},
+"SupW_AmericaNuclearMissileLauncher": {
+"structure": false
+},
+"SupW_AmericaParticleCannonUplink": {
+"structure": false
+},
+"SupW_AmericaPatriotBattery": {
+"structure": false
+},
+"SupW_AmericaPowerPlant": {
+"shape": "BOX",
+"major": 22.0,
+"minor": 30.0,
+"height": 46.0,
+"structure": true
+},
+"SupW_AmericaSupplyCenter": {
+"structure": false
+},
+"SupW_AmericaTankAvenger": {
+"structure": false
+},
+"SupW_AmericaTankCrusader": {
+"structure": false
+},
+"SupW_AmericaTankPaladin": {
+"structure": false
+},
+"SupW_AmericaVehicleComanche": {
+"structure": false
+},
+"SupW_AmericaVehicleDozer": {
+"shape": "BOX",
+"major": 15.0,
+"minor": 10.0,
+"height": 15.0,
+"structure": false
+},
+"SupW_AmericaVehicleHumvee": {
+"structure": false
+},
+"SupW_AmericaVehicleSentryDrone": {
+"structure": false
+},
+"SupW_AmericaVehicleTomahawk": {
+"structure": false
+},
+"SupplyDock": {
+"shape": "BOX",
+"major": 50.0,
+"minor": 61.0,
+"height": 13.0,
+"structure": true
+},
+"SupplyPile": {
+"shape": "BOX",
+"major": 30.0,
+"minor": 32.0,
+"height": 16.0,
+"structure": true
+},
+"SupplyPileSmall": {
+"shape": "CYLINDER",
+"major": 16.0,
+"height": 5.0,
+"structure": true
+},
+"SupplyTruck": {
+"shape": "BOX",
+"major": 18.0,
+"minor": 8.0,
+"height": 10.0,
+"structure": false
+},
+"SupplyWarehouse": {
+"shape": "BOX",
+"major": 43.0,
+"minor": 51.0,
+"height": 37.0,
+"structure": true
+},
+"Swing": {
+"structure": false
+},
+"TallSmokeStack": {
+"structure": false
+},
+"TallTower02": {
+"garrison": true,
+"shape": "BOX",
+"major": 6.0,
+"minor": 5.0,
+"height": 92.0,
+"structure": true
+},
+"TallTower02Bib": {
+"structure": true
+},
+"Tank_ChinaCommandCenter": {
+"shape": "BOX",
+"major": 60.0,
+"minor": 63.0,
+"height": 36.0,
+"structure": true
+},
+"Tank_ChinaNuclearMissileLauncher": {
+"structure": false
+},
+"Tank_ChinaTankBattleMaster": {
+"structure": false
+},
+"Tank_ChinaTankDragon": {
+"structure": false
+},
+"Tank_ChinaTankECM": {
+"structure": false
+},
+"Tank_ChinaTankEmperor": {
+"structure": false
+},
+"Tank_ChinaTankGattling": {
+"structure": false
+},
+"Tank_ChinaVehicleHelix": {
+"structure": false
+},
+"Tank_ChinaWarFactory": {
+"structure": false
+},
+"TankerTruck": {
+"shape": "BOX",
+"major": 18.0,
+"minor": 7.0,
+"height": 14.0,
+"structure": false
+},
+"TechArtilleryPlatform": {
+"shape": "BOX",
+"major": 23.0,
+"minor": 21.0,
+"height": 30.0,
+"structure": true
+},
+"TechHospital": {
+"shape": "BOX",
+"major": 35.0,
+"minor": 58.0,
+"height": 69.0,
+"structure": false
+},
+"TechHospitalBib": {
+"structure": true
+},
+"TechOilDerrick": {
+"shape": "BOX",
+"major": 23.0,
+"minor": 21.0,
+"height": 30.0,
+"structure": true
+},
+"TechOilRefinery": {
+"shape": "BOX",
+"major": 37.0,
+"minor": 40.0,
+"height": 60.0,
+"structure": true
+},
+"TechReinforcementPad": {
+"shape": "BOX",
+"major": 35.0,
+"minor": 52.0,
+"height": 15.0,
+"structure": true
+},
+"TechRepairPad": {
+"shape": "BOX",
+"major": 27.0,
+"minor": 27.0,
+"height": 9.0,
+"structure": true
+},
+"TechRepairbay": {
+"shape": "BOX",
+"major": 27.0,
+"minor": 27.0,
+"height": 9.0,
+"structure": false
+},
+"TempleOfHeavenFrontHouse": {
+"garrison": true,
+"shape": "BOX",
+"major": 28.0,
+"minor": 44.0,
+"height": 25.0,
+"structure": true
+},
+"TempleOfHeavenGateHouse": {
+"garrison": true,
+"shape": "BOX",
+"major": 15.0,
+"minor": 30.0,
+"height": 32.0,
+"structure": true
+},
+"TempleOfHeavenLargeLantern": {
+"structure": false
+},
+"TempleOfHeavenMainTemple": {
+"garrison": true,
+"shape": "CYLINDER",
+"major": 31.0,
+"minor": 26.0,
+"height": 60.0,
+"structure": true
+},
+"TempleOfHeavenMonumentBib": {
+"shape": "CYLINDER",
+"major": 120.0,
+"minor": 120.0,
+"height": 20.0,
+"structure": true
+},
+"TempleOfHeavenSideHouse": {
+"garrison": true,
+"shape": "BOX",
+"major": 22.0,
+"minor": 67.0,
+"height": 32.0,
+"structure": true
+},
+"TempleOfHeavenSmallLights": {
+"structure": false
+},
+"Tent": {
+"structure": false
+},
+"Tent01": {
+"garrison": true,
+"shape": "BOX",
+"major": 18.0,
+"minor": 20.0,
+"height": 10.0,
+"structure": true
+},
+"Tent02": {
+"garrison": true,
+"shape": "BOX",
+"major": 15.0,
+"minor": 15.0,
+"height": 6.0,
+"structure": true
+},
+"Tent03": {
+"garrison": true,
+"shape": "BOX",
+"major": 15.0,
+"minor": 13.0,
+"height": 8.0,
+"structure": true
+},
+"Tent04": {
+"garrison": true,
+"shape": "BOX",
+"major": 45.0,
+"minor": 26.0,
+"height": 10.0,
+"structure": true
+},
+"TheBomb": {
+"shape": "BOX",
+"major": 1.0,
+"minor": 1.0,
+"height": 1.0,
+"structure": false
+},
+"TiananmenGate": {
+"shape": "BOX",
+"major": 68.0,
+"minor": 112.0,
+"height": 90.0,
+"structure": true
+},
+"Tire": {
+"structure": false
+},
+"Tire02": {
+"structure": false
+},
+"TireObstacle": {
+"structure": false
+},
+"TirePile": {
+"structure": false
+},
+"Tollbooth": {
+"structure": false
+},
+"Tombs": {
+"structure": false
+},
+"Tombstones01": {
+"structure": false
+},
+"Torches": {
+"structure": false
+},
+"TorturingRack": {
+"structure": false
+},
+"TourBus": {
+"shape": "BOX",
+"major": 27.0,
+"minor": 6.0,
+"height": 14.0,
+"structure": false
+},
+"ToxicSupplyTruck": {
+"structure": false
+},
+"ToxinRepository": {
+"shape": "BOX",
+"major": 50.0,
+"minor": 61.0,
+"height": 13.0,
+"structure": true
+},
+"Tractor": {
+"shape": "BOX",
+"major": 11.0,
+"minor": 4.0,
+"height": 7.0,
+"structure": false
+},
+"TractorBackhoe": {
+"shape": "BOX",
+"major": 15.0,
+"minor": 8.0,
+"height": 12.0,
+"structure": false
+},
+"TractorCombine": {
+"shape": "BOX",
+"major": 11.0,
+"minor": 4.0,
+"height": 7.0,
+"structure": false
+},
+"TrainCab": {
+"shape": "BOX",
+"major": 25.0,
+"minor": 10.0,
+"height": 20.0,
+"structure": false
+},
+"TrainCab3": {
+"shape": "BOX",
+"major": 25.0,
+"minor": 10.0,
+"height": 20.0,
+"structure": false
+},
+"TrainCabUngarrisonable": {
+"shape": "BOX",
+"major": 25.0,
+"minor": 10.0,
+"height": 20.0,
+"structure": false
+},
+"TrainCar01": {
+"shape": "BOX",
+"major": 28.0,
+"minor": 10.0,
+"height": 20.0,
+"structure": false
+},
+"TrainCar013": {
+"shape": "BOX",
+"major": 28.0,
+"minor": 10.0,
+"height": 20.0,
+"structure": false
+},
+"TrainCar02": {
+"shape": "BOX",
+"major": 28.0,
+"minor": 10.0,
+"height": 20.0,
+"structure": false
+},
+"TrainCar023": {
+"shape": "BOX",
+"major": 28.0,
+"minor": 10.0,
+"height": 20.0,
+"structure": false
+},
+"TrainCar03": {
+"shape": "BOX",
+"major": 28.0,
+"minor": 10.0,
+"height": 20.0,
+"structure": false
+},
+"TrainCar033": {
+"shape": "BOX",
+"major": 28.0,
+"minor": 10.0,
+"height": 20.0,
+"structure": false
+},
+"TrainCar04": {
+"garrison": true,
+"shape": "BOX",
+"major": 28.0,
+"minor": 10.0,
+"height": 20.0,
+"structure": false
+},
+"TrainCarFlat": {
+"shape": "BOX",
+"major": 32.0,
+"minor": 10.0,
+"height": 20.0,
+"structure": false
+},
+"TrainCarRocket": {
+"shape": "BOX",
+"major": 43.0,
+"minor": 10.0,
+"height": 20.0,
+"structure": false
+},
+"TrainCoal": {
+"shape": "BOX",
+"major": 28.0,
+"minor": 10.0,
+"height": 20.0,
+"structure": false
+},
+"TrainCoal3": {
+"shape": "BOX",
+"major": 28.0,
+"minor": 10.0,
+"height": 20.0,
+"structure": false
+},
+"TrainCoalOrnament": {
+"shape": "BOX",
+"major": 28.0,
+"minor": 10.0,
+"height": 20.0,
+"structure": false
+},
+"TrainEngine": {
+"shape": "BOX",
+"major": 40.0,
+"minor": 10.0,
+"height": 20.0,
+"structure": false
+},
+"TrainEngine3": {
+"shape": "BOX",
+"major": 40.0,
+"minor": 10.0,
+"height": 20.0,
+"structure": false
+},
+"TrainEngineAlpine": {
+"shape": "BOX",
+"major": 40.0,
+"minor": 10.0,
+"height": 20.0,
+"structure": false
+},
+"TrainEngineNoCars": {
+"shape": "BOX",
+"major": 40.0,
+"minor": 10.0,
+"height": 20.0,
+"structure": false
+},
+"TrainEngineVerySlow": {
+"garrison": true,
+"shape": "BOX",
+"major": 40.0,
+"minor": 10.0,
+"height": 20.0,
+"structure": false
+},
+"TrainRocketTransport": {
+"shape": "BOX",
+"major": 112.0,
+"minor": 10.0,
+"height": 17.0,
+"structure": false
+},
+"TrainRocketTransportWithRocket": {
+"shape": "BOX",
+"major": 118.0,
+"minor": 12.0,
+"height": 30.0,
+"structure": false
+},
+"TrainTank": {
+"shape": "BOX",
+"major": 28.0,
+"minor": 10.0,
+"height": 20.0,
+"structure": false
+},
+"TrainTank3": {
+"shape": "BOX",
+"major": 28.0,
+"minor": 10.0,
+"height": 20.0,
+"structure": false
+},
+"TrainTankOrnament": {
+"shape": "BOX",
+"major": 28.0,
+"minor": 10.0,
+"height": 20.0,
+"structure": false
+},
+"TrainTunnel": {
+"structure": false
+},
+"TrashCan01": {
+"structure": false
+},
+"TrashCan02": {
+"structure": false
+},
+"TrashCanA": {
+"structure": false
+},
+"TrashCanB": {
+"structure": false
+},
+"TrashDumpster": {
+"shape": "BOX",
+"major": 9.0,
+"minor": 7.0,
+"height": 2.0,
+"structure": false
+},
+"TrashPaper01": {
+"structure": false
+},
+"TrashPaper02": {
+"structure": false
+},
+"TrashPaper03": {
+"structure": false
+},
+"TrashPile01": {
+"structure": false
+},
+"TrashPile02": {
+"structure": false
+},
+"TreeBamboo01": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeBamboo01Snow": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeBamboo02": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeBamboo02Snow": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeBamboo03": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeBirch01": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeBirch02": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeBirch03": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeBirch04": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeBirch05": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeBirch06": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeBirch07": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeBonsai01": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeBonsai01Snow": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeBonsai02": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeBonsai02Snow": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeBurnedStump": {
+"structure": false
+},
+"TreeCherryBlossom01": {
+"shape": "CYLINDER",
+"major": 4.0,
+"height": 15.0,
+"structure": false
+},
+"TreeCherryBlossom02": {
+"shape": "CYLINDER",
+"major": 4.0,
+"height": 15.0,
+"structure": false
+},
+"TreeCypress01": {
+"shape": "CYLINDER",
+"major": 4.0,
+"height": 15.0,
+"structure": false
+},
+"TreeCypress02": {
+"shape": "CYLINDER",
+"major": 4.0,
+"height": 15.0,
+"structure": false
+},
+"TreeDogwood1": {
+"shape": "CYLINDER",
+"major": 4.0,
+"height": 15.0,
+"structure": false
+},
+"TreeDogwood1Snow": {
+"shape": "CYLINDER",
+"major": 4.0,
+"height": 15.0,
+"structure": false
+},
+"TreeDogwood2": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeDogwood3": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeDogwood4": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeDogwood5": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeDogwood6": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeDogwood7": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeDogwood8": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeFir01": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeFir01B": {
+"shape": "CYLINDER",
+"major": 4.0,
+"height": 15.0,
+"structure": false
+},
+"TreeFir01snow": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeFir02": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeFir03": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeFir04": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeFir05": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeFir06Snow": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeFir07Snow": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeFir08Snow": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeFir09Snow": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeFir10Snow": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeMaple03": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeMaple03Snow": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeMaple04": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeMaple04Snow": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeMaple05": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeMaple06": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeMaple1": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeMaple2": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeMapleStump": {
+"structure": false
+},
+"TreeOak01": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeOak01Snow": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeOak02": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeOak02Snow": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeOak05": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeOak06": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeOak1": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeOakFall1": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeOakFall2": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeOakFall3": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeOakFall4": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeOakFall5": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeOakFall6": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeOakFall7": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeOakFall8": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeOakStump": {
+"structure": false
+},
+"TreeOrangeTree01": {
+"shape": "CYLINDER",
+"major": 4.0,
+"height": 15.0,
+"structure": false
+},
+"TreePalm03": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreePalm04": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreePalm1": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreePalm1short": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreePalm2": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreePalm2short": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreePine": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreePine2": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreePine3": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreePine3snow": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreePine4": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreePine4snow": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreePine4snow2": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreePine5": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreePine5snow": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreePine5snow2": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreePineSnow": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreePineStump": {
+"structure": false
+},
+"TreeSpruce": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeSpruce03": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeSpruce03Snow": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeSpruce04": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeSpruce04Snow": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeSpruce05": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeSpruce05Snow": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeSpruce2": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeSpruceSnow": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeSpruceStump": {
+"structure": false
+},
+"TreeWillow01": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeWillow02": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TreeWillow03": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 15.0,
+"structure": false
+},
+"TruckChicken": {
+"shape": "BOX",
+"major": 16.0,
+"minor": 7.0,
+"height": 12.0,
+"structure": false
+},
+"TruckFarmer": {
+"shape": "BOX",
+"major": 14.0,
+"minor": 6.0,
+"height": 12.0,
+"structure": false
+},
+"TruckWork": {
+"shape": "BOX",
+"major": 16.0,
+"minor": 7.0,
+"height": 12.0,
+"structure": false
+},
+"TruckWork2": {
+"shape": "BOX",
+"major": 18.0,
+"minor": 8.0,
+"height": 13.0,
+"structure": false
+},
+"TsingMaLandmarkBridge": {
+"shape": "BOX",
+"major": 1117.0,
+"minor": 25.0,
+"height": 3.0,
+"structure": true
+},
+"UNSoldier": {
+"shape": "CYLINDER",
+"major": 10.0,
+"minor": 10.0,
+"height": 13.0,
+"structure": false
+},
+"ValveStation": {
+"garrison": true,
+"shape": "BOX",
+"major": 44.0,
+"minor": 33.0,
+"height": 30.0,
+"structure": true
+},
+"VehicleHanger01": {
+"garrison": true,
+"shape": "BOX",
+"major": 23.0,
+"minor": 30.0,
+"height": 34.0,
+"structure": true
+},
+"VendingMachine": {
+"structure": false
+},
+"VinesBrown": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 5.0,
+"structure": false
+},
+"VinesGreen": {
+"shape": "CYLINDER",
+"major": 3.0,
+"height": 5.0,
+"structure": false
+},
+"VisionObject": {
+"structure": false
+},
+"WatchTower03": {
+"garrison": true,
+"shape": "BOX",
+"major": 10.0,
+"minor": 10.0,
+"height": 75.0,
+"structure": true
+},
+"WaterPlant": {
+"garrison": true,
+"shape": "BOX",
+"major": 95.0,
+"minor": 76.0,
+"height": 30.0,
+"structure": true
+},
+"WaterSpray": {
+"shape": "BOX",
+"major": 2.0,
+"minor": 2.0,
+"height": 2.0,
+"structure": false
+},
+"WaterStorageTank01": {
+"shape": "CYLINDER",
+"major": 46.0,
+"height": 41.0,
+"structure": true
+},
+"WaterTower": {
+"shape": "BOX",
+"major": 14.0,
+"minor": 14.0,
+"height": 42.0,
+"structure": true
+},
+"WaterTower02": {
+"shape": "BOX",
+"major": 14.0,
+"minor": 14.0,
+"height": 42.0,
+"structure": false
+},
+"WaterfrontWherehouse01": {
+"garrison": true,
+"shape": "BOX",
+"major": 40.0,
+"minor": 22.0,
+"height": 30.0,
+"structure": true
+},
+"WaterfrontWherehouse02": {
+"garrison": true,
+"shape": "BOX",
+"major": 23.0,
+"minor": 29.0,
+"height": 24.0,
+"structure": true
+},
+"WaveGuide": {
+"shape": "SPHERE",
+"major": 1.0,
+"structure": false
+},
+"WineVat": {
+"shape": "BOX",
+"major": 12.0,
+"minor": 8.0,
+"height": 2.0,
+"structure": false
+},
+"WoodBeams01": {
+"structure": false
+},
+"WoodBeams02": {
+"structure": false
+},
+"WoodTower": {
+"garrison": true,
+"shape": "BOX",
+"major": 10.0,
+"minor": 11.0,
+"height": 30.0,
+"structure": true
+},
+"WoodWall01": {
+"shape": "BOX",
+"major": 15.0,
+"minor": 1.0,
+"height": 10.0,
+"structure": false
+},
+"WoodWall02": {
+"shape": "BOX",
+"major": 15.0,
+"minor": 1.0,
+"height": 10.0,
+"structure": false
+}
+}

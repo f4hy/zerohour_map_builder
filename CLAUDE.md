@@ -7,7 +7,7 @@ rebuild, never hand-edit a generated `.map`. Status and next steps: `docs/PLAN.m
 ## Commands
 ```
 uv venv .venv --python 3.12 && uv pip install -e '.[dev]'   # setup
-.venv/bin/python maps/pinwheel_river.py          # build -> out/<Name>/<Name>.map + .tga
+.venv/bin/python scripts/build_maps.py [maps/x.py]   # build + validate -> out/<Name>/, out/x.png
 .venv/bin/zhmap validate MAP...                  # engine and gameplay faults
 .venv/bin/zhmap info MAP                         # per-player balance
 .venv/bin/zhmap compare MAP...                   # markdown table across maps
@@ -23,6 +23,8 @@ These use the site as a logged-out visitor; the API itself needs a key.
 - `zhmap/mapfile.py` format reader/writer (`ZHMap`), `refpack.py` compression
 - `zhmap/analyze.py` passability, distances, supplies; `validate.py`; `render.py`
 - `zhmap/build.py` create maps: `new_map`, `paint`, `add`, `waypoint`, `path`, `area`, `export`
+- `zhmap/design.py` `Canvas`: symmetry (half or quarter turn), buildings, town blocks, roads, AI routes.
+  New maps use this; `maps/pinwheel_river.py` predates it
 - `zhmap/data/` facts learned from about 1,200 maps by `scripts/learn_data.py`
 - `scripts/check_pack.py DIR` round-trips every map in a folder; run it after touching `mapfile.py`
 
@@ -34,6 +36,10 @@ These use the site as a logged-out visitor; the API itself needs a key.
 - `new_map` arrays are cells + 1, so `a[::-1, ::-1]` is an exact 180-degree turn for heights.
   Cell data turns on `a[:-1, :-1]`.
 - Texture order in `new_map` is blend priority: later textures blend over earlier ones.
+- Teams are always players 1-4 v 5-8. Pass `--halves` to `info`, `render`, `validate` for our maps;
+  without it teams are guessed, which is wrong for cross-spawn maps.
+- `render` shows building footprints: red can be garrisoned, grey cannot. Building sizes come from
+  `scripts/learn_objects.py`. Roads join only where segment ends coincide.
 - Supplies, tech and buildings need `owner="teamPlyrCivilian"`.
 - Starts are waypoints `Player_1_Start`...; AI players use paths `Center<n>`, `Flank<n>`,
   `Backdoor<n>` and areas `InnerPerimeter<n>`, `OuterPerimeter<n>`.

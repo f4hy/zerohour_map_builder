@@ -1,6 +1,8 @@
 """Gameplay geometry: passability, ground distances, supplies, balance."""
 import itertools
+import json
 import math
+from pathlib import Path
 
 import numpy as np
 from scipy import ndimage, sparse
@@ -13,6 +15,7 @@ SUPPLY = {"SupplyWarehouse": 30000, "SupplyDock": 30000, "SupplyPile": 11250,
           "SupplyPileSmall": 3750, "ToxinRepository": 30000}
 TECH = {"TechOilDerrick", "TechOilRefinery", "TechHospital", "TechArtilleryPlatform",
         "TechReinforcementPad", "TechRepairPad", "TechRepairbay"}
+OBJECTS = json.loads((Path(__file__).parent / "data/objects.json").read_text())
 BRIDGE1, BRIDGE2 = 0x10, 0x20
 
 
@@ -51,6 +54,31 @@ def bridges(m):
     return out
 
 
+def buildings(m):
+    """[(object, half length, half width)] for everything that blocks movement."""
+    out = []
+    for o in m.objects:
+        d = OBJECTS.get(o.name)
+        if d and (d["structure"] or "garrison" in d) and d.get("major") and "Bridge" not in o.name:
+            out.append((o, d["major"], d.get("minor", d["major"]) if d.get("shape") == "BOX" else d["major"]))
+    return out
+
+
+def building_mask(m):
+    out = np.zeros(m.height.shape, bool)
+    for o, a, b in buildings(m):
+        if o.name in SUPPLY or o.name in TECH:    # goals, not obstacles
+            continue
+        r0, c0 = cell_of(m, o.x, o.y)
+        n = int(math.hypot(a, b) / CELL) + 2
+        ys, xs = slice(max(r0 - n, 0), r0 + n + 1), slice(max(c0 - n, 0), c0 + n + 1)
+        yy, xx = np.mgrid[ys, xs][:, :out[ys, xs].shape[0], :out[ys, xs].shape[1]]
+        dx, dy = (xx - m.border + .5) * CELL - o.x, (yy - m.border + .5) * CELL - o.y
+        c, s = math.cos(o.angle), math.sin(o.angle)
+        out[ys, xs] |= (np.abs(dx * c + dy * s) <= a) & (np.abs(dy * c - dx * s) <= b)
+    return out
+
+
 def playable(m):
     out = np.zeros(m.height.shape, bool)
     bx, by = m.bounds[0]
@@ -61,8 +89,8 @@ def playable(m):
 
 def passable(m):
     """Ground-passable cells, from the stored cliff flags (AIPathfind.cpp),
-    water and bridges. Buildings and props are not considered."""
-    ok = playable(m) & ~m.stored_cliffs() & ~water_mask(m)
+    water, bridges and buildings. Small props are not considered."""
+    ok = playable(m) & ~m.stored_cliffs() & ~water_mask(m) & ~building_mask(m)
     for a, b in bridges(m):
         n = int(math.hypot(b.x - a.x, b.y - a.y) / 5) + 1
         for i in range(n + 1):
@@ -105,9 +133,10 @@ def fields(m, ok, points):
     return d
 
 
-def front_width(m, ok, A, B, k=4):
+def front_width(m, ok, A, B, k=1):
     """Min cut (world units) between the two teams' bases on a k-cell grid:
-    the total width an army has to hold to seal its side off."""
+    the total width an army has to hold to seal its side off. Needs k=1: thin cliff
+    lines leak on a coarser grid."""
     h, w = m.h // k, m.w // k
     small = ok[:h * k, :w * k].reshape(h, k, w, k).mean((1, 3)) >= 0.5
     n, big = h * w, 10_000
@@ -201,4 +230,5 @@ def analyze(m, teams=None):
         open=float((ok & pl).sum() / pl.sum()), water=float((water_mask(m) & pl).sum() / pl.sum()),
         front=front_width(m, ok, [pts[i] for i in A], [pts[i] for i in B]) if n >= 2 else 0,
         relief=float(np.percentile(m.height[pl], 98) - np.percentile(m.height[pl], 2)) * ZSCALE,
+        garrisons=sum("garrison" in OBJECTS.get(o.name, {}) for o in m.objects),
         objects=len(m.objects), bridges=len(bridges(m)))

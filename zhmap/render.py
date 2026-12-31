@@ -4,7 +4,7 @@ import re
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
-from .analyze import SUPPLY, TECH, bridges, passable, water_mask
+from .analyze import OBJECTS, SUPPLY, TECH, bridges, buildings, passable, water_mask
 from .build import KNOWN
 from .mapfile import CELL
 
@@ -56,6 +56,12 @@ def render(m, scale=3, markers=True, teams=None, blocked=False):
             d.line([P(road.x, road.y), P(o.x, o.y)], fill=(92, 84, 76), width=2 * scale); road = None
     for a, c in bridges(m):
         d.line([P(a.x, a.y), P(c.x, c.y)], fill=(210, 200, 180), width=4 * scale)
+    for o, a, b in buildings(m):
+        if o.name in SUPPLY or o.name in TECH:
+            continue
+        c, s = np.cos(o.angle), np.sin(o.angle)
+        d.polygon([P(o.x + u * a * c - v * b * s, o.y + u * a * s + v * b * c) for u, v in ((-1, -1), (1, -1), (1, 1), (-1, 1))],
+                  fill=(176, 92, 70) if "garrison" in OBJECTS[o.name] else (120, 124, 132), outline=(30, 26, 24))
     def dot(o, r, col, box=False):
         x, y = P(o.x, o.y)
         (d.rectangle if box else d.ellipse)([x - r, y - r, x + r, y + r], fill=col, outline=(0, 0, 0))

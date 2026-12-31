@@ -6,6 +6,7 @@ import numpy as np
 import pytest
 
 from zhmap import build
+from zhmap.analyze import cell_of, passable, snap
 from zhmap.mapfile import ZHMap
 from zhmap.validate import validate
 
@@ -71,6 +72,21 @@ def test_generated_map(path):
     c = m.stored_cliffs()[:-1, :-1]
     assert (c == c[::-1, ::-1]).all()
     X, Y = (v * 10 for v in m.bounds[0])
-    at = {(o.name, round(o.x), round(o.y)) for o in m.objects if not o.waypoint and o.name != "TechOilRefinery"}
+    at = {(o.name, round(o.x), round(o.y)) for o in m.objects if not o.waypoint}
     lost = [a for a in at if not any((a[0], round(X - a[1]) + i, round(Y - a[2]) + j) in at for i in (-1, 0, 1) for j in (-1, 0, 1))]
     assert not lost
+    if "sym=4" in path.read_text():
+        assert (m.height == np.rot90(m.height)).all()
+
+
+@pytest.mark.parametrize("path", sorted((ROOT / "maps").glob("*.py")), ids=lambda p: p.stem)
+def test_ai_routes(path):
+    """Every AI player has its three paths, on ground units can stand on."""
+    m = load(path)
+    ok = passable(m)
+    labels = {}
+    for o in m.objects:
+        if o.waypoint and (l := o.props.val("waypointPathLabel1")):
+            labels.setdefault(l, []).append(snap(ok, *cell_of(m, o.x, o.y), radius=3))
+    assert set(labels) == {f"{k}{n}" for k in ("Center", "Flank", "Backdoor") for n in range(1, 9)}
+    assert all(p is not None for pts in labels.values() for p in pts)
