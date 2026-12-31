@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Third-party maps: re-fetch with scripts/fetch_refs.py
+refs/maps/
+refs/stats/
+refs/renders/

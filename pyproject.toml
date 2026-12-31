@@ -1,0 +1,19 @@
+[project]
+name = "zhmap"
+version = "0.1.0"
+description = "Inspect, analyse, render and generate C&C Generals Zero Hour maps"
+requires-python = ">=3.12"
+dependencies = ["numpy", "scipy", "pillow"]
+
+[project.optional-dependencies]
+dev = ["pytest", "playwright"]
+
+[project.scripts]
+zhmap = "zhmap.cli:main"
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["zhmap"]

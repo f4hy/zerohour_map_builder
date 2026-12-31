@@ -1,0 +1,170 @@
+[
+ {
+  "mode": "2v2",
+  "rank": 1,
+  "games": 53,
+  "name": "Tournament Island",
+  "slug": "tournament_island"
+ },
+ {
+  "mode": "2v2",
+  "rank": 2,
+  "games": 32,
+  "name": "[RANK] Combat Encounter ZH v1",
+  "slug": "rank_combat_encounter_zh_v1"
+ },
+ {
+  "mode": "2v2",
+  "rank": 3,
+  "games": 29,
+  "name": "[rank] [nmc 2x2] coastline wold",
+  "slug": "rank_nmc_2x2_coastline_wold"
+ },
+ {
+  "mode": "2v2",
+  "rank": 4,
+  "games": 25,
+  "name": "[RANK] Maguso ZH v3",
+  "slug": "rank_maguso_zh_v3"
+ },
+ {
+  "mode": "2v2",
+  "rank": 5,
+  "games": 25,
+  "name": "[RANK] Make Make 4 ZH v2",
+  "slug": "rank_make_make_4_zh_v2"
+ },
+ {
+  "mode": "2v2",
+  "rank": 6,
+  "games": 24,
+  "name": "[RANK] Drowning Horses ZH v1",
+  "slug": "rank_drowning_horses_zh_v1"
+ },
+ {
+  "mode": "2v2",
+  "rank": 7,
+  "games": 21,
+  "name": "Lights Out",
+  "slug": "lights_out"
+ },
+ {
+  "mode": "2v2",
+  "rank": 8,
+  "games": 19,
+  "name": "TournamentA",
+  "slug": "tournamenta"
+ },
+ {
+  "mode": "3v3",
+  "rank": 1,
+  "games": 68,
+  "name": "[RANK] Territorial Dispute ZH v1",
+  "slug": "rank_territorial_dispute_zh_v1"
+ },
+ {
+  "mode": "3v3",
+  "rank": 2,
+  "games": 59,
+  "name": "Green Pastures",
+  "slug": "green_pastures"
+ },
+ {
+  "mode": "3v3",
+  "rank": 3,
+  "games": 53,
+  "name": "Hostile Dawn",
+  "slug": "hostile_dawn"
+ },
+ {
+  "mode": "3v3",
+  "rank": 4,
+  "games": 42,
+  "name": "Unity B ZH v2",
+  "slug": "unity_b_zh_v2"
+ },
+ {
+  "mode": "3v3",
+  "rank": 5,
+  "games": 41,
+  "name": "[RANK] Philippine Highlands ZH v1",
+  "slug": "rank_philippine_highlands_zh_v1"
+ },
+ {
+  "mode": "3v3",
+  "rank": 6,
+  "games": 33,
+  "name": "[rank] icy frontier zh v1",
+  "slug": "rank_icy_frontier_zh_v1"
+ },
+ {
+  "mode": "3v3",
+  "rank": 7,
+  "games": 26,
+  "name": "dry plague",
+  "slug": "dry_plague"
+ },
+ {
+  "mode": "3v3",
+  "rank": 8,
+  "games": 26,
+  "name": "Defcon6",
+  "slug": "defcon6"
+ },
+ {
+  "mode": "4v4",
+  "rank": 1,
+  "games": 37,
+  "name": "military encounter",
+  "slug": "military_encounter"
+ },
+ {
+  "mode": "4v4",
+  "rank": 2,
+  "games": 34,
+  "name": "exkalibur_zh",
+  "slug": "exkalibur_zh"
+ },
+ {
+  "mode": "4v4",
+  "rank": 3,
+  "games": 34,
+  "name": "[RANK] Dusty Rampage ZH v1",
+  "slug": "rank_dusty_rampage_zh_v1"
+ },
+ {
+  "mode": "4v4",
+  "rank": 4,
+  "games": 26,
+  "name": "Twilight Flame",
+  "slug": "twilight_flame"
+ },
+ {
+  "mode": "4v4",
+  "rank": 5,
+  "games": 21,
+  "name": "[RANK] Battle for Reach ZH v1",
+  "slug": "rank_battle_for_reach_zh_v1"
+ },
+ {
+  "mode": "4v4",
+  "rank": 6,
+  "games": 21,
+  "name": "Iron Dragon",
+  "slug": "iron_dragon"
+ },
+ {
+  "mode": "4v4",
+  "rank": 7,
+  "games": 14,
+  "name": "tournament archipelago",
+  "slug": "tournament_archipelago"
+ },
+ {
+  "mode": "4v4",
+  "rank": 8,
+  "games": 13,
+  "name": "Destruction Station",
+  "slug": "destruction_station"
+ }
+]
