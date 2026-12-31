@@ -8,7 +8,7 @@ import numpy as np
 
 from zhmap.design import Canvas, box, ellipse, segment, step
 
-NAME = "Frostbite Shelf"
+NAME = "[zulu] Frostbite Shelf"
 S = 4400
 ICE, FLOOR, SNOW, DEEP, TRACK, CLIFF = range(6)
 TEX = ["RocksMediumType1Snow2", "SnowType7b", "SnowType5", "SnowType6", "DirtMediumType14", "CliffMediumType8"]
@@ -27,13 +27,13 @@ def ts(X, Y):
 
 DOCKS = [(170, 3230), (200, 1180), (1180, 200), (3230, 170), at(1250, 0)]
 OIL = [(760, 760), at(430, -680), at(-1950, 40), at(170, 0)]
-PILES = [(980, 1060), (1060, 980)]
+CRATES = at(-620, -230)                           # valley floor, below our middle ramp
 
 
 def make():
     c = Canvas(S, S, TEX, sym=2, seed=5, time=1, snow=True)
     c.starts = [(430, 2800), (520, 1550), (1550, 520), (2800, 430)]
-    quiet = c.quiet([(p,) for p in DOCKS + OIL])
+    quiet = c.quiet([(p,) for p in DOCKS + OIL + [CRATES]] + [(OIL[1], 330)])
     wx, wy = c.warp(26)
     rough, broad = c.noise(2.2), c.noise(13)
     t, s = ts(wx, wy)
@@ -71,13 +71,13 @@ def make():
 
     c.add_starts()
     for (x, y), d in zip(DOCKS, (90, 0, 90, 0, 45)): c.place("SupplyDock", x, y, d)
-    for p in PILES: c.place("SupplyPileSmall", *p)
+    c.crates(*CRATES, 5)
     for p in OIL: c.place("TechOilDerrick", *p)
     c.place("TechReinforcementPad", S / 2, S / 2, 45)
     for r in RAMPS:                               # bunkers overlook every ramp
         c.place("CivilianBunker01", *at(r + 150, -570), 45)
-    for x, y, d in ((880, 2050, 20), (2050, 880, 70), (700, 2230, 100)): c.place("Chalet", x, y, d)
-    c.place("BarnShed", *at(-560, -760), 30)
+    x, y = OIL[1]                                 # hamlet round the forward oil derrick
+    c.village((x - 330, y - 330, x + 300, y + 300), ["Chalet", "Chalet", "BarnShed"], 7, lambda *_: c.rng.uniform(0, 360), 45, [(x, y, 75)])
     trees = ["TreePine5snow", "TreePine3snow", "TreePineSnow", "TreeSpruceSnow", "TreePine5snow2", "TreeSpruce03Snow"]
     off_ramp = lambda x, y: all(not (abs(a - r) < 170 and -760 < b < 0) for k in (0, 1) for a, b in [ts(*c.turn(x, y, k))] for r in RAMPS)
     c.scatter(trees, 150, 10, on=TEX[1:4], ok=off_ramp)

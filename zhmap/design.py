@@ -46,6 +46,54 @@ def half_size(name):
     return a, (o.get("minor", a) if o.get("shape") == "BOX" else a)
 
 
+def corners(x, y, deg, a, b):
+    c, s = math.cos(math.radians(deg)), math.sin(math.radians(deg))
+    return np.array([(x + u * a * c - v * b * s, y + u * a * s + v * b * c) for u, v in ((-1, -1), (1, -1), (1, 1), (-1, 1))])
+
+
+def separation(p, q):
+    """Clear distance between two turned rectangles (x, y, deg, a, b); negative if they overlap."""
+    P, Q, best = corners(*p), corners(*q), -1e9
+    for d in (p[2], p[2] + 90, q[2], q[2] + 90):
+        ax = np.array([math.cos(math.radians(d)), math.sin(math.radians(d))])
+        u, v = P @ ax, Q @ ax
+        best = max(best, u.min() - v.max(), v.min() - u.max())
+    return best
+
+
+def crate_ring(x, y, n, r=48):
+    """Spots for a cluster of n small piles: a loose ring, with one in the middle from five up."""
+    ring = n - (n >= 5)
+    r = r * max(1, ring / 5)
+    pts = [(x + r * math.cos(t), y + r * math.sin(t)) for t in (math.tau * i / ring + .4 for i in range(ring))]
+    return pts + [(x, y)] * (n >= 5)
+
+
+def approach_paths(m, start, foes):
+    """Center, Flank and Backdoor for one base. The engine reads Center<n> as the way
+    attackers go INTO base n, so each path starts outside and ends at the base."""
+    ok = analyze.passable(m)
+    cell = lambda p: np.ravel_multi_index(analyze.snap(ok, *analyze.cell_of(m, *p)), ok.shape)
+    src, foes, open_ = cell(start), [cell(f) for f in foes], ok.copy()
+    yy, xx = np.mgrid[:m.h, :m.w]
+    out = []
+    for _ in range(3):
+        d, prev = csgraph.dijkstra(analyze.graph(open_), directed=False, indices=src, return_predecessors=True)
+        e = min(foes, key=lambda f: d[f])
+        if np.isfinite(d[e]):
+            route = [e]
+            while route[-1] != src:
+                route.append(prev[route[-1]])
+            route = np.array(route[::-1])
+            at = lambda dist: divmod(int(route[np.searchsorted(d[route], min(dist, d[e] * .6))]), m.w)
+            pts = [((c - m.border + .5) * CELL, (r - m.border + .5) * CELL) for r, c in map(at, (1350, 1000, 670, 350))]
+            for q in np.linspace(650, 1500, 7):       # the next path must find another way
+                r, c = at(q)
+                open_ &= np.hypot(yy - r, xx - c) > 28
+        out.append(pts)
+    return dict(zip(("Center", "Flank", "Backdoor"), out))
+
+
 class Canvas:
     def __init__(self, w, h, textures, sym=2, seed=1, time=2, snow=False):
         self.W, self.H, self.sym = w, h, sym
@@ -115,7 +163,7 @@ class Canvas:
 
     def quiet(self, extra=()):
         """0 on ground that must stay flat (bases, resources), 1 elsewhere."""
-        spots = [(p, 430) for p in self.starts] + [(p, 150) for p, *_ in extra]
+        spots = [(p, 430) for p in self.starts] + [(p, r[0] if r else 150) for p, *r in extra]
         q = np.ones_like(self.X)
         for (x, y), r in spots:
             q = np.minimum(q, 1 - self.all(lambda a, b: step(np.hypot(a - x, b - y) - r, 200), self.X, self.Y))
@@ -125,7 +173,7 @@ class Canvas:
     def place(self, name, x, y, deg=0.0, owner=None, clear=None):
         """Place an object and its copies. clear = radius scatter() must avoid."""
         a, b = half_size(name)
-        struct_ = OBJ.get(name, {}).get("structure") or "garrison" in OBJ.get(name, {})
+        struct_ = OBJ.get(name, {}).get("structure") or "garrison" in OBJ.get(name, {}) or name in analyze.TECH
         owner = owner or (CIV if struct_ else "team")
         done = []
         for k in range(self.sym):
@@ -154,14 +202,41 @@ class Canvas:
         h = m.height[r0:r1 + 2, c0:c1 + 2].astype(int)
         if flat and (h.max() - h.min() > 5 or self.cliffs[r0:r1 + 1, c0:c1 + 1].any()):
             return False
-        for px, py, ang, pa, pb in self.solid:
-            c, s = abs(math.cos(math.radians(ang))), abs(math.sin(math.radians(ang)))
-            if abs(px - x) < ex + pa * c + pb * s + gap and abs(py - y) < ey + pa * s + pb * c + gap:
-                return False
-        return True
+        me = (x, y, deg, a, b)
+        near = [q for q in self.solid if math.hypot(q[0] - x, q[1] - y) < math.hypot(a, b) + math.hypot(q[3], q[4]) + gap]
+        twins = [(*self.turn(x, y, k), deg + k * 360 / self.sym, a, b) for k in range(1, self.sym)]
+        return all(separation(me, q) >= gap for q in near + twins)
 
-    def town_block(self, x0, y0, x1, y1, names, gap=16, avoid=(), limit=99):
-        """Fill a rectangle with rows of buildings facing the nearer long edge."""
+    def crates(self, x, y, n=4):
+        """A cluster of small piles. Never leave one or two alone: nobody will bother."""
+        for p in crate_ring(x, y, n):
+            self.place("SupplyPileSmall", *p, self.rng.uniform(0, 360))
+
+    def village(self, box_, names, n, angle, gap=40, avoid=(), ok=None, tries=1500):
+        """Buildings at irregular spots inside a rectangle, not in rows. angle(x, y) gives
+        the facing in degrees; avoid = (x, y, radius) to keep clear; ok(x, y) an extra test."""
+        x0, y0, x1, y1 = box_
+        done = 0
+        for _ in range(tries):
+            if done == n:
+                break
+            name = names[self.rng.integers(len(names))]
+            x, y = self.rng.uniform(x0, x1), self.rng.uniform(y0, y1)
+            a, b = half_size(name)
+            deg = angle(x, y)
+            c = corners(x, y, deg, a, b)
+            if (c < (x0, y0)).any() or (c > (x1, y1)).any() or (ok and not all(ok(*p) for p in c)):
+                continue
+            if any(separation((x, y, deg, a, b), (p[0], p[1], deg, p[2], p[2])) < 0 for p in avoid):
+                continue
+            if self.fits(name, x, y, deg, gap):
+                self.place(name, x, y, deg)
+                done += 1
+        return done
+
+    def town_block(self, x0, y0, x1, y1, names, gap=16, avoid=(), limit=99, jitter=0):
+        """Fill a rectangle with rows of buildings facing the nearer long edge.
+        jitter = degrees of random turn; use village() for anything but formal towns."""
         n, y = 0, y0
         while y < y1 and n < limit:
             x, row = x0, 0
@@ -170,7 +245,8 @@ class Canvas:
                 for name in order:
                     a, b = half_size(name)
                     deg = 0 if y - y0 < y1 - y else 180
-                    px, py = x + a, y + b
+                    deg += self.rng.normal(0, jitter)
+                    px, py = x + a + self.rng.uniform(-1, 1) * jitter, y + b + self.rng.uniform(-1, 1) * jitter
                     if (px + a <= x1 and py + b <= y1 and self.fits(name, px, py, deg, gap)
                             and all(math.dist((px, py), p[:2]) > p[2] + max(a, b) for p in avoid)):
                         self.place(name, px, py, deg)
@@ -217,7 +293,7 @@ class Canvas:
         """Player number: copy k of start i. Team 1 is always 1-4, team 2 is 5-8."""
         if self.sym == 2:
             return i + 1 + 4 * k
-        return i + 1 + {0: 0, 2: 2, 1: 4, 3: 6}[k]
+        return i + 1 + {0: 0, 3: 2, 2: 4, 1: 6}[k]    # sym 4: west side v east side
 
     def add_starts(self):
         spots = sorted((self.number(i, k), self.turn(*p, k)) for i, p in enumerate(self.starts) for k in range(self.sym))
@@ -225,31 +301,12 @@ class Canvas:
             build.waypoint(self.m, f"Player_{n}_Start", x, y)
 
     def ai(self):
-        """AI approach paths found on the finished map: the shortest way to the
-        nearest enemy, then two that keep clear of the earlier ones."""
-        m, ok = self.m, analyze.passable(self.m)
-        S = m.starts()
-        yy, xx = np.mgrid[:m.h, :m.w]
+        """Routes and base areas the computer players look for."""
+        m, S = self.m, self.m.starts()
         for i, p in enumerate(self.starts):
-            n, open_ = self.number(i, 0), ok.copy()
-            src = np.ravel_multi_index(analyze.snap(ok, *analyze.cell_of(m, *p)), ok.shape)
-            foes = [np.ravel_multi_index(analyze.snap(ok, *analyze.cell_of(m, *S[e])), ok.shape) for e in range(5, 9)]
-            last = None
-            for label in ("Center", "Flank", "Backdoor"):
-                d, prev = csgraph.dijkstra(analyze.graph(open_), directed=False, indices=src, return_predecessors=True)
-                e = min(foes, key=lambda f: d[f])
-                if np.isfinite(d[e]):
-                    route = [e]
-                    while route[-1] != src:
-                        route.append(prev[route[-1]])
-                    route = np.array(route[::-1])
-                    last = [((c - m.border + .5) * CELL, (r - m.border + .5) * CELL)
-                            for r, c in (divmod(int(route[int(len(route) * q)]), m.w) for q in (.3, .45, .6, .75))]
-                    for q in np.linspace(.35, .65, 7):
-                        r, c = divmod(int(route[int(len(route) * q)]), m.w)
-                        open_ &= np.hypot(yy - r, xx - c) > 28
+            for label, pts in approach_paths(m, p, [S[e] for e in range(5, 9)]).items():
                 for k in range(self.sym):
-                    build.path(m, f"{label}{self.number(i, k)}", [self.turn(*pt, k) for pt in last])
+                    build.path(m, f"{label}{self.number(i, k)}", [self.turn(*pt, k) for pt in pts])
             for k in range(self.sym):
                 x, y = self.turn(*p, k)
                 for name, r in (("InnerPerimeter", 330), ("OuterPerimeter", 520)):

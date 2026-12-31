@@ -174,10 +174,43 @@ def preview(m, path):
     render(m, 1, markers=False).convert("RGBA").resize((128, 128)).save(path)
 
 
+AUTHOR = "[zulu] Modus"
+
+
+def credit(m, name, seconds=10):
+    """Start-of-match caption with the map name and author, as a one-shot script of the
+    civilian player. Returns the map.str text. The engine shows "MISSING: '<label>'"
+    when map.str is absent, so the label is itself a readable credit."""
+    label = f"{name} by {AUTHOR}"
+    w = Writer(m.syms)
+    script = w.sub()
+    for t in ("Map credit", "", "", ""):
+        script.s(t)
+    script.u8(1, 1, 1, 1, 1, 0)                   # active, one-shot, easy, normal, hard, not a subroutine
+    script.i32(0)
+    true = w.sub(); true.i32(3); true.u32(m.syms.id("CONDITION_TRUE") << 8 | ASCII); true.i32(0)
+    either = w.sub(); either.chunk("Condition", 4, true)
+    script.chunk("OrCondition", 1, either)
+    show = w.sub(); show.i32(139); show.u32(m.syms.id("SHOW_MILITARY_CAPTION") << 8 | ASCII); show.i32(2)
+    for kind, i, text in ((10, 0, label), (0, seconds * 1000, "")):
+        show.i32(kind, i); show.f32(0.0); show.s(text)
+    script.chunk("ScriptAction", 2, show)
+    lists = w.sub()
+    for s in m.sides:
+        one = w.sub()
+        if s.props.val("playerName") == "PlyrCivilian":
+            one.chunk("Script", 2, script)
+        lists.chunk("ScriptList", 1, one)
+    w.chunk("PlayerScriptsList", 5, lists)
+    m.scripts = bytes(w.b)
+    return f'{label}\r\n"{name}\\nby {AUTHOR}"\r\nEnd\r\n'
+
+
 def export(m, folder, name):
-    """Write folder/name/name.map and name.tga, the layout the game expects."""
+    """Write folder/name/ with name.map, name.tga and map.str, the layout the game expects."""
     d = Path(folder) / name
     d.mkdir(parents=True, exist_ok=True)
+    (d / "map.str").write_bytes(credit(m, name).encode("cp1252"))
     m.save(d / f"{name}.map")
     preview(m, d / f"{name}.tga")
     return d / f"{name}.map"

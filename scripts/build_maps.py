@@ -1,6 +1,7 @@
 """Build maps in parallel. usage: build_maps.py [maps/NAME.py ...]   (default: all)
-Writes out/<Name>/<Name>.map + .tga and out/<file>.png"""
-import importlib.util, sys
+Writes out/<Name>/ (.map, .tga, map.str) and out/<file>.png; building all also writes
+out/zerohour-maps.zip, one folder per map."""
+import importlib.util, sys, zipfile
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 from zhmap import build
@@ -22,3 +23,7 @@ if __name__ == "__main__":
     ps = [Path(a).resolve() for a in sys.argv[1:]] or sorted((ROOT / "maps").glob("*.py"))
     with ProcessPoolExecutor(6) as ex:
         for r in ex.map(one, ps): print(r, flush=True)
+    if not sys.argv[1:]:
+        with zipfile.ZipFile(ROOT / "out/zerohour-maps.zip", "w", zipfile.ZIP_DEFLATED) as z:
+            for f in sorted((ROOT / "out").glob("[[]zulu]*/*")):
+                z.write(f, f.relative_to(ROOT / "out"))

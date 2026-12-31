@@ -1,17 +1,52 @@
 # Our maps
 
-All 4v4, players 1-4 against 5-8, exactly symmetric. None tested in the game yet.
+Design record for every map in `maps/`. **Add a row and a section for each new map, and
+update them when a map changes.** Numbers come from `zhmap compare out/*/*.map`.
+All are 4v4 by [zulu] Modus and exactly symmetric.
 
-| Map | Theme | Layout | $/player | Front |
-|---|---|---|---|---|
-| Frostbite Shelf | snow | two shelves over a diagonal frozen valley, three ramps each | 39,375 | 500 |
-| Lantern Crossing | Chinese town | cross-spawn corners around a central town | 54,375 | 3,080 (1,540 per corner) |
-| Pinwheel River | temperate | S-shaped river, two fords, two edge lanes, island | 65,625 | 1,660 |
-| Meridian City | urban, evening | west v east, canal with three crossings | 78,750 | 540 |
-| Sirocco Basin | desert | facing arcs over open dunes and an oasis | 95,625 | 2,880 |
+| Map | Theme | Size | Layout | $/player | Docks | Oil | Front | Openness | Garrisons |
+|---|---|---|---|---|---|---|---|---|---|
+| [zulu] Frostbite Shelf | snow | 4400x4400 | two high shelves over a diagonal frozen valley | 42,188 (low) | 10 | 8 | 500 | tight | 20 |
+| [zulu] Lantern Crossing | Chinese town | 4200x4200 | two players per corner around a central town | 60,000 (medium) | 16 | 8 | 2,310 | open edges, dense middle | 64 |
+| [zulu] Pinwheel River | temperate river | 4800x4000 | S-shaped river, five ways across | 67,500 (medium) | 16 | 8 | 1,660 | medium | 4 |
+| [zulu] Meridian City | urban, evening | 5600x3400 | west v east over a canal with three bridges | 82,500 (high) | 20 | 8 | 1,180 | street fighting | 130 |
+| [zulu] Sirocco Basin | desert | 4800x4400 | facing arcs over open dunes | 95,625 (highest) | 24 | 10 | 2,900 | very open | 50 |
 
 Front is the narrowest total width between the teams. The 4v4 reference maps run
-480-1,830 and 45,000-75,938 per player, so Frostbite is poorer, and Meridian and
-Sirocco richer, than anything in the current rotation.
+480-1,830 and 45,000-75,938 per player.
 
-## Feedback
+## Design decisions
+
+**Frostbite Shelf.** Poor and defensive: three staggered ramps per shelf, each with a bunker.
+Two docks, two five-crate clusters, four oils and the reinforcement pad are down in the
+valley, so teams must leave the shelf to grow. A hamlet surrounds each forward oil.
+
+**Lantern Crossing.** Every corner is the same, turned 90 degrees, because the game may put
+teams west v east or north v south. The town is the prize: four docks on the plaza and an
+oil in each block. Buildings follow a loose grid, as in a planned town.
+
+**Pinwheel River.** Everyone's right flank is forward and left flank is back. The island has
+two docks, two oils and the refinery. Crate clusters pull players into the edge lanes.
+
+**Meridian City.** Rich, but the canal funnels everything over three wide bridges, with the
+only hospital on the middle one. Every city block holds a dock, oil or crates.
+
+**Sirocco Basin.** The richest and most open, for large armies. Only buttes give cover.
+Each village holds a dock, an oil and six crates, halfway between the teams.
+
+## Rules learned from play tests
+- Crates come in clusters worth 15,000 or more (four small piles), never one or two alone.
+- Buildings need a prize among them (dock, crates, oil, hospital) or everyone avoids them.
+- Turn buildings and place them irregularly (`Canvas.village`). Only formal towns may
+  follow a loose grid (`Canvas.town_block` with `jitter`).
+- Allies always start together: the game spaces enemies as far apart as it can, then groups
+  each team. Cross-spawn layouts do not work. `zhmap info` lists the splits it can pick.
+- Bridges and main crossings: 360 or wider.
+- Names start with `[zulu]`, and a caption credits [zulu] Modus at the start.
+
+`zhmap validate` checks the crate, building and team-split rules.
+
+## Feedback log
+- **Round 1, all five maps:** lone crates, buildings in grids, nothing to fight for in the
+  towns, narrow bridges on Meridian, no hospital, cross-spawn on Lantern impossible. All
+  addressed above. AI attack routes also ran the wrong way round and were fixed.

@@ -7,13 +7,15 @@ rebuild, never hand-edit a generated `.map`. Status and next steps: `docs/PLAN.m
 ## Commands
 ```
 uv venv .venv --python 3.12 && uv pip install -e '.[dev]'   # setup
-.venv/bin/python scripts/build_maps.py [maps/x.py]   # build + validate -> out/<Name>/, out/x.png
+.venv/bin/python scripts/build_maps.py [maps/x.py]   # build + validate -> out/<Name>/, out/x.png, zip
 .venv/bin/zhmap validate MAP...                  # engine and gameplay faults
 .venv/bin/zhmap info MAP                         # per-player balance
 .venv/bin/zhmap compare MAP...                   # markdown table across maps
 .venv/bin/zhmap render MAP out.png --scale 3     # add --blocked to tint impassable ground
 .venv/bin/python -m pytest -q -n 8               # tests, about 10 s
 ```
+Every map has a row and design notes in `docs/maps.md`, plus rules from play tests: read it before
+designing, update it whenever a map is added or changed.
 After changing a map: build, `validate`, `info`, then render and look at the PNG.
 Reference maps are git-ignored. To fetch them again:
 `scripts/radarvan_capture.py refs/stats map-stats manage-maps`, then `scripts/fetch_refs.py 8`.
@@ -37,12 +39,15 @@ These use the site as a logged-out visitor; the API itself needs a key.
   Cell data turns on `a[:-1, :-1]`.
 - Texture order in `new_map` is blend priority: later textures blend over earlier ones.
 - Teams are always players 1-4 v 5-8. Pass `--halves` to `info`, `render`, `validate` for our maps;
-  without it teams are guessed, which is wrong for cross-spawn maps.
+  without it teams are guessed.
+- With random starts the game always groups allies (`analyze.engine_splits` ports its solver).
+- Map names start with `[zulu]`. `build.export` adds the credit caption and its `map.str`; without
+  that file the game shows `MISSING: '<label>'`, so the label itself is a readable credit.
 - `render` shows building footprints: red can be garrisoned, grey cannot. Building sizes come from
   `scripts/learn_objects.py`. Roads join only where segment ends coincide.
 - Supplies, tech and buildings need `owner="teamPlyrCivilian"`.
-- Starts are waypoints `Player_1_Start`...; AI players use paths `Center<n>`, `Flank<n>`,
-  `Backdoor<n>` and areas `InnerPerimeter<n>`, `OuterPerimeter<n>`.
+- Starts are waypoints `Player_1_Start`...; AI attackers follow paths `Center<n>`, `Flank<n>`,
+  `Backdoor<n>` INTO base n (last point nearest the base); also areas `InnerPerimeter<n>`, `OuterPerimeter<n>`.
 - Only use textures and objects in `data/known.json`; others may not exist in the game.
 - Dock 30,000, pile 11,250, small pile 3,750 (75 per box).
 

@@ -1,24 +1,26 @@
 """Meridian City - 4v4, 5600 x 3400, west (1-4) against east (5-8).
 
 Urban, evening. Plenty of money but little room: a concrete canal cuts the city in
-half and only three avenues cross it. Blocks of tall buildings on both banks can be
-garrisoned, with alleys between them for tanks.
+half and only three wide bridges cross it, with a hospital on the middle one. Every
+city block has a dock, oil or crates among its buildings.
 """
 import numpy as np
 
 from zhmap import build
 from zhmap.design import Canvas, box, ellipse, step
 
-NAME = "Meridian City"
+NAME = "[zulu] Meridian City"
 W, H = 5600, 3400
 BED, GRASS, PARK, PAVE, DIRT, PLAZA, ASPHALT, WALL = range(8)
 TEX = ["DirtType2", "GrassMediumType30", "GrassMediumType33", "ConcreteMediumType1", "DirtMediumType5", "CobblestoneType1",
        "AsphaltType1", "ConcreteType3"]
 AVENUES, CROSS, STREETS = (620, 1700, 2780), (1160, 2240), (1960, 2520)
+BRIDGES = (180, 260, 180)                         # half width of each crossing
 DOCKS = [(170, 500), (170, 2900), (1120, 330), (1120, 3070),              # main
          (200, 1400), (200, 2000), (1500, 1390), (1500, 2010),            # second
          (2240, 1420), (2240, 1980)]                                      # downtown
-OIL = [(800, 1540), (1740, 1160), (2240, 330), (1740, 2240)]
+OIL = [(800, 1540), (1740, 1160), (2240, 330), (2240, 3070)]
+CRATES = [(2240, 900), (2240, 2500)]
 MOUNDS = [(900, 1130, 60, 110, 25), (900, 2270, 60, 110, -25)]
 
 
@@ -32,7 +34,7 @@ def make():
     z = 64 + broad * 2 * quiet
     mound = lambda x, y: np.max([step(ellipse(x, y, *r) + 8, 30) for r in MOUNDS], axis=0)
     z += c.all(mound, wx, wy) * (60 + 8 * rough)
-    crossing = np.min([np.abs(c.Y - y) for y in AVENUES], axis=0) - 105
+    crossing = np.min([np.abs(c.Y - y) - w for y, w in zip(AVENUES, BRIDGES)], axis=0)
     canal = np.maximum(np.abs(c.X - W / 2) - 115, -crossing)
     z += (18 - z) * step(canal, 16)
     c.set_height(z, border=0)
@@ -53,33 +55,37 @@ def make():
         cls[(np.abs(u - 480) < 40) & (v > 560) & (v < H - 560)] = PAVE
         for p in c.starts: cls[box(u, v, p[0] - 130, p[1] - 130, p[0] + 130, p[1] + 130) < 0] = PAVE
         for p in DOCKS[:8] + OIL: cls[box(u, v, p[0] - 90, p[1] - 90, p[0] + 90, p[1] + 90) < 0] = PAVE
-        for p in DOCKS[8:]: cls[box(u, v, p[0] - 130, p[1] - 130, p[0] + 130, p[1] + 130) < 0] = PLAZA
+        for p in DOCKS[8:] + CRATES: cls[box(u, v, p[0] - 130, p[1] - 130, p[0] + 130, p[1] + 130) < 0] = PLAZA
     cls[((d_av < 36) & (x > 880) & (x < W - 880)) | ((d_st < 32) & (y > 588) & (y < H - 588))
         | ((d_cr < 32) & (d_st < 999) & (((x > 1930) & (x < 2550)) | ((x < W - 1930) & (x > W - 2550))))] = ASPHALT
-    gap = np.min([np.abs(y - a) for a in AVENUES], axis=0) - 105
+    gap = np.min([np.abs(y - a) - w for a, w in zip(AVENUES, BRIDGES)], axis=0)
     cls[(np.abs(x - W / 2) < 165) & (gap > -40)] = WALL
     cls[(np.abs(x - W / 2) < 105) & (gap > 10)] = BED
+    cls[box(x, y, W / 2 - 170, H / 2 - 200, W / 2 + 170, H / 2 + 200) < 0] = PLAZA
     cls[(c.all(mound, wx + 5, wy + 5) > .3)] = DIRT
     c.set_textures(cls)
     build.area(c.m, "Canal", [(W / 2 - 130, -200), (W / 2 + 130, -200), (W / 2 + 130, H + 200), (W / 2 - 130, H + 200)], water_z=24)
 
     c.add_starts()
     for i, p in enumerate(DOCKS): c.place("SupplyDock", *p, 90 if i in (2, 3) else 0)
-    for p in ((330, 1420), (330, 1980), (1640, 1380), (1640, 2020)): c.place("SupplyPileSmall", *p)
+    for p in CRATES: c.crates(*p, 4)
+    c.place("TechHospital", W / 2, H / 2)
     for p in OIL: c.place("TechOilDerrick", *p)
     c.place("TechReinforcementPad", 1080, 1900)
     r = "TwoLaneDarkDotted"
     c.road(r, [(900, 620), (1960, 620), (2520, 620), (W - 2520, 620), (W - 1960, 620), (W - 900, 620)])
-    c.road(r, [(900, 1700), (1960, 1700), (2520, 1700), (W / 2, 1700)])
+    c.road(r, [(900, 1700), (1960, 1700), (2520, 1700), (2620, 1700)])
     for s in STREETS: c.road(r, [(s, a) for a in (620, 1160, 1700, 2240, 2780)])
     for a in CROSS: c.road(r, [(1960, a), (2520, a)])
     tall = ["CivilianHighrise01", "CivilianHighrise02", "StanHotel01", "StanApartment02", "IndustrialBuilding02", "GermanTownHall"]
     low = ["ConvienceStore", "GermanTownHouse1", "GermanTownHouse2", "GermanPub02", "StanApartment02", "WaterfrontWherehouse01"]
-    avoid = [(*p, 105) for p in DOCKS[8:]] + [(*OIL[2], 75)]
+    avoid = [(*p, 105) for p in DOCKS[8:] + CRATES] + [(*p, 75) for p in OIL[2:]]
+    # mostly along the streets but never quite straight, some at odd angles
+    lean = lambda *_: c.rng.integers(4) * 90 + (c.rng.uniform(25, 65) if c.rng.random() < .3 else c.rng.normal(0, 11))
     for y0, y1, kinds in ((60, 555, low + tall), (690, 1105, tall), (1215, 1635, tall + low), (1765, 2185, tall + low), (2295, 2715, tall), (2845, 3340, low + tall)):
-        c.town_block(2015, y0, 2470, y1, kinds, gap=76, avoid=avoid)
-    c.town_block(2570, 700, 2670, 1600, ["WaterfrontWherehouse01", "WaterfrontWherehouse02"], gap=90)
-    c.town_block(2570, 1800, 2670, 2700, ["WaterfrontWherehouse01", "WaterfrontWherehouse02"], gap=90)
+        c.village((2010, y0, 2475, y1), kinds, 13, lean, 48, avoid)
+    for y0, y1 in ((830, 1420), (1980, 2570)):
+        c.village((2560, y0, 2680, y1), ["WaterfrontWherehouse01", "WaterfrontWherehouse02"], 4, lambda *_: c.rng.normal(0, 9), 70)
     cars = ["CarSedan01", "CarCompact", "CarSUV01", "CarTaxiCab01", "CarLuxury01"]
     for i, (x0, y0, d) in enumerate(((1200, 607, 180), (1700, 633, 0), (2200, 607, 180), (1300, 1687, 180), (2300, 1713, 0), (1973, 900, 90),
                                      (1947, 2050, 270), (2533, 1400, 90), (2507, 2480, 270), (1500, 2767, 180), (2250, 2793, 0))):

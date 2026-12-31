@@ -6,7 +6,8 @@ import numpy as np
 import pytest
 
 from zhmap import build
-from zhmap.analyze import cell_of, passable, snap
+from zhmap.analyze import cell_of, engine_splits, passable, snap
+from zhmap.cli import HALVES
 from zhmap.mapfile import ZHMap
 from zhmap.validate import validate
 
@@ -66,7 +67,7 @@ def test_generated_map(path):
     m = load(path)
     raw = m.dump()
     assert ZHMap.parse(raw).dump() == raw
-    err, warn = validate(m)
+    err, warn = validate(m, HALVES)
     assert not err and not warn
     assert (m.height == m.height[::-1, ::-1]).all()
     c = m.stored_cliffs()[:-1, :-1]
@@ -90,3 +91,25 @@ def test_ai_routes(path):
             labels.setdefault(l, []).append(snap(ok, *cell_of(m, o.x, o.y), radius=3))
     assert set(labels) == {f"{k}{n}" for k in ("Center", "Flank", "Backdoor") for n in range(1, 9)}
     assert all(p is not None for pts in labels.values() for p in pts)
+    for l, pts in labels.items():                  # attackers' way in: ends at the base it is named after
+        r, c = cell_of(m, *m.starts()[int(l[-1])])
+        d = [np.hypot(p[0] - r, p[1] - c) for p in pts]
+        assert d[-1] < 45 and d[0] > d[-1]
+
+
+def test_credit(tmp_path):
+    path = ROOT / "maps/pinwheel_river.py"
+    f = build.export(load(path), tmp_path, "[zulu] Test")
+    m = ZHMap.load(f)
+    label = b"[zulu] Test by [zulu] Modus"
+    assert f.name == "[zulu] Test.map" and label in m.scripts
+    assert ZHMap.parse(m.dump()).scripts == m.scripts
+    assert (f.parent / "map.str").read_bytes() == label + b'\r\n"[zulu] Test\\nby [zulu] Modus"\r\nEnd\r\n'
+
+
+def test_spawn_solver_on_references():
+    """Twilight Flame is a plain two-sided map: exactly one split."""
+    p = next((p for p in REFS if p.stem == "twilight_flame"), None)
+    if not p:
+        pytest.skip("references not fetched")
+    assert len(engine_splits(ZHMap.load(p))) == 1

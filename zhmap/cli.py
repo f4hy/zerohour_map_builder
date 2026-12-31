@@ -6,7 +6,7 @@ from pathlib import Path
 
 import numpy as np
 
-from .analyze import analyze
+from .analyze import analyze, engine_splits
 from .mapfile import ZHMap
 
 
@@ -20,6 +20,7 @@ HALVES = ([1, 2, 3, 4], [5, 6, 7, 8])       # how every map in maps/ numbers its
 def info(a):
     r = _an(a.map, HALVES if a.halves else None)
     print(f"{Path(a.map).stem}: {r['size'][0]}x{r['size'][1]}  teams {r['teams'][0]} vs {r['teams'][1]}")
+    print("random starts give: " + "  or  ".join(f"{x} v {y}" for x, y in engine_splits(ZHMap.load(a.map))))
     print(f"open {r['open']:.0%}  water {r['water']:.0%}  relief {r['relief']:.0f}  front {r['front']:.0f}  garrisons {r['garrisons']}  bridges {r['bridges']}  objects {r['objects']}")
     print(f"supplies ${r['cash_total']:,} ({r['docks']} docks)  by side {r['cash_side']}")
     print(f"tech {r['tech']}  by side {r['tech_side']}")

@@ -7,10 +7,11 @@
 4. Map builder with World Builder's blending rules.
 5. Five 4v4 maps, listed in `docs/maps.md`.
 
+6. Round 1 play-test feedback applied (`docs/maps.md`, feedback log).
+
 ## Next
-1. **Load the maps in the game.** Nothing here has been run in the engine yet.
-   Check: appears in the lobby, water and cliffs look right, units cross fords, causeways and
-   ramps, vehicles fit down town alleys, roads join up, AI players build and attack, docks accept collectors.
-2. Play it, record feedback in `docs/maps.md`, edit the script, rebuild.
+1. Play round 2. Check: the opening caption, AI attack routes (these were reversed before),
+   crate clusters being contested, tanks fitting between the turned buildings.
+2. Record feedback in `docs/maps.md`, edit the script, rebuild.
 3. As needed: bridges in the builder, 3-way texture blends, a diff
    command, real textures in the renderer.

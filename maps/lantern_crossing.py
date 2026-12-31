@@ -1,16 +1,15 @@
-"""Lantern Crossing - 4v4, 4200 x 4200, cross-spawn.
+"""Lantern Crossing - 4v4, 4200 x 4200, two players in each corner.
 
-Chinese town. Each team holds two opposite corners: 1-4 south-west and north-east,
-5-8 south-east and north-west. The town in the middle is full of buildings to
-occupy and is the short way between a team's two halves. All four quarters are
-identical, turned 90 degrees.
+Chinese town. All four quarters are identical, turned 90 degrees, because the game
+puts teams west v east or north v south at random; both play the same. The town in
+the middle holds four docks and four oil derricks among buildings to occupy.
 """
 import numpy as np
 
 from zhmap import build
 from zhmap.design import Canvas, box, ellipse, segment, step
 
-NAME = "Lantern Crossing"
+NAME = "[zulu] Lantern Crossing"
 S = 4200
 C = S / 2
 BED, SHORE, GRASS, LUSH, OLIVE, CROPS, PATH, STONE, CLIFF = range(9)
@@ -18,7 +17,8 @@ TEX = ["DirtType1", "SandMediumType2", "GrassMediumType8", "GrassMediumType31", 
        "DirtMediumType5", "CobblestoneType1", "CliffMediumType11"]
 TOWN = (1470, 1470, 2730, 2730)
 DOCKS = [(170, 820), (820, 170), (C, 330)]
-OIL = [(780, 780), (1870, 1370)]
+OIL = [(780, 780), (1690, 1690)]
+MARKET = (C - 165, C - 165)                       # contested dock, one per corner of the plaza
 RIDGES = [(C, 1010, 330, 85, 4), (1500, 640, 60, 120, 20), (640, 1560, 125, 60, 20)]
 POND = (1180, 1180)
 
@@ -57,7 +57,7 @@ def make():
         cls[d < 110] = BED
     cls[town < 0] = PATH
     street = np.minimum(np.abs(c.CX - C), np.abs(c.CY - C)) < 75
-    cls[(town < 0) & (street | (town > -45) | (np.hypot(c.CX - C, c.CY - C) < 260))] = STONE
+    cls[(town < 0) & (street | (town > -45) | (np.hypot(c.CX - C, c.CY - C) < 330))] = STONE
     cls[(c.all(ridge, wx + 5, wy + 5) > .4) | (c.m.cliff_mask() & (town > 0) & (cls != BED) & (cls != SHORE))] = CLIFF
     c.set_textures(cls)
     for k in range(4):
@@ -66,22 +66,21 @@ def make():
 
     c.add_starts()
     for p, d in zip(DOCKS, (0, 90, 90)): c.place("SupplyDock", *p, d)
-    c.place("SupplyPile", C - 150, C - 150, 45)
-    for p in ((290, 1560), (1560, 290)): c.place("SupplyPileSmall", *p)
+    c.place("SupplyDock", *MARKET, 45)
     for p in OIL: c.place("TechOilDerrick", *p)
     c.place("TechArtilleryPlatform", C, 680)
     c.place("Fountain1", C, C)
     big = ["AsianBank", "AsianOffice02", "AsianSkyScraper01", "AsiaGovernmentBuilding", "AsianNightClub", "AsianTVStation"]
     shops = ["AsianRetailStore01", "AsianElectricRetail", "AsianHotel01", "AsianOffice01", "ChinaRetail01", "ChinaRetail02",
              "ChinaRetail03", "AsianArcade", "AsiaApartment02", "AsiaTownHall01"]
-    plaza = [(C, C, 250)]
-    c.town_block(1530, 1530, 1760, 1720, big, gap=54, avoid=plaza)
-    c.town_block(1530, 1530, 2010, 2010, shops, gap=54, avoid=plaza)
+    plaza = [(C, C, 330), (*OIL[1], 85)]
+    c.town_block(1530, 1530, 1760, 1720, big, gap=50, avoid=plaza, jitter=5)
+    c.town_block(1530, 1530, 2010, 2010, shops, gap=50, avoid=plaza, jitter=7)
     for x, y, n, d in ((300, 1420, "ChineeseFireworksFactory", 0), (1420, 260, "AsianApartment01", 90), (1080, 960, "ChineeseSpyPost", 45)):
         if c.fits(n, x, y, d): c.place(n, x, y, d)
     for q in (1560, 1700, 1840, 1960):
         for side in (-62, 62): c.place("AsianStreetLight", C + side, q, 0 if side < 0 else 180, "team")
-    for n, x, y, d in (("CarAsian1", 2070, 1620, 90), ("CarAsian2", 2130, 1780, 270), ("AsianFruitStand03", 1930, 1900, 45), ("AsianFruitStand02", 1900, 1935, 45)):
+    for n, x, y, d in (("CarAsian1", 2070, 1620, 90), ("CarAsian2", 2130, 1780, 270), ("AsianFruitStand03", 1990, 1830, 20), ("AsianFruitStand02", 1825, 1985, 65)):
         c.place(n, x, y, d, "team")
     c.scatter(["TreeWillow01", "TreeWillow02", "TreeWillow03"], 4, 9, spread=140, gap=50, on=TEX[2:5], centers=[POND])
     c.scatter(["TreeCherryBlossom01", "TreeCherryBlossom02"], 22, 6, on=TEX[2:5])

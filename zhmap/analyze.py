@@ -174,6 +174,31 @@ def split_teams(dist):
     return best[1], best[2]
 
 
+def engine_splits(m):
+    """Every way the game may split the starts into two full teams when positions are
+    random (assignStartPositionsGlobal in RandomAssign.cpp): keep splits whose closest
+    enemies are within 10% of the farthest possible, then those within 10% of the
+    tightest teams. The game picks one of these at random. Buildings are ignored, as there."""
+    z = m.height * ZSCALE
+    c = np.stack([z[:-1, :-1], z[1:, :-1], z[:-1, 1:], z[1:, 1:]])
+    ok = np.zeros(m.height.shape, bool)
+    ok[:-1, :-1] = c.max(0) - c.min(0) <= 9.8
+    ok &= playable(m) & ~water_mask(m)
+    num, pts = list(m.starts()), list(m.starts().values())
+    f, n = fields(m, ok, pts), len(pts)
+    d = np.array([[f[i][snap(ok, *cell_of(m, *p)) or (0, 0)] for p in pts] for i in range(n)])
+    d = np.where(np.isfinite(d), d, 1e6)
+    out = []
+    for rest in itertools.combinations(range(1, n), n // 2 - 1):
+        A = (0, *rest)
+        B = tuple(i for i in range(n) if i not in A)
+        out.append((min(d[i][j] for i in A for j in B), sum(d[i][j] for T in (A, B) for i, j in itertools.combinations(T, 2)), A, B))
+    far = max(o[0] for o in out)
+    out = [o for o in out if o[0] >= .9 * far]
+    tight = min(o[1] for o in out)
+    return [([num[i] for i in A], [num[i] for i in B]) for _, s, A, B in out if s <= 1.1 * tight + 1]
+
+
 def analyze(m, teams=None):
     starts = m.starts()
     pts = list(starts.values())

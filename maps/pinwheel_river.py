@@ -4,17 +4,16 @@ An S-shaped river splits the map. It bends toward each team on its left and
 away on its right, so everyone's right flank is forward and left flank is back.
 Five ways across: two dry edge lanes, two fords, and the central island.
 Everything is placed for the south team and rotated 180 degrees for the north.
-
-usage: python maps/pinwheel_river.py [OUT_DIR]
 """
 import math
-import sys
 
 import numpy as np
 from scipy import ndimage
 
 from zhmap import build
+from zhmap.design import approach_paths, crate_ring
 
+NAME = "[zulu] Pinwheel River"
 W, H, CX, CY = 4800, 4000, 2400, 2000
 PLAIN, WATER_Z = 72, 26                       # height steps (x0.625), world units
 TEX = ["DirtType1", "SandMediumType2", "GrassMediumType30", "GrassMediumType8", "GrassMediumType34",
@@ -25,7 +24,7 @@ STARTS = [(620, 560), (1840, 520), (3040, 640), (4220, 1080)]
 DOCKS = [((230, 260), 45), ((2140, 160), 90), ((3340, 270), 90), ((4600, 790), 180),      # main
          ((640, 1230), 90), ((2420, 960), 90), ((4500, 1690), 180),                       # second
          ((2220, 1850), 45)]                                                              # island
-PILES = [(1500, 180), (1560, 160), (2820, 260), (2760, 280), (3300, 1000), (3360, 1010)]
+PILES = crate_ring(260, 1830, 4) + crate_ring(3500, 1020, 4)      # west edge lane, beside the mesa ramp
 OIL = [(300, 1480), (2680, 1180), (3370, 1400)]
 GUNS = (3170, 1390)
 BUNKERS = [((1080, 1290), 90), ((3390, 1960), 90)]
@@ -209,15 +208,11 @@ def objects(m):
 
 def ai(m):
     """Approach paths and base areas for computer players."""
-    west, east = [(1270, 1500), (1270, 1750), (1270, 2100)], [(3530, 2000), (3530, 2450), (3530, 2750)]
-    edge_w, edge_e = [(200, 1200), (200, 1800), (200, 2500)], [(4620, 1500), (4620, 2100), (4620, 2700)]
-    mid = [(2300, 1200), (2230, 1540), (2400, 2150)]
-    routes = {1: (west, edge_w, mid), 2: (mid, west, east), 3: (mid, east, west), 4: (east, edge_e, mid)}
     rot = lambda ps: [(W - x, H - y) for x, y in ps]
-    for p, rs in routes.items():
-        for label, r in zip(("Center", "Flank", "Backdoor"), rs):
-            build.path(m, f"{label}{p}", r)
-            build.path(m, f"{label}{p + 4}", rot(r))
+    for i, p in enumerate(STARTS, 1):
+        for label, pts in approach_paths(m, p, rot(STARTS)).items():
+            build.path(m, f"{label}{i}", pts)
+            build.path(m, f"{label}{i + 4}", rot(pts))
     for i, (x, y) in enumerate(STARTS, 1):
         for name, r in (("InnerPerimeter", 330), ("OuterPerimeter", 520)):
             x0, x1, y0, y1 = max(x - r, 10), min(x + r, W - 10), max(y - r, 10), min(y + r, H - 10)
@@ -235,6 +230,3 @@ def make():
     ai(m)
     return m
 
-
-if __name__ == "__main__":
-    print(build.export(make(), sys.argv[1] if len(sys.argv) > 1 else "out", "Pinwheel River"))
