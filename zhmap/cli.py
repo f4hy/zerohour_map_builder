@@ -73,6 +73,16 @@ def validate_cmd(a):
     raise SystemExit(bool(bad))
 
 
+def fair_cmd(a):
+    from .fair import report, routes
+    m = ZHMap.load(a.map)
+    lines, bad = report(m, HALVES)
+    print("\n".join(lines))
+    mid = [np.mean([m.starts()[n] for n in t], axis=0) for t in HALVES]
+    print("separate routes between the teams (length, middle):", *(f"{d:,.0f} at {x},{y};" for d, (x, y) in routes(m, *mid)))
+    print("fair" if not bad else "NOT FAIR: " + "; ".join(bad))
+
+
 def main():
     ap = argparse.ArgumentParser(prog="zhmap", description=__doc__)
     sub = ap.add_subparsers(required=True)
@@ -84,5 +94,6 @@ def main():
     s = sub.add_parser("validate", help="check a map for engine and gameplay faults"); s.add_argument("maps", nargs="+"); s.set_defaults(f=validate_cmd)
     for name in ("info", "render", "validate"):
         sub.choices[name].add_argument("--halves", action="store_true", help="teams are 1-4 v 5-8, do not guess")
+    s = sub.add_parser("fair", help="compare what teams 1-4 and 5-8 get"); s.add_argument("map"); s.set_defaults(f=fair_cmd)
     a = ap.parse_args()
     a.f(a)

@@ -1,5 +1,7 @@
 """Layout helpers for symmetric maps. A map script describes one side; Canvas
-repeats it: sym=2 is a 180-degree turn, sym=4 quarter turns on a square map."""
+repeats it: sym=2 is a 180-degree turn, sym=4 quarter turns on a square map.
+sym=1 is a map whose sides differ: list all eight starts, 1-4 then 5-8, use fit() to
+place resources by travel distance, and check the result with zhmap.fair."""
 import json
 import math
 import struct
@@ -59,6 +61,20 @@ def separation(p, q):
         u, v = P @ ax, Q @ ax
         best = max(best, u.min() - v.max(), v.min() - u.max())
     return best
+
+
+def curve(pts, every=130):
+    """Smooth line through the points (Catmull-Rom); the given points stay on it, so
+    roads that share a point join there."""
+    p = [np.array(q, float) for q in pts]
+    p = [2 * p[0] - p[1], *p, 2 * p[-1] - p[-2]]
+    out = [tuple(p[1])]
+    for a, b, c, d in zip(p, p[1:], p[2:], p[3:]):
+        n = max(1, round(np.linalg.norm(c - b) / every))
+        for t in np.arange(1, n + 1) / n:
+            q = .5 * (2 * b + (c - a) * t + (2 * a - 5 * b + 4 * c - d) * t ** 2 + (3 * b - a - 3 * c + d) * t ** 3)
+            out.append(tuple(c) if t == 1 else tuple(q))
+    return [(float(x), float(y)) for x, y in out]
 
 
 def crate_ring(x, y, n, r=48):
@@ -202,6 +218,10 @@ class Canvas:
         h = m.height[r0:r1 + 2, c0:c1 + 2].astype(int)
         if flat and (h.max() - h.min() > 5 or self.cliffs[r0:r1 + 1, c0:c1 + 1].any()):
             return False
+        if getattr(self, "_wet", (None,))[0] != len(m.triggers):
+            self._wet = len(m.triggers), analyze.water_mask(m)
+        if flat and self._wet[1][r0:r1 + 1, c0:c1 + 1].any():
+            return False
         me = (x, y, deg, a, b)
         near = [q for q in self.solid if math.hypot(q[0] - x, q[1] - y) < math.hypot(a, b) + math.hypot(q[3], q[4]) + gap]
         twins = [(*self.turn(x, y, k), deg + k * 360 / self.sym, a, b) for k in range(1, self.sym)]
@@ -288,6 +308,32 @@ class Canvas:
                 build.add(self.m, name, *a).flags = 2
                 build.add(self.m, name, *b).flags = 4
 
+    def bridge(self, name, p, q):
+        """A real, destroyable bridge. Both ends must stand on level, equal banks."""
+        for (x, y), flag in ((p, 0x10), (q, 0x20)):
+            build.add(self.m, name, x, y).flags = flag
+        for t in np.linspace(0, 1, 8):
+            self.keep.append((p[0] + (q[0] - p[0]) * t, p[1] + (q[1] - p[1]) * t, 110))
+
+    def fit(self, name, x, y, goal, reach=200, deg=0.0, gap=25):
+        """Best spot for a resource within reach of (x, y). goal(d) gets ground distances
+        from every start (d[0] is player 1) and returns the error to minimise."""
+        if not hasattr(self, "_dist") or self._dist[0] is not self.m.height:
+            self._dist = self.m.height, analyze.fields(self.m, analyze.passable(self.m), self.starts)
+        best = None
+        for px in np.arange(x - reach, x + reach + 1, 20):
+            for py in np.arange(y - reach, y + reach + 1, 20):
+                off = math.hypot(px - x, py - y)
+                if off > reach or not self.fits(name, px, py, deg, gap):
+                    continue
+                r, c = analyze.cell_of(self.m, px, py)
+                err = goal(self._dist[1][:, r, c]) + .15 * off
+                if np.isfinite(err) and (best is None or err < best[0]):
+                    best = err, float(px), float(py)
+        if best is None:
+            raise ValueError(f"no room for {name} near {x:.0f},{y:.0f}")
+        return best[1:]
+
     # -- players
     def number(self, i, k):
         """Player number: copy k of start i. Team 1 is always 1-4, team 2 is 5-8."""
@@ -304,7 +350,8 @@ class Canvas:
         """Routes and base areas the computer players look for."""
         m, S = self.m, self.m.starts()
         for i, p in enumerate(self.starts):
-            for label, pts in approach_paths(m, p, [S[e] for e in range(5, 9)]).items():
+            foes = range(1, 5) if self.sym == 1 and i >= 4 else range(5, 9)
+            for label, pts in approach_paths(m, p, [S[e] for e in foes]).items():
                 for k in range(self.sym):
                     build.path(m, f"{label}{self.number(i, k)}", [self.turn(*pt, k) for pt in pts])
             for k in range(self.sym):

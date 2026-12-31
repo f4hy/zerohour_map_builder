@@ -6,6 +6,7 @@ import numpy as np
 
 from .analyze import OBJECTS, SUPPLY, TECH, analyze, buildings, cell_of, engine_splits, fields, passable, snap
 from .build import KNOWN
+from .fair import report
 
 
 def _overlap(p, q):
@@ -122,9 +123,7 @@ def validate(m, teams=None):
     if teams and sorted(map(sorted, teams)) not in [sorted(map(sorted, s)) for s in splits]:
         warn.append(f"with random starts the game never picks teams {teams[0]} v {teams[1]}, but {splits[:3]}")
     for s in splits if teams else []:              # every split the game may pick must be fair
-        c = analyze(m, s)["cash_side"]
-        if abs(c["A"] - c["B"]) > .05 * max(c["A"], c["B"], 1):
-            warn.append(f"supplies by side if the game picks {s[0]} v {s[1]}: {c['A']:,} vs {c['B']:,}")
+        warn += [f"if the game picks {s[0]} v {s[1]}: {b}" for b in report(m, s)[1]]
     r = analyze(m, teams)
     if not np.isfinite(r["dist"]).all():
         warn.append("some starts are not connected by ground")

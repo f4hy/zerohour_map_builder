@@ -1,4 +1,6 @@
 """The builder must agree with World Builder, and generated maps must be sound."""
+import copy
+import functools
 import importlib.util
 from pathlib import Path
 
@@ -6,7 +8,7 @@ import numpy as np
 import pytest
 
 from zhmap import build
-from zhmap.analyze import cell_of, engine_splits, passable, snap
+from zhmap.analyze import cell_of, engine_splits, fields, passable, snap
 from zhmap.cli import HALVES
 from zhmap.mapfile import ZHMap
 from zhmap.validate import validate
@@ -56,10 +58,16 @@ def test_tiles_and_blends_match_world_builder(path):
         assert good / total > .9, f"{good}/{total}"
 
 
-def load(p):
+@functools.cache
+def _made(p):
     spec = importlib.util.spec_from_file_location(p.stem, p)
     mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
     return mod.make()
+
+
+def load(p):
+    """The built map; each script runs once per process, tests get their own copy."""
+    return copy.deepcopy(_made(p))
 
 
 @pytest.mark.parametrize("path", sorted((ROOT / "maps").glob("*.py")), ids=lambda p: p.stem)
@@ -68,7 +76,9 @@ def test_generated_map(path):
     raw = m.dump()
     assert ZHMap.parse(raw).dump() == raw
     err, warn = validate(m, HALVES)
-    assert not err and not warn
+    assert not err and not warn                    # includes the fairness report for both teams
+    if "sym=1" in path.read_text():
+        return
     assert (m.height == m.height[::-1, ::-1]).all()
     c = m.stored_cliffs()[:-1, :-1]
     assert (c == c[::-1, ::-1]).all()
@@ -121,6 +131,28 @@ def test_diagonal_wall_blocks():
     from scipy.sparse import csgraph
     ok = ~np.eye(6, dtype=bool)
     assert csgraph.connected_components(graph(ok), directed=False)[1].reshape(6, 6)[0, 5] != csgraph.connected_components(graph(ok), directed=False)[1].reshape(6, 6)[5, 0]
+
+
+def test_fairness_report_notices_a_missing_dock():
+    from zhmap.fair import report
+    m = load(ROOT / "maps/pinwheel_river.py")
+    assert not report(m, HALVES)[1]
+    m.objects.remove(next(o for o in m.objects if o.name == "SupplyDock"))
+    assert any("supplies" in b for b in report(m, HALVES)[1])
+
+
+def test_breakwater_ways_in():
+    """Each of the five ways into the city must work with the other four closed."""
+    spec = importlib.util.spec_from_file_location("bw", ROOT / "maps/breakwater.py")
+    mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
+    m = load(ROOT / "maps/breakwater.py")
+    ok, S = passable(m), m.starts()
+    y, x = (np.mgrid[:m.h, :m.w] - m.border + .5) * 10
+    a, r = mod.polar(x, y)
+    for name, (lo, hi) in mod.WAYS_IN.items():
+        only = ok & ~((abs(r - mod.RING) < 70) & ~((a > lo) & (a < hi)))
+        d = fields(m, only, [S[5]])[0]
+        assert all(np.isfinite(d[cell_of(m, *S[n])]) for n in (1, 2, 3, 4, 8)), f"{name} is shut"
 
 
 def test_credit(tmp_path):

@@ -10,9 +10,10 @@ uv venv .venv --python 3.12 && uv pip install -e '.[dev]'   # setup
 .venv/bin/python scripts/build_maps.py [maps/x.py]   # build + validate -> out/<Name>/, out/x.png, zip
 .venv/bin/zhmap validate MAP...                  # engine and gameplay faults
 .venv/bin/zhmap info MAP                         # per-player balance
+.venv/bin/zhmap fair MAP                         # what teams 1-4 and 5-8 get, for uneven maps
 .venv/bin/zhmap compare MAP...                   # markdown table across maps
 .venv/bin/zhmap render MAP out.png --scale 3     # add --blocked to tint impassable ground
-.venv/bin/python -m pytest -q -n 8               # tests, about 10 s
+.venv/bin/python -m pytest -q -n 8               # tests, about a minute
 ```
 Every map has a row and design notes in `docs/maps.md`, plus rules from play tests: read it before
 designing, update it whenever a map is added or changed.
@@ -25,8 +26,9 @@ These use the site as a logged-out visitor; the API itself needs a key.
 - `zhmap/mapfile.py` format reader/writer (`ZHMap`), `refpack.py` compression
 - `zhmap/analyze.py` passability, distances, supplies; `validate.py`; `render.py`
 - `zhmap/build.py` create maps: `new_map`, `paint`, `add`, `waypoint`, `path`, `area`, `export`
-- `zhmap/design.py` `Canvas`: symmetry (half or quarter turn), buildings, town blocks, roads, AI routes.
+- `zhmap/design.py` `Canvas`: symmetry (half turn, quarter turn, or none with `sym=1` and `fit()`), buildings, town blocks, roads, AI routes.
   New maps use this; `maps/pinwheel_river.py` predates it
+- `zhmap/fair.py` compares the two teams of a map whose sides differ
 - `zhmap/data/` facts learned from about 1,200 maps by `scripts/learn_data.py`
 - `scripts/check_pack.py DIR` round-trips every map in a folder; run it after touching `mapfile.py`
 
@@ -47,7 +49,8 @@ These use the site as a logged-out visitor; the API itself needs a key.
 - Map names start with `[zulu]`. `build.export` adds the credit caption and its `map.str`; without
   that file the game shows `MISSING: '<label>'`, so the label itself is a readable credit.
 - `render` shows building footprints: red can be garrisoned, grey cannot. Building sizes come from
-  `scripts/learn_objects.py`. Roads join only where segment ends coincide.
+  `scripts/learn_objects.py`. Bridges are object pairs flagged 16, 32 on
+  level banks (`Canvas.bridge`). Roads join only where segment ends coincide.
 - Supplies, tech and buildings need `owner="teamPlyrCivilian"`.
 - Starts are waypoints `Player_1_Start`...; AI attackers follow paths `Center<n>`, `Flank<n>`,
   `Backdoor<n>` INTO base n (last point nearest the base); also areas `InnerPerimeter<n>`, `OuterPerimeter<n>`.
