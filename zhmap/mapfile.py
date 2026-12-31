@@ -248,7 +248,7 @@ class ZHMap:
             self.blends.append((r.i32(), *r.raw(6), r.i32()))
             if r.u32() != BLEND_FLAG:
                 raise ValueError("bad blend tile flag")
-        self.cliffs = r.raw(38 * (nc - 1))
+        self.cliffs = r.raw(38 * max(nc - 1, 0))      # some maps store 0, not 1
         self.num_cliffs = nc
 
     def _r_WorldInfo(self, r, v): self.world = r.props()
@@ -387,6 +387,14 @@ class ZHMap:
         out = np.zeros(self.height.shape, bool)
         out[:-1, :-1] = c.max(0) - c.min(0) > CLIFF_LIMIT
         return out
+
+    def stored_cliffs(self):
+        """Impassable flags as saved. The pathfinder uses these, not the heights,
+        and map makers paint extra impassable cells into them."""
+        if not self.cliff_bits.size:
+            return self.cliff_mask()
+        bits = np.unpackbits(self.cliff_bits.reshape(self.h, -1), axis=1, bitorder="little")[:, :self.w]
+        return np.pad(bits, ((0, 0), (0, self.w - bits.shape[1]))).astype(bool)
 
     def pack_cliffs(self):
         """Recompute the stored cliff bits from the heights."""

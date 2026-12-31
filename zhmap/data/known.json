@@ -1,0 +1,3677 @@
+{
+"textures": {
+"AsphaltType1": {
+"count": 4,
+"width": 2,
+"color": [
+86,
+84,
+93
+]
+},
+"AsphaltType2": {
+"count": 4,
+"width": 2,
+"color": [
+115,
+118,
+112
+]
+},
+"AsphaltType3": {
+"count": 4,
+"width": 2,
+"color": [
+102,
+104,
+96
+]
+},
+"BridgeAsphaltBlend": {
+"count": 1,
+"width": 1,
+"color": [
+117,
+117,
+118
+]
+},
+"BridgeAsphaltBlend2": {
+"count": 1,
+"width": 1,
+"color": [
+126,
+127,
+129
+]
+},
+"CliffLargeType1": {
+"count": 36,
+"width": 6,
+"color": [
+149,
+142,
+125
+]
+},
+"CliffLargeType10": {
+"count": 16,
+"width": 4,
+"color": [
+189,
+164,
+114
+]
+},
+"CliffLargeType11": {
+"count": 100,
+"width": 10,
+"color": [
+192,
+164,
+108
+]
+},
+"CliffLargeType12": {
+"count": 100,
+"width": 10,
+"color": [
+186,
+159,
+109
+]
+},
+"CliffLargeType13": {
+"count": 36,
+"width": 6,
+"color": [
+158,
+154,
+126
+]
+},
+"CliffLargeType1snow": {
+"count": 36,
+"width": 6,
+"color": [
+186,
+182,
+178
+]
+},
+"CliffLargeType2": {
+"count": 36,
+"width": 6,
+"color": [
+152,
+126,
+130
+]
+},
+"CliffLargeType3": {
+"count": 36,
+"width": 6,
+"color": [
+114,
+112,
+71
+]
+},
+"CliffLargeType3b": {
+"count": 36,
+"width": 6,
+"color": [
+160,
+156,
+116
+]
+},
+"CliffLargeType4": {
+"count": 36,
+"width": 6,
+"color": [
+114,
+101,
+103
+]
+},
+"CliffLargeType5": {
+"count": 36,
+"width": 6,
+"color": [
+90,
+98,
+88
+]
+},
+"CliffLargeType6": {
+"count": 36,
+"width": 6,
+"color": [
+138,
+141,
+116
+]
+},
+"CliffLargeType6b": {
+"count": 36,
+"width": 6,
+"color": [
+146,
+149,
+110
+]
+},
+"CliffLargeType7": {
+"count": 36,
+"width": 6,
+"color": [
+142,
+140,
+128
+]
+},
+"CliffLargeType8": {
+"count": 36,
+"width": 6,
+"color": [
+146,
+147,
+136
+]
+},
+"CliffLargeType9": {
+"count": 36,
+"width": 6,
+"color": [
+181,
+155,
+108
+]
+},
+"CliffMediumType1": {
+"count": 16,
+"width": 4,
+"color": [
+138,
+143,
+123
+]
+},
+"CliffMediumType10": {
+"count": 16,
+"width": 4,
+"color": [
+128,
+130,
+127
+]
+},
+"CliffMediumType10b": {
+"count": 16,
+"width": 4,
+"color": [
+152,
+148,
+122
+]
+},
+"CliffMediumType11": {
+"count": 16,
+"width": 4,
+"color": [
+116,
+129,
+92
+]
+},
+"CliffMediumType12": {
+"count": 16,
+"width": 4,
+"color": [
+127,
+125,
+112
+]
+},
+"CliffMediumType13": {
+"count": 16,
+"width": 4,
+"color": [
+149,
+154,
+142
+]
+},
+"CliffMediumType13b": {
+"count": 16,
+"width": 4,
+"color": [
+169,
+161,
+130
+]
+},
+"CliffMediumType14": {
+"count": 16,
+"width": 4,
+"color": [
+133,
+149,
+114
+]
+},
+"CliffMediumType15": {
+"count": 16,
+"width": 4,
+"color": [
+148,
+151,
+134
+]
+},
+"CliffMediumType15b": {
+"count": 16,
+"width": 4,
+"color": [
+150,
+146,
+112
+]
+},
+"CliffMediumType15snow": {
+"count": 16,
+"width": 4,
+"color": [
+190,
+190,
+186
+]
+},
+"CliffMediumType16": {
+"count": 16,
+"width": 4,
+"color": [
+146,
+148,
+139
+]
+},
+"CliffMediumType17": {
+"count": 16,
+"width": 4,
+"color": [
+156,
+150,
+117
+]
+},
+"CliffMediumType17b": {
+"count": 16,
+"width": 4,
+"color": [
+145,
+140,
+124
+]
+},
+"CliffMediumType17bsnowy": {
+"count": 16,
+"width": 4,
+"color": [
+184,
+181,
+177
+]
+},
+"CliffMediumType18": {
+"count": 16,
+"width": 4,
+"color": [
+154,
+140,
+106
+]
+},
+"CliffMediumType19": {
+"count": 16,
+"width": 4,
+"color": [
+192,
+165,
+114
+]
+},
+"CliffMediumType2": {
+"count": 16,
+"width": 4,
+"color": [
+152,
+150,
+134
+]
+},
+"CliffMediumType20": {
+"count": 16,
+"width": 4,
+"color": [
+194,
+167,
+124
+]
+},
+"CliffMediumType21": {
+"count": 16,
+"width": 4,
+"color": [
+126,
+137,
+120
+]
+},
+"CliffMediumType22": {
+"count": 16,
+"width": 4,
+"color": [
+198,
+198,
+196
+]
+},
+"CliffMediumType23": {
+"count": 16,
+"width": 4,
+"color": [
+132,
+132,
+126
+]
+},
+"CliffMediumType24b": {
+"count": 16,
+"width": 4,
+"color": [
+187,
+173,
+144
+]
+},
+"CliffMediumType3": {
+"count": 16,
+"width": 4,
+"color": [
+140,
+141,
+134
+]
+},
+"CliffMediumType4": {
+"count": 16,
+"width": 4,
+"color": [
+138,
+141,
+130
+]
+},
+"CliffMediumType5": {
+"count": 16,
+"width": 4,
+"color": [
+138,
+139,
+129
+]
+},
+"CliffMediumType5b": {
+"count": 16,
+"width": 4,
+"color": [
+156,
+145,
+108
+]
+},
+"CliffMediumType6": {
+"count": 16,
+"width": 4,
+"color": [
+138,
+140,
+133
+]
+},
+"CliffMediumType6b": {
+"count": 16,
+"width": 4,
+"color": [
+166,
+161,
+132
+]
+},
+"CliffMediumType6c": {
+"count": 16,
+"width": 4,
+"color": [
+152,
+151,
+117
+]
+},
+"CliffMediumType6snow": {
+"count": 16,
+"width": 4,
+"color": [
+194,
+192,
+182
+]
+},
+"CliffMediumType7": {
+"count": 16,
+"width": 4,
+"color": [
+130,
+130,
+122
+]
+},
+"CliffMediumType8": {
+"count": 16,
+"width": 4,
+"color": [
+142,
+143,
+142
+]
+},
+"CliffMediumType8b": {
+"count": 16,
+"width": 4,
+"color": [
+156,
+151,
+120
+]
+},
+"CliffMediumType9": {
+"count": 16,
+"width": 4,
+"color": [
+148,
+148,
+141
+]
+},
+"CliffMediumType9b": {
+"count": 16,
+"width": 4,
+"color": [
+165,
+154,
+125
+]
+},
+"Cobble01": {
+"count": 16,
+"width": 4,
+"color": [
+135,
+122,
+99
+]
+},
+"Cobble02": {
+"count": 16,
+"width": 4,
+"color": [
+128,
+121,
+96
+]
+},
+"Cobble03": {
+"count": 16,
+"width": 4,
+"color": [
+118,
+115,
+97
+]
+},
+"Cobble04": {
+"count": 100,
+"width": 10,
+"color": [
+132,
+112,
+79
+]
+},
+"CobblestoneType1": {
+"count": 4,
+"width": 2,
+"color": [
+121,
+118,
+93
+]
+},
+"ConcreteMediumType1": {
+"count": 16,
+"width": 4,
+"color": [
+117,
+117,
+115
+]
+},
+"ConcreteMediumType1Snow": {
+"count": 16,
+"width": 4,
+"color": [
+166,
+166,
+163
+]
+},
+"ConcreteType1": {
+"count": 4,
+"width": 2,
+"color": [
+122,
+119,
+114
+]
+},
+"ConcreteType2": {
+"count": 4,
+"width": 2,
+"color": [
+132,
+130,
+121
+]
+},
+"ConcreteType3": {
+"count": 4,
+"width": 2,
+"color": [
+136,
+137,
+128
+]
+},
+"ConcreteType4": {
+"count": 4,
+"width": 2,
+"color": [
+129,
+124,
+111
+]
+},
+"ConcreteType5": {
+"count": 4,
+"width": 2,
+"color": [
+149,
+148,
+134
+]
+},
+"ConcreteType6": {
+"count": 4,
+"width": 2,
+"color": [
+162,
+162,
+150
+]
+},
+"ConcreteType7": {
+"count": 4,
+"width": 2,
+"color": [
+184,
+182,
+158
+]
+},
+"CropsType1": {
+"count": 16,
+"width": 4,
+"color": [
+109,
+110,
+68
+]
+},
+"DirtMediumType1": {
+"count": 16,
+"width": 4,
+"color": [
+87,
+88,
+86
+]
+},
+"DirtMediumType10": {
+"count": 16,
+"width": 4,
+"color": [
+174,
+143,
+99
+]
+},
+"DirtMediumType11": {
+"count": 16,
+"width": 4,
+"color": [
+146,
+130,
+102
+]
+},
+"DirtMediumType12": {
+"count": 16,
+"width": 4,
+"color": [
+194,
+157,
+91
+]
+},
+"DirtMediumType13": {
+"count": 4,
+"width": 2,
+"color": [
+186,
+148,
+80
+]
+},
+"DirtMediumType14": {
+"count": 16,
+"width": 4,
+"color": [
+131,
+127,
+112
+]
+},
+"DirtMediumType15Snow": {
+"count": 16,
+"width": 4,
+"color": [
+198,
+198,
+198
+]
+},
+"DirtMediumType2": {
+"count": 16,
+"width": 4,
+"color": [
+78,
+82,
+98
+]
+},
+"DirtMediumType3": {
+"count": 16,
+"width": 4,
+"color": [
+147,
+135,
+116
+]
+},
+"DirtMediumType4": {
+"count": 16,
+"width": 4,
+"color": [
+160,
+166,
+153
+]
+},
+"DirtMediumType5": {
+"count": 16,
+"width": 4,
+"color": [
+130,
+127,
+104
+]
+},
+"DirtMediumType6": {
+"count": 16,
+"width": 4,
+"color": [
+169,
+169,
+168
+]
+},
+"DirtMediumType7": {
+"count": 16,
+"width": 4,
+"color": [
+150,
+144,
+137
+]
+},
+"DirtMediumType8": {
+"count": 16,
+"width": 4,
+"color": [
+192,
+166,
+112
+]
+},
+"DirtMediumType9": {
+"count": 16,
+"width": 4,
+"color": [
+194,
+174,
+136
+]
+},
+"DirtSnowType1": {
+"count": 16,
+"width": 4,
+"color": [
+183,
+182,
+178
+]
+},
+"DirtType1": {
+"count": 4,
+"width": 2,
+"color": [
+101,
+92,
+70
+]
+},
+"DirtType2": {
+"count": 4,
+"width": 2,
+"color": [
+108,
+88,
+57
+]
+},
+"DirtType3": {
+"count": 4,
+"width": 2,
+"color": [
+94,
+86,
+52
+]
+},
+"Grass02": {
+"count": 100,
+"width": 10,
+"color": [
+98,
+110,
+50
+]
+},
+"GrassLargeType1": {
+"count": 36,
+"width": 6,
+"color": [
+116,
+121,
+74
+]
+},
+"GrassLargeType1Snow": {
+"count": 36,
+"width": 6,
+"color": [
+149,
+150,
+113
+]
+},
+"GrassLargeType2": {
+"count": 36,
+"width": 6,
+"color": [
+143,
+133,
+61
+]
+},
+"GrassMediumType1": {
+"count": 16,
+"width": 4,
+"color": [
+120,
+122,
+75
+]
+},
+"GrassMediumType10": {
+"count": 16,
+"width": 4,
+"color": [
+96,
+103,
+57
+]
+},
+"GrassMediumType10b": {
+"count": 16,
+"width": 4,
+"color": [
+124,
+127,
+66
+]
+},
+"GrassMediumType11": {
+"count": 16,
+"width": 4,
+"color": [
+121,
+122,
+69
+]
+},
+"GrassMediumType11b": {
+"count": 16,
+"width": 4,
+"color": [
+118,
+105,
+78
+]
+},
+"GrassMediumType12": {
+"count": 16,
+"width": 4,
+"color": [
+103,
+106,
+73
+]
+},
+"GrassMediumType12Leaves": {
+"count": 16,
+"width": 4,
+"color": [
+86,
+77,
+48
+]
+},
+"GrassMediumType13": {
+"count": 16,
+"width": 4,
+"color": [
+112,
+121,
+75
+]
+},
+"GrassMediumType13Leaves": {
+"count": 16,
+"width": 4,
+"color": [
+90,
+87,
+54
+]
+},
+"GrassMediumType13Light": {
+"count": 16,
+"width": 4,
+"color": [
+134,
+145,
+86
+]
+},
+"GrassMediumType14": {
+"count": 16,
+"width": 4,
+"color": [
+80,
+101,
+70
+]
+},
+"GrassMediumType15": {
+"count": 16,
+"width": 4,
+"color": [
+117,
+131,
+83
+]
+},
+"GrassMediumType16": {
+"count": 16,
+"width": 4,
+"color": [
+128,
+129,
+101
+]
+},
+"GrassMediumType17": {
+"count": 16,
+"width": 4,
+"color": [
+114,
+115,
+79
+]
+},
+"GrassMediumType18": {
+"count": 16,
+"width": 4,
+"color": [
+108,
+142,
+86
+]
+},
+"GrassMediumType19": {
+"count": 16,
+"width": 4,
+"color": [
+143,
+149,
+129
+]
+},
+"GrassMediumType2": {
+"count": 16,
+"width": 4,
+"color": [
+122,
+126,
+93
+]
+},
+"GrassMediumType20": {
+"count": 16,
+"width": 4,
+"color": [
+120,
+133,
+95
+]
+},
+"GrassMediumType21": {
+"count": 16,
+"width": 4,
+"color": [
+111,
+111,
+68
+]
+},
+"GrassMediumType22": {
+"count": 16,
+"width": 4,
+"color": [
+114,
+119,
+74
+]
+},
+"GrassMediumType23": {
+"count": 16,
+"width": 4,
+"color": [
+121,
+127,
+105
+]
+},
+"GrassMediumType23brown": {
+"count": 16,
+"width": 4,
+"color": [
+163,
+152,
+113
+]
+},
+"GrassMediumType24": {
+"count": 16,
+"width": 4,
+"color": [
+118,
+128,
+92
+]
+},
+"GrassMediumType25": {
+"count": 16,
+"width": 4,
+"color": [
+114,
+124,
+89
+]
+},
+"GrassMediumType26": {
+"count": 16,
+"width": 4,
+"color": [
+115,
+129,
+75
+]
+},
+"GrassMediumType27": {
+"count": 16,
+"width": 4,
+"color": [
+112,
+121,
+82
+]
+},
+"GrassMediumType27brown": {
+"count": 16,
+"width": 4,
+"color": [
+192,
+180,
+142
+]
+},
+"GrassMediumType27olive": {
+"count": 16,
+"width": 4,
+"color": [
+130,
+134,
+82
+]
+},
+"GrassMediumType28": {
+"count": 16,
+"width": 4,
+"color": [
+118,
+106,
+73
+]
+},
+"GrassMediumType29": {
+"count": 16,
+"width": 4,
+"color": [
+184,
+162,
+109
+]
+},
+"GrassMediumType3": {
+"count": 16,
+"width": 4,
+"color": [
+103,
+105,
+69
+]
+},
+"GrassMediumType30": {
+"count": 16,
+"width": 4,
+"color": [
+103,
+109,
+60
+]
+},
+"GrassMediumType31": {
+"count": 16,
+"width": 4,
+"color": [
+95,
+118,
+47
+]
+},
+"GrassMediumType32": {
+"count": 16,
+"width": 4,
+"color": [
+162,
+148,
+76
+]
+},
+"GrassMediumType33": {
+"count": 16,
+"width": 4,
+"color": [
+100,
+119,
+56
+]
+},
+"GrassMediumType34": {
+"count": 16,
+"width": 4,
+"color": [
+143,
+138,
+76
+]
+},
+"GrassMediumType35": {
+"count": 16,
+"width": 4,
+"color": [
+178,
+158,
+98
+]
+},
+"GrassMediumType36": {
+"count": 16,
+"width": 4,
+"color": [
+168,
+147,
+100
+]
+},
+"GrassMediumType37a": {
+"count": 16,
+"width": 4,
+"color": [
+106,
+117,
+45
+]
+},
+"GrassMediumType37b": {
+"count": 16,
+"width": 4,
+"color": [
+86,
+98,
+32
+]
+},
+"GrassMediumType37c": {
+"count": 16,
+"width": 4,
+"color": [
+93,
+100,
+70
+]
+},
+"GrassMediumType37d": {
+"count": 16,
+"width": 4,
+"color": [
+86,
+87,
+48
+]
+},
+"GrassMediumType37e": {
+"count": 16,
+"width": 4,
+"color": [
+117,
+124,
+56
+]
+},
+"GrassMediumType37f": {
+"count": 16,
+"width": 4,
+"color": [
+106,
+116,
+51
+]
+},
+"GrassMediumType37g": {
+"count": 16,
+"width": 4,
+"color": [
+97,
+96,
+54
+]
+},
+"GrassMediumType38a": {
+"count": 16,
+"width": 4,
+"color": [
+80,
+93,
+40
+]
+},
+"GrassMediumType4": {
+"count": 16,
+"width": 4,
+"color": [
+100,
+100,
+80
+]
+},
+"GrassMediumType5": {
+"count": 16,
+"width": 4,
+"color": [
+131,
+126,
+90
+]
+},
+"GrassMediumType6": {
+"count": 16,
+"width": 4,
+"color": [
+132,
+130,
+88
+]
+},
+"GrassMediumType7": {
+"count": 16,
+"width": 4,
+"color": [
+100,
+115,
+47
+]
+},
+"GrassMediumType8": {
+"count": 16,
+"width": 4,
+"color": [
+73,
+84,
+38
+]
+},
+"GrassMediumType9": {
+"count": 16,
+"width": 4,
+"color": [
+106,
+99,
+70
+]
+},
+"GrassType1": {
+"count": 4,
+"width": 2,
+"color": [
+78,
+94,
+48
+]
+},
+"GreeceSand01": {
+"count": 4,
+"width": 2,
+"color": [
+148,
+128,
+79
+]
+},
+"InstantShockA1": {
+"count": 100,
+"width": 10,
+"color": [
+106,
+107,
+43
+]
+},
+"InstantShockA2": {
+"count": 100,
+"width": 10,
+"color": [
+123,
+93,
+41
+]
+},
+"InstantShockB1": {
+"count": 100,
+"width": 10,
+"color": [
+124,
+108,
+56
+]
+},
+"InstantShockB2": {
+"count": 100,
+"width": 10,
+"color": [
+117,
+101,
+43
+]
+},
+"ParkingLotType1a": {
+"count": 4,
+"width": 2,
+"color": [
+81,
+82,
+67
+]
+},
+"ParkingLotType1b": {
+"count": 4,
+"width": 2,
+"color": [
+83,
+87,
+73
+]
+},
+"ParkingLotType1c": {
+"count": 4,
+"width": 2,
+"color": [
+101,
+100,
+86
+]
+},
+"ParkingLotType1d": {
+"count": 4,
+"width": 2,
+"color": [
+93,
+94,
+82
+]
+},
+"RocksMediumType1": {
+"count": 16,
+"width": 4,
+"color": [
+153,
+134,
+97
+]
+},
+"RocksMediumType1Snow": {
+"count": 16,
+"width": 4,
+"color": [
+186,
+185,
+184
+]
+},
+"RocksMediumType1Snow2": {
+"count": 16,
+"width": 4,
+"color": [
+105,
+101,
+126
+]
+},
+"RocksType1": {
+"count": 4,
+"width": 2,
+"color": [
+97,
+96,
+108
+]
+},
+"RocksType2": {
+"count": 4,
+"width": 2,
+"color": [
+112,
+114,
+116
+]
+},
+"RocksType3": {
+"count": 4,
+"width": 2,
+"color": [
+76,
+77,
+102
+]
+},
+"RocksType3blue": {
+"count": 4,
+"width": 2,
+"color": [
+68,
+74,
+119
+]
+},
+"RocksType4": {
+"count": 4,
+"width": 2,
+"color": [
+78,
+82,
+102
+]
+},
+"RocksType5": {
+"count": 4,
+"width": 2,
+"color": [
+154,
+137,
+102
+]
+},
+"RocksType5b": {
+"count": 4,
+"width": 2,
+"color": [
+186,
+140,
+105
+]
+},
+"RocksType6": {
+"count": 4,
+"width": 2,
+"color": [
+141,
+130,
+101
+]
+},
+"RocksType7": {
+"count": 4,
+"width": 2,
+"color": [
+153,
+142,
+123
+]
+},
+"SandLargeType1": {
+"count": 36,
+"width": 6,
+"color": [
+106,
+102,
+114
+]
+},
+"SandLargeType2": {
+"count": 36,
+"width": 6,
+"color": [
+187,
+168,
+110
+]
+},
+"SandLargeType2Grassy": {
+"count": 36,
+"width": 6,
+"color": [
+154,
+133,
+100
+]
+},
+"SandLargeType3": {
+"count": 36,
+"width": 6,
+"color": [
+174,
+144,
+102
+]
+},
+"SandLargeType3Grassy": {
+"count": 36,
+"width": 6,
+"color": [
+169,
+144,
+101
+]
+},
+"SandLargeType3Light": {
+"count": 36,
+"width": 6,
+"color": [
+167,
+156,
+127
+]
+},
+"SandLargeType3Rocky&Grassy": {
+"count": 36,
+"width": 6,
+"color": [
+162,
+139,
+92
+]
+},
+"SandLargeType3Rocky1": {
+"count": 36,
+"width": 6,
+"color": [
+187,
+162,
+114
+]
+},
+"SandLargeType3Rocky2": {
+"count": 36,
+"width": 6,
+"color": [
+217,
+184,
+125
+]
+},
+"SandLargeType3Rocky3": {
+"count": 36,
+"width": 6,
+"color": [
+174,
+148,
+104
+]
+},
+"SandLargeType4": {
+"count": 36,
+"width": 6,
+"color": [
+184,
+146,
+83
+]
+},
+"SandLargeType4Grassy": {
+"count": 36,
+"width": 6,
+"color": [
+176,
+146,
+85
+]
+},
+"SandMediumType1": {
+"count": 16,
+"width": 4,
+"color": [
+131,
+128,
+118
+]
+},
+"SandMediumType10": {
+"count": 16,
+"width": 4,
+"color": [
+184,
+160,
+105
+]
+},
+"SandMediumType10brown": {
+"count": 16,
+"width": 4,
+"color": [
+192,
+164,
+108
+]
+},
+"SandMediumType11": {
+"count": 16,
+"width": 4,
+"color": [
+191,
+153,
+75
+]
+},
+"SandMediumType12Grassy": {
+"count": 16,
+"width": 4,
+"color": [
+150,
+132,
+81
+]
+},
+"SandMediumType13": {
+"count": 16,
+"width": 4,
+"color": [
+122,
+117,
+122
+]
+},
+"SandMediumType13b": {
+"count": 16,
+"width": 4,
+"color": [
+158,
+146,
+143
+]
+},
+"SandMediumType13c": {
+"count": 16,
+"width": 4,
+"color": [
+173,
+162,
+144
+]
+},
+"SandMediumType13d": {
+"count": 16,
+"width": 4,
+"color": [
+163,
+149,
+142
+]
+},
+"SandMediumType13grassy": {
+"count": 16,
+"width": 4,
+"color": [
+182,
+169,
+136
+]
+},
+"SandMediumType13grassy2": {
+"count": 16,
+"width": 4,
+"color": [
+165,
+156,
+112
+]
+},
+"SandMediumType13grassy3": {
+"count": 16,
+"width": 4,
+"color": [
+186,
+174,
+150
+]
+},
+"SandMediumType13grassy4": {
+"count": 16,
+"width": 4,
+"color": [
+172,
+164,
+128
+]
+},
+"SandMediumType14light": {
+"count": 16,
+"width": 4,
+"color": [
+151,
+134,
+145
+]
+},
+"SandMediumType2": {
+"count": 16,
+"width": 4,
+"color": [
+163,
+143,
+102
+]
+},
+"SandMediumType3": {
+"count": 16,
+"width": 4,
+"color": [
+168,
+151,
+108
+]
+},
+"SandMediumType4": {
+"count": 16,
+"width": 4,
+"color": [
+193,
+173,
+121
+]
+},
+"SandMediumType5": {
+"count": 16,
+"width": 4,
+"color": [
+204,
+188,
+139
+]
+},
+"SandMediumType5b": {
+"count": 16,
+"width": 4,
+"color": [
+170,
+143,
+103
+]
+},
+"SandMediumType5c": {
+"count": 16,
+"width": 4,
+"color": [
+201,
+167,
+88
+]
+},
+"SandMediumType5grassy": {
+"count": 16,
+"width": 4,
+"color": [
+170,
+158,
+119
+]
+},
+"SandMediumType6": {
+"count": 16,
+"width": 4,
+"color": [
+150,
+131,
+102
+]
+},
+"SandMediumType6Light": {
+"count": 16,
+"width": 4,
+"color": [
+138,
+128,
+126
+]
+},
+"SandMediumType7": {
+"count": 16,
+"width": 4,
+"color": [
+183,
+156,
+112
+]
+},
+"SandMediumType7Grassy": {
+"count": 16,
+"width": 4,
+"color": [
+174,
+150,
+105
+]
+},
+"SandMediumType7GrassyLight": {
+"count": 16,
+"width": 4,
+"color": [
+202,
+190,
+141
+]
+},
+"SandMediumType7Light": {
+"count": 16,
+"width": 4,
+"color": [
+154,
+143,
+124
+]
+},
+"SandMediumType7Rocky": {
+"count": 16,
+"width": 4,
+"color": [
+170,
+142,
+105
+]
+},
+"SandMediumType8": {
+"count": 16,
+"width": 4,
+"color": [
+155,
+137,
+102
+]
+},
+"SandMediumType9": {
+"count": 16,
+"width": 4,
+"color": [
+189,
+150,
+78
+]
+},
+"SandMediumType9Snow": {
+"count": 16,
+"width": 4,
+"color": [
+193,
+163,
+127
+]
+},
+"SandMediumType9Snow2": {
+"count": 16,
+"width": 4,
+"color": [
+182,
+166,
+138
+]
+},
+"SandMediumType9Snow3": {
+"count": 16,
+"width": 4,
+"color": [
+219,
+206,
+185
+]
+},
+"SandMediumType9b": {
+"count": 16,
+"width": 4,
+"color": [
+134,
+114,
+78
+]
+},
+"SandMediumType9blue": {
+"count": 16,
+"width": 4,
+"color": [
+58,
+58,
+106
+]
+},
+"SandMediumType9blue2": {
+"count": 16,
+"width": 4,
+"color": [
+64,
+64,
+117
+]
+},
+"SandMediumType9blue3": {
+"count": 16,
+"width": 4,
+"color": [
+66,
+70,
+121
+]
+},
+"SandMediumType9blue4": {
+"count": 16,
+"width": 4,
+"color": [
+70,
+71,
+128
+]
+},
+"SandToxicSpill1": {
+"count": 4,
+"width": 2,
+"color": [
+150,
+121,
+94
+]
+},
+"SandToxicSpill2": {
+"count": 4,
+"width": 2,
+"color": [
+162,
+149,
+86
+]
+},
+"SandToxicSpill3": {
+"count": 4,
+"width": 2,
+"color": [
+98,
+80,
+93
+]
+},
+"SandType1": {
+"count": 4,
+"width": 2,
+"color": [
+136,
+114,
+92
+]
+},
+"SandType1dark": {
+"count": 4,
+"width": 2,
+"color": [
+106,
+81,
+78
+]
+},
+"SandType1darker": {
+"count": 4,
+"width": 2,
+"color": [
+84,
+58,
+62
+]
+},
+"SandType2": {
+"count": 4,
+"width": 2,
+"color": [
+150,
+132,
+112
+]
+},
+"SandType2wavy": {
+"count": 4,
+"width": 2,
+"color": [
+97,
+92,
+109
+]
+},
+"SandType3": {
+"count": 4,
+"width": 2,
+"color": [
+167,
+131,
+77
+]
+},
+"SandType3wavy": {
+"count": 4,
+"width": 2,
+"color": [
+176,
+138,
+73
+]
+},
+"SandType3wet": {
+"count": 4,
+"width": 2,
+"color": [
+75,
+70,
+102
+]
+},
+"SandType4": {
+"count": 4,
+"width": 2,
+"color": [
+126,
+119,
+102
+]
+},
+"SandType6": {
+"count": 16,
+"width": 4,
+"color": [
+156,
+136,
+68
+]
+},
+"SnowLargeType1": {
+"count": 36,
+"width": 6,
+"color": [
+211,
+211,
+210
+]
+},
+"SnowType1": {
+"count": 4,
+"width": 2,
+"color": [
+209,
+208,
+202
+]
+},
+"SnowType2": {
+"count": 4,
+"width": 2,
+"color": [
+194,
+197,
+202
+]
+},
+"SnowType3": {
+"count": 4,
+"width": 2,
+"color": [
+213,
+215,
+212
+]
+},
+"SnowType4": {
+"count": 4,
+"width": 2,
+"color": [
+217,
+218,
+216
+]
+},
+"SnowType5": {
+"count": 16,
+"width": 4,
+"color": [
+209,
+209,
+206
+]
+},
+"SnowType6": {
+"count": 16,
+"width": 4,
+"color": [
+226,
+226,
+222
+]
+},
+"SnowType7": {
+"count": 16,
+"width": 4,
+"color": [
+161,
+160,
+132
+]
+},
+"SnowType7b": {
+"count": 16,
+"width": 4,
+"color": [
+166,
+165,
+154
+]
+},
+"SnowType7c": {
+"count": 16,
+"width": 4,
+"color": [
+188,
+188,
+181
+]
+},
+"WoodBridgeBlend1": {
+"count": 1,
+"width": 1,
+"color": [
+99,
+96,
+74
+]
+},
+"WoodType1": {
+"count": 4,
+"width": 2,
+"color": [
+123,
+125,
+96
+]
+},
+"WoodType1small": {
+"count": 4,
+"width": 2,
+"color": [
+117,
+108,
+93
+]
+},
+"ZAMP_TXRock05b": {
+"count": 4,
+"width": 2,
+"color": null
+}
+},
+"objects": [
+"",
+"*Waypoints/Waypoint",
+"1000DollarCrate",
+"100DollarCrate",
+"100DollarCrateForBuildings",
+"1500DollarCrate",
+"200DollarCrate",
+"2500DollarCrate",
+"2FreeCrusadersCrate",
+"300MeterShroudClearObject",
+"55GallonDrum",
+"AFG_AmericaVehicleChinook",
+"AGenericSound",
+"AirF_AmericaAirfield",
+"AirF_AmericaBarracks",
+"AirF_AmericaCommandCenter",
+"AirF_AmericaInfantryColonelBurton",
+"AirF_AmericaInfantryMissileDefender",
+"AirF_AmericaInfantryPathfinder",
+"AirF_AmericaInfantryRanger",
+"AirF_AmericaJetA10Thunderbolt",
+"AirF_AmericaJetAurora",
+"AirF_AmericaJetB3",
+"AirF_AmericaJetCargoPlane",
+"AirF_AmericaJetRaptor",
+"AirF_AmericaJetStealthFighter",
+"AirF_AmericaPatriotBattery",
+"AirF_AmericaPowerPlant",
+"AirF_AmericaStrategyCenter",
+"AirF_AmericaSupplyCenter",
+"AirF_AmericaTankAvenger",
+"AirF_AmericaVehicleChinook",
+"AirF_AmericaVehicleComanche",
+"AirF_AmericaVehicleDozer",
+"AirF_AmericaVehicleHumvee",
+"AirF_AmericaVehicleTomahawk",
+"AirF_AmericaWarFactory",
+"AircraftCessna",
+"AircraftCropDuster",
+"AirfieldHanger01",
+"AirfieldHanger02",
+"Amb_BattleSweetener",
+"Amb_DesertFarmAmbience",
+"Amb_DesertFarmCow",
+"Amb_DesertFarmGoat",
+"Amb_DesertFarmRooster",
+"Amb_DesertFarmSheep",
+"Amb_DesertMarketBell",
+"Amb_DesertMarketCarHorn",
+"Amb_DesertMarketDog",
+"Amb_DesertMarketDog2",
+"Amb_DesertMarketGoat",
+"Amb_DesertMarketMoped",
+"Amb_DesertMarketWallaLoop",
+"Amb_DesertMarketWallaLoop2",
+"Amb_DesertMarketWallaLoop3",
+"Amb_DesertMarketWallaMusicLoop",
+"Amb_DesertMarketWallaWomenLoop",
+"Amb_DesertNatureDayBirds",
+"Amb_DesertNatureDayBirds2",
+"Amb_DesertNatureDayInsects",
+"Amb_DesertNatureDayInsects2",
+"Amb_DesertNatureDayInsects3",
+"Amb_DesertNatureNightInsectLoop",
+"Amb_DesertNatureWindNight",
+"Amb_DesertNatureWindThickLoop",
+"Amb_DesertNatureWindThinLoop",
+"Amb_DesertNatureWindTreesLoop",
+"Amb_DesertVillageDayBirds",
+"Amb_DesertVillageDayBirds2",
+"Amb_DesertVillageDayDog",
+"Amb_DesertVillageDayDog2",
+"Amb_DesertVillageDayMoped",
+"Amb_DesertVillageDayRooster",
+"Amb_DesertVillageDayWallaLoop",
+"Amb_DesertVillageDayWallaLoop2",
+"Amb_DesertVillageKids",
+"Amb_DesertVillageKids2",
+"Amb_DesertVillageMilitary",
+"Amb_DesertVillageNightCat",
+"Amb_DesertVillageNightDog",
+"Amb_DesertVillageNightDog2",
+"Amb_DesertVillageNightDrummerLoop",
+"Amb_DesertVillageNightInsect",
+"Amb_DesertVillageNightInsect2",
+"Amb_DesertVillageNightMenLoop",
+"Amb_DesertVillageNightTrash",
+"Amb_JungleDayDenseAmbientBirds",
+"Amb_JungleDayDenseAmbientLoop",
+"Amb_JungleDayDenseAmbientLoop2",
+"Amb_JungleDaySparseAmbientAnimal",
+"Amb_JungleDaySparseAmbientLoop",
+"Amb_JungleNightAmbientLoop",
+"Amb_JungleNightAmbientLoop2",
+"Amb_MountainBirds",
+"Amb_MountainBirds2",
+"Amb_MountainNatureAmbientLoop",
+"Amb_TemperateForestBirds",
+"Amb_TemperateForestBirdsLoop",
+"Amb_TemperateForestTrees",
+"Amb_TemperateForestTreesLoop",
+"Amb_TemperateMarshAmbientLoop",
+"Amb_TemperateMeadowAmbientLoop",
+"Amb_TemperateMeadowBirds",
+"Amb_TemperateMeadowBirdsLoop",
+"Amb_TemperateMeadowBirdsLoop2",
+"Amb_TemperateNightOwl",
+"Amb_TemperateTownDayAmbientLoop",
+"Amb_TemperateTownDayPig",
+"Amb_TemperateTownDayPigDog",
+"Amb_UrbanBusStationAmbientLoop",
+"Amb_UrbanBusStationBuses",
+"Amb_UrbanBusStationPAVoice",
+"Amb_UrbanCemetaryBell",
+"Amb_UrbanCemetaryDigging",
+"Amb_UrbanChinaCourtyardBirds",
+"Amb_UrbanChinaCourtyardLoop",
+"Amb_UrbanChinaCourtyardWallaLoop",
+"Amb_UrbanCityAmbientLoop",
+"Amb_UrbanCityAmbientLoop2",
+"Amb_UrbanDocksAmbientLoop",
+"Amb_UrbanDocksBirds",
+"Amb_UrbanDocksBouy",
+"Amb_UrbanDocksFoghorn",
+"Amb_UrbanDocksMachineryLoop",
+"Amb_UrbanIndustrialYardAmbientLoop",
+"Amb_UrbanIndustrialYardPileDriver",
+"Amb_UrbanNightChinaBikeBell",
+"Amb_UrbanNightChinaClub2",
+"Amb_UrbanParkAmbientLoop",
+"Amb_UrbanParkBirds",
+"Amb_UrbanParkChimes",
+"Amb_UrbanParkDucks",
+"Amb_UrbanPoliceSiren",
+"Amb_UrbanSwimmingPoolAmbientLoop",
+"Amb_UrbanSwimmingPoolDiver",
+"Amb_UrbanTrainStationAmbientLoop",
+"Amb_UrbanTrainStationAmbientLoop2",
+"Amb_WaterLakeAmbientLoop",
+"Amb_WaterLakeLapping",
+"Amb_WaterLakeLappingLoop",
+"Amb_WaterOceanWaves",
+"Amb_WaterRiverLoop",
+"Amb_WaterStreamLoop",
+"Amb_WinterNatureCrows",
+"Amb_WinterNatureCrows2",
+"Amb_WinterNatureNightWolves",
+"Amb_WinterNatureWind",
+"Amb_WinterNatureWindCold",
+"Amb_WinterNatureWindLoop",
+"Amb_WinterNatureWoodpecker",
+"AmbientArabMarket1",
+"AmbientArabMarket2",
+"AmbientArabMarket3",
+"AmbientCrowdAngryArabs1",
+"AmbientDogBarking",
+"AmbientGLABase",
+"AmbientMarsh",
+"AmbientMeadow",
+"AmbientNightOwl",
+"AmbientRiver",
+"AmbientVillage1",
+"AmbientWavesLake",
+"AmbientWavesOcean1",
+"AmbientWindCold",
+"AmbientWindDesert",
+"AmbientWindMountain",
+"AmericaAircraftCarrier",
+"AmericaAirfield",
+"AmericaBarracks",
+"AmericaBattleDroneHulk",
+"AmericaBattleshipBogusTarget",
+"AmericaCheckpoint",
+"AmericaCommandCenter",
+"AmericaDeadDozerHulk",
+"AmericaInfantryBiohazardTech",
+"AmericaInfantryCIAOfficer",
+"AmericaInfantryColonelBurton",
+"AmericaInfantryMissileDefender",
+"AmericaInfantryOfficer",
+"AmericaInfantryPathfinder",
+"AmericaInfantryPilot",
+"AmericaInfantryRanger",
+"AmericaInfantrySecretService",
+"AmericaJetA10Thunderbolt",
+"AmericaJetAurora",
+"AmericaJetAuroraHulk",
+"AmericaJetB3",
+"AmericaJetB52",
+"AmericaJetCargoHulk",
+"AmericaJetCargoPlane",
+"AmericaJetRaptor",
+"AmericaJetRaptorHulk",
+"AmericaJetStealthFighter",
+"AmericaJetStealthHulk",
+"AmericaParticleCannonUplink",
+"AmericaPatriotBattery",
+"AmericaPowerPlant",
+"AmericaStrategyCenter",
+"AmericaSupplyCenter",
+"AmericaSupplyDropZone",
+"AmericaTankAvenger",
+"AmericaTankCrusader",
+"AmericaTankMicrowave",
+"AmericaTankPaladin",
+"AmericaVehicleAmbulanceDeadHull",
+"AmericaVehicleBattleShip",
+"AmericaVehicleBattleShipDemo",
+"AmericaVehicleBattleShipReal",
+"AmericaVehicleBattleShipUSSBender",
+"AmericaVehicleChinook",
+"AmericaVehicleComanche",
+"AmericaVehicleDozer",
+"AmericaVehicleGuardianDrone",
+"AmericaVehicleHumvee",
+"AmericaVehicleHumveeDeadHull",
+"AmericaVehicleMedic",
+"AmericaVehiclePOWTruck",
+"AmericaVehicleRepairDrone",
+"AmericaVehicleSentryDroneHulk",
+"AmericaVehicleTomahawk",
+"AmericaVehicleTomahawkHulk",
+"AmericaWall",
+"AmericaWallHub",
+"AmericaWarFactory",
+"AmericanAirport02",
+"AmericanDriveInEntrance",
+"AmericanDriveInScreen",
+"AmericanDriveInSign",
+"AmericanDriveInSnacks",
+"AmericanDriveInSpeaker",
+"AmericanFarmer01",
+"AmericanFastFood",
+"AmericanGasStation",
+"AmericanHangar03",
+"AmericanHome01",
+"AmericanHome02",
+"AmericanShop01",
+"AmericanShop02",
+"AmmoCache",
+"AmphibiousTransport",
+"AncientGazebo",
+"AncientGiantBell",
+"AncientPondDock",
+"AncientSoldierStatue01",
+"AncientSoldierStatue02",
+"AncientWoodenGate01",
+"AncientWoodenGate02",
+"ArborVitae01",
+"ArborVitae02",
+"ArrowBiDirectional",
+"ArrowLarge",
+"ArrowLong",
+"AsiaApartment02",
+"AsiaGovernmentBuilding",
+"AsiaTownHall01",
+"AsianApartment01",
+"AsianApartment01Bib",
+"AsianApartmentComplex",
+"AsianApartmentComplexBib",
+"AsianApartmentSingle01",
+"AsianApartmentUnit",
+"AsianArcade",
+"AsianBank",
+"AsianBankBib",
+"AsianDealership",
+"AsianElectricRetail",
+"AsianFarmer01",
+"AsianFarmer02",
+"AsianFarmer3",
+"AsianFruitStand01",
+"AsianFruitStand02",
+"AsianFruitStand03",
+"AsianHotel01",
+"AsianMailBox",
+"AsianMegaHotel01",
+"AsianMegaHotel01Bib",
+"AsianMegaMall01",
+"AsianMegaMall01Bib",
+"AsianNightClub",
+"AsianOffice01",
+"AsianOffice01Bib",
+"AsianOffice02",
+"AsianPhoneBooth",
+"AsianRetailStore01",
+"AsianRetailStore01Bib",
+"AsianRetailStore02",
+"AsianSkyScraper01",
+"AsianStopLight",
+"AsianStreetLight",
+"AsianStreetSign",
+"AsianTVStation",
+"AsianTrainStation",
+"AsianTrainStation02",
+"AsianTrashDumpster",
+"AsianVendingMachine",
+"AvalancheSound",
+"BaghdadVictoryMemorial",
+"BaghdadVictoryMemorial01",
+"BaghdadVictoryMemorial02",
+"BaikonurGroundControlCenter",
+"BaikonurHanger",
+"BaikonurRocketPad",
+"BaikonurRocketPad_C",
+"BambooPoleTower",
+"Banners",
+"BarnCoop",
+"BarnShed",
+"Barrel",
+"Barrel03",
+"BigRig",
+"BigWoodenBarrels",
+"BikeRack",
+"Billboard01",
+"Billboard02",
+"BioRocketPad",
+"BioRocketPad_C",
+"Bird",
+"BlastCraterGenerator",
+"BlinkingLightBLUE",
+"BlinkingLightRED",
+"BoatAsianFishing",
+"BoatDocks01",
+"BoatDocks02",
+"BoatFishingTrowler",
+"BoatTugboat",
+"Boss_Airfield",
+"Boss_Barracks",
+"Boss_Bunker",
+"Boss_CommandCenter",
+"Boss_JetMIG",
+"Boss_NuclearMissileLauncher",
+"Boss_PowerPlant",
+"Boss_ScudStorm",
+"Boss_SpeakerTower",
+"Boss_SupplyCenter",
+"Boss_TankAvenger",
+"Boss_TankOverlord",
+"Boss_VehicleDozer",
+"Boss_VehicleHelix",
+"Boss_WarFactory",
+"Boulders",
+"BrickWall01",
+"BrickWall02",
+"BrickWall03",
+"BrickWall04",
+"BrickWall05",
+"BridgeScaffoldSupport01",
+"BrokenWallPiece02",
+"BrokenWallPiece03",
+"BrokenWallPiece04",
+"BrokenWallPiece05",
+"BurningEmber",
+"BurningTrashPile",
+"BurntCarHulk",
+"BurntRubble01",
+"BurntRubble02",
+"BurntTruckHulk",
+"BusStop",
+"BusStop02",
+"Bush01",
+"Bush02",
+"Bush03",
+"Bush04",
+"Bush05",
+"Bush06",
+"Bush07",
+"Bush08",
+"Bush09",
+"Bush10",
+"Bush11",
+"Bush12Snow",
+"Bush13Snow",
+"Bush14Snow",
+"Bush15",
+"Bush16",
+"CBGerbl01",
+"CBGerbl02",
+"CBGerbl03",
+"CBGerbl04",
+"CBGerbl05",
+"CBGerbl06",
+"CBNukeA",
+"CBNukeB",
+"CBNukeC",
+"CBNukeD",
+"CBNukeE",
+"CINEExplBox",
+"CINETreeDogwood1",
+"CINETreeDogwood2",
+"CINE_AircraftCarrier",
+"CINE_AmericaInfantryBiohazardTech",
+"CINE_AmericaInfantryOfficer",
+"CINE_Barrel01",
+"CINE_Barrel02",
+"CINE_Biak",
+"CINE_CPlane",
+"CINE_CPlane03",
+"CINE_CarLimo3",
+"CINE_CarLuxury03",
+"CINE_CarLuxury03XXX",
+"CINE_CarScrapSuicide",
+"CINE_CarTaxiCab01",
+"CINE_CarTaxiCab02",
+"CINE_CheeringAsianFarmer3",
+"CINE_CheeringGenericFemale01",
+"CINE_CheeringGenericFemale02",
+"CINE_CheeringGenericMale01",
+"CINE_CheeringGenericMale02",
+"CINE_CheeringRebel02",
+"CINE_CheeringTerrorist",
+"CINE_ChemicalBunker",
+"CINE_ChinaAmbassador",
+"CINE_Chinook",
+"CINE_ConvoyNuke",
+"CINE_ConvoyTruck",
+"CINE_ConvoyTruckArmedWithNuke",
+"CINE_EuroHighrise",
+"CINE_GLAInfantryJarmenKell",
+"CINE_GLAInfantryRebel",
+"CINE_GLAInfantryStingerSoldier",
+"CINE_GLAVehicleCombatBike",
+"CINE_GLAVehicleQuadCannon",
+"CINE_GLAVehicleScudLauncher",
+"CINE_GLAVehicleScudLauncherHd",
+"CINE_GLAVehicleTechnical",
+"CINE_GLAVehicleTechnicalChassisOne",
+"CINE_Humvee",
+"CINE_MH03",
+"CINE_MogadishuHighrise03",
+"CINE_PoliceCar",
+"CINE_ShiekLimo",
+"CINE_StanSovietOffice02",
+"CINE_Sun",
+"CINE_TankerTruck",
+"CINE_TrainCarFlat",
+"CINE_TrainCarRocket",
+"CINE_TrainEngine",
+"CINE_TreeBirds",
+"CINE_U05_PoliceCar",
+"CINE_U05_TankerTruck",
+"CINE_U06_BBus",
+"CINE_USA08_AmericaJetB52",
+"CINE_USA08_AmericaVehicleComanche",
+"CINE_akStature",
+"CWCcivChurch",
+"CWCcivFishHut",
+"CWCcivFishHut_2",
+"CWCcivFishHut_3",
+"CWCcivFlag_Large",
+"CWCcivFlag_Small",
+"CWCcivFuel_Large_OilDepot",
+"CWCcivFuel_Large_OilRefinery01",
+"CWCcivFuel_Large_OilStorageTank02",
+"CWCcivFuel_Medium_GasStation01",
+"CWCcivFuel_Medium_GasStation02",
+"CWCcivFuel_Small_GasStation01",
+"CWCcivFuel_Small_OilStorageTank01",
+"CWCcivLeitplanke",
+"CWCcivLeitplankeRightEnd",
+"CWCcivWoodFence",
+"CanvasSunShader",
+"CarAmbulance",
+"CarAsian1",
+"CarAsian2",
+"CarBug1",
+"CarBug2",
+"CarBug3",
+"CarCamaro",
+"CarCompact",
+"CarEuroPoliceVan",
+"CarEuroVan1",
+"CarEuroVan2",
+"CarJunk01",
+"CarJunk02",
+"CarLimo03DeadHull",
+"CarLimo1",
+"CarLimo2",
+"CarLimo3",
+"CarLuxury01",
+"CarLuxury02",
+"CarLuxury03",
+"CarLuxury04",
+"CarSUV01",
+"CarSUV01Nuke",
+"CarSUV01Suicide",
+"CarScrap",
+"CarScrapSuicide",
+"CarSedan01",
+"CarSport01",
+"CarSport02",
+"CarSwatchEuro",
+"CarTaxiCab01",
+"CarTaxiCab02",
+"CarTaxiCab05",
+"CargoLoadingCranes",
+"CargoNet",
+"CargoNet02",
+"Cart",
+"CautionArea",
+"CautionAreaYellow",
+"CautionStrip",
+"CementChunks01",
+"CementChunks02",
+"ChainLinkFence",
+"ChainLinkFence01",
+"ChainLinkFence02",
+"ChainLinkFence03",
+"ChainLinkFence04",
+"ChainLinkFence05",
+"ChainLinkFence06",
+"ChainLinkFenceNoTrespassing",
+"Chalet",
+"Chalet2",
+"Chalet3",
+"CheckPointCrossingGuard",
+"Chem_GLABarracks",
+"Chem_GLASupplyStash",
+"Chem_GLAVehicleToxinTruck",
+"ChemicalBunker",
+"ChemicalFactory",
+"ChinaAirfield",
+"ChinaAmbassador",
+"ChinaBarracks",
+"ChinaBunker",
+"ChinaClusterMine",
+"ChinaCommandCenter",
+"ChinaDeadDozerHulk",
+"ChinaEMPMine",
+"ChinaGattlingCannon",
+"ChinaInfantryOfficer",
+"ChinaInfantryRedguard",
+"ChinaInfantryTankHunter",
+"ChinaInternetCenter",
+"ChinaJetCargoPlane",
+"ChinaJetCarpetBomber",
+"ChinaJetMIG",
+"ChinaJetMIGHulk",
+"ChinaNuclearMissileLauncher",
+"ChinaPowerPlant",
+"ChinaPropagandaCenter",
+"ChinaRetail01",
+"ChinaRetail02",
+"ChinaRetail03",
+"ChinaSpeakerTower",
+"ChinaStandardMine",
+"ChinaSupplyCenter",
+"ChinaTankBattleMaster",
+"ChinaTankDragon",
+"ChinaTankECM",
+"ChinaTankGattling",
+"ChinaTankOverlord",
+"ChinaVehicleBattleMasterDeadHull",
+"ChinaVehicleDozer",
+"ChinaVehicleHelix",
+"ChinaVehicleInfernoCannon",
+"ChinaVehicleListeningOutpost",
+"ChinaVehicleNukeCannonHulk",
+"ChinaVehicleNukeLauncher",
+"ChinaVehicleSupplyTruck",
+"ChinaVehicleTroopCrawler",
+"ChinaVehicleTroopCrawlerDeadHull",
+"ChinaVehicleTroopCrawlerEmpty",
+"ChinaWall",
+"ChinaWallHub",
+"ChinaWarFactory",
+"ChineeseFireworksFactory",
+"ChineeseSpyPost",
+"ChinookRubbleHull",
+"Cin_AngryMobAmbientLoop",
+"Cin_DirtRollingLoop",
+"Cin_ParadeAmbientLoop",
+"Cin_ParadeMarchingLoop",
+"CircleCross",
+"CivilianAirport",
+"CivilianBunker01",
+"CivilianHangar",
+"CivilianHighrise01",
+"CivilianHighrise01Bib",
+"CivilianHighrise02",
+"CivilianHighrise02Bib",
+"CivilianTEROilDepot",
+"CivilianTEROutPost",
+"CivilianVehicleFerry",
+"CivilianVehiclePTBoat",
+"Clete",
+"CliffFacade",
+"CliffFacadeS",
+"ClothesLine",
+"ClusterMinesBomb",
+"Cobblestone",
+"ComancheRubbleHull",
+"CommercialAirliner",
+"Concrete",
+"ConcreteBarricade",
+"ConcreteFourLane",
+"ConcreteOneLane",
+"ConcreteTwoLane",
+"ConcreteWall01",
+"ConcreteWall02",
+"ConcreteWide",
+"ConstructionBarricade",
+"ConstructionSupplyPile",
+"ConvienceStore",
+"ConvoyTruck01",
+"ConvoyTruck02",
+"ConvoyTruck04",
+"ConvoyTruckArmedWithNuke",
+"Cracks",
+"Crane",
+"Crate",
+"Crate01",
+"Crate02",
+"CropBundle",
+"CropPile",
+"Cross",
+"CrossWalk",
+"CrossWalkYellow",
+"CrossingGuard",
+"Crypt01",
+"Dam",
+"DashedLineWhite",
+"DeadAvengerHulk",
+"DeadBattleBusHulk",
+"DeadBombTruckHulk",
+"DeadChinaECMTankHulk",
+"DeadChinaGattlingTankHulk",
+"DeadChinaSupplyTruckHulk",
+"DeadCombatBikeHulk",
+"DeadCrusaderHulk",
+"DeadGLAToxicSupplyTruckHulk",
+"DeadPaladinHulk",
+"DeadQuadCannonHulk",
+"DeadRadarVanHulk",
+"DeadRocketBuggyHulk",
+"DeadSCUDLauncherHulk",
+"DeadScorpionHulk",
+"DeadTankHulk",
+"DeadTechnicalJeepHulk",
+"DeadTechnicalTruckHulk",
+"DeadTechnicalVanHulk",
+"DeadToxinTractorHulk",
+"DecorativeBanners",
+"Demo_GLAArmsDealer",
+"Demo_GLABarracks",
+"Demo_GLABlackMarket",
+"Demo_GLACommandCenter",
+"Demo_GLADemoTrap",
+"Demo_GLAInfantryRebel",
+"Demo_GLAInfantryTerrorist",
+"Demo_GLAInfantryTunnelDefender",
+"Demo_GLAStingerSite",
+"Demo_GLASupplyStash",
+"Demo_GLATankMarauder",
+"Demo_GLATankScorpion",
+"Demo_GLATunnelNetwork",
+"Demo_GLAVehicleBattleBus",
+"Demo_GLAVehicleBombTruck",
+"Demo_GLAVehicleCombatBike",
+"Demo_GLAVehicleQuadCannon",
+"Demo_GLAVehicleRadarVan",
+"Demo_GLAVehicleRocketBuggy",
+"Demo_GLAVehicleScudLauncher",
+"Demo_GLAVehicleTechnical",
+"DesertShrub01",
+"DesertShrub02",
+"DesertShrub03",
+"DesertShrub04",
+"DesertShrub05",
+"DesertShrub06",
+"DesertShrub07",
+"DesertShrub08",
+"DesertShrub09",
+"DesertShrub10",
+"DesertShrub11",
+"DesertShrub12",
+"DesertShrub13",
+"DestroyedMilitiaTank",
+"DirtMound",
+"DirtPath1",
+"DirtPath2",
+"DirtPath2Leaves",
+"DirtRoad",
+"DirtRoad2",
+"DirtRoad3",
+"DirtRoad4",
+"DirtRoad5",
+"DirtRoadSnow",
+"DirtRoadTracks",
+"DirtRoadTracks2",
+"DirtRoadTracks3",
+"DockCommercial",
+"DockMilitaryClean",
+"DockMilitaryCleanDk",
+"DockMilitaryCorner",
+"DockMilitaryCornerD",
+"DockMilitaryFiller",
+"DockMilitaryFillerD",
+"DockMilitaryStraight",
+"DockMilitaryStraightDk",
+"DockPeiceCorner1",
+"DockPeiceCorner1short",
+"DockPeiceCorner2",
+"DockPeiceCorner2short",
+"DockPeiceStraightEnd1",
+"DockPeiceStraightEnd2",
+"DockPieceStraight",
+"DockPieceStraightShort",
+"DoubleDeckerTourBus",
+"DrainPipe",
+"DrainPipeFlowing",
+"DryCracks01",
+"DryCracks02",
+"DryCracks03",
+"DryCracks04",
+"Dumpster",
+"EgyptianPyramidLarge",
+"EgyptianPyramidSmall",
+"EgyptianSphinx",
+"ElectricalTransformer",
+"EnglishTVStatio",
+"EuroHighrise",
+"EuroHighrise2",
+"EuroHighriseBib",
+"EuropeanBridge",
+"EuropeanBridgeAsphalt",
+"EuropeanBridgeFourLane",
+"EuropeanBridgeFourLaneWIDE",
+"EuropeanBridgeSNOW",
+"EuropeanBridgeTwoLane",
+"EuropeanBridgeWRailing",
+"EuropeanBridgeWide",
+"EuropeanBridgeWideSNOW",
+"EuropeanBridgeWideSNOWDeep",
+"EuropeanLandmarkBridge",
+"EuropeanMuseum",
+"EuropeanParkingGarage",
+"FarmHouse",
+"FarmerChickenTruck",
+"FarmerTruck",
+"FeedingTroughs",
+"FireFieldSmall",
+"FireHydrantRed",
+"FireHydrantYellow",
+"FirePit",
+"Firetruck",
+"FlamingInfantry",
+"FoodCart",
+"FoodCart02",
+"ForbiddenCityGates",
+"ForbiddenCityTower",
+"ForbiddenCityWall",
+"ForkliftLarge",
+"ForkliftSmall",
+"FortressWall45Degree",
+"FortressWallBuilding",
+"FortressWallCorner",
+"FortressWallLargeArch",
+"FortressWallMiddle",
+"FortressWallSmallArch",
+"Fountain01",
+"Fountain02",
+"Fountain03",
+"Fountain04",
+"Fountain1",
+"Fountain2",
+"FourLane",
+"FourLaneDark",
+"Frosty",
+"FuelTank",
+"GC_Chem_GLADemoTrap",
+"GC_Slth_GLABarracks",
+"GC_Slth_GLAInfantrySniper",
+"GC_Slth_GLASupplyStash",
+"GLAArmsDealer",
+"GLABarracks",
+"GLABlackMarket",
+"GLABurningBarrier",
+"GLACommandCenter",
+"GLADemoTrap",
+"GLAInfantryAngryMobMolotov02",
+"GLAInfantryAngryMobNexus",
+"GLAInfantryHijacker",
+"GLAInfantryJarmenKell",
+"GLAInfantryRebel",
+"GLAInfantrySaboteur",
+"GLAInfantryStingerSoldier",
+"GLAInfantryTerrorist",
+"GLAInfantryTunnelDefender",
+"GLAInfantryWorker",
+"GLAJetCargoPlane",
+"GLAPalace",
+"GLAScudStorm",
+"GLAStingerSite",
+"GLASupplyStash",
+"GLATankMarauder",
+"GLATankScorpion",
+"GLAToxinTank",
+"GLATrap",
+"GLATunnelNetwork",
+"GLAVehicleBattleBus",
+"GLAVehicleBattleBusHighDef",
+"GLAVehicleBombTruck",
+"GLAVehicleCombatBike",
+"GLAVehicleDozer",
+"GLAVehicleQuadCannon",
+"GLAVehicleRadarVan",
+"GLAVehicleRocketBuggy",
+"GLAVehicleScudLauncher",
+"GLAVehicleTechnical",
+"GLAVehicleTechnicalChassisOne",
+"GLAVehicleTechnicalChassisThree",
+"GLAVehicleTechnicalChassisTwo",
+"GLAVehicleToxinTruck",
+"GLAVictoryStatue",
+"GLAVictoryStatue_Topple",
+"GLAWall",
+"GLAWallHub",
+"GLA_StatueSm",
+"GardenPathLantern01",
+"GardenPathLantern02",
+"GardenWell",
+"Gargoyle",
+"GasStation",
+"GasStation03",
+"GasStorageFacility",
+"GasStorageTank01",
+"GasStorageTank02",
+"GenericFemale01",
+"GenericFemale02",
+"GenericMale01",
+"GenericMale02",
+"GenericOptTree",
+"GenericTree",
+"GermanCastle",
+"GermanCotage01",
+"GermanCottageBib1",
+"GermanMuseum",
+"GermanPub01",
+"GermanPub02",
+"GermanPubBib2",
+"GermanTownHall",
+"GermanTownHouse1",
+"GermanTownHouse2",
+"GermanTownHouseBib1",
+"GermanTownHouseBib2",
+"GermanWindMill01",
+"GrassHut01",
+"GrassHut02",
+"GrassHut03",
+"GrassHut04",
+"GrassStrip",
+"GrassStripSnow",
+"Gravel",
+"GravelRoad",
+"GravelRoadSnow",
+"GreatWallBuilding",
+"GreatWallCorner",
+"GreatWallLargeArch",
+"GreatWallMiddle",
+"GreekAmpitheatre",
+"GreekHouse1",
+"GreekHouse2",
+"GreekHouse3",
+"GreekRuin01",
+"GreekRuin02",
+"GreekRuin03",
+"GreekRuin04",
+"GreekShop",
+"GuardTower",
+"HangingPlatform",
+"Haystack",
+"Hedge1",
+"Helipad",
+"HighwaySign01",
+"HighwaySign02",
+"HomelessGuy",
+"HorseDrawnCart",
+"Humvee1",
+"Industrial",
+"IndustrialBuilding01",
+"IndustrialBuilding01Bib",
+"IndustrialBuilding02",
+"IndustrialBuilding02Bib",
+"Infa_ChinaBarracks",
+"Infa_ChinaBunker",
+"Infa_ChinaCommandCenter",
+"Infa_ChinaGattlingCannon",
+"Infa_ChinaInfantryHacker",
+"Infa_ChinaInfantryMiniGunner",
+"Infa_ChinaInfantryTankHunter",
+"Infa_ChinaPowerPlant",
+"Infa_ChinaPropagandaCenter",
+"Infa_ChinaSupplyCenter",
+"Infa_ChinaTankDragon",
+"Infa_ChinaTankECM",
+"Infa_ChinaVehicleDozer",
+"Infa_ChinaVehicleHelix",
+"Infa_ChinaVehicleListeningOutpost",
+"Infa_ChinaVehicleNukeLauncher",
+"Infa_ChinaVehicleTroopCrawler",
+"Infa_ChinaWarFactory",
+"InfernoCannonHulk",
+"InternationalHotel01",
+"IronSectionalDoublewide",
+"IronSectionalDoublewide2",
+"JapaneeseLatern",
+"JunkDealer",
+"JunkDealerStand",
+"KandaharBridge",
+"Lazr_AmericaPatriotBattery",
+"Lazr_AmericaPowerPlant",
+"Lazr_AmericaTankAvenger",
+"Lazr_AmericaTankCrusader",
+"LongTable01",
+"Lumber",
+"MailBox",
+"ManHoleCover",
+"MarketVender01",
+"MarketVender02",
+"MarketVender03",
+"MediumLevelUpCrate",
+"MidEastCathedral02",
+"MilitiaTank",
+"MissleCacheRack",
+"MogadishuArchedHouse",
+"MogadishuDome",
+"MogadishuFemaleCivilian01",
+"MogadishuFemaleCivilian02",
+"MogadishuGarage",
+"MogadishuGarage02",
+"MogadishuHighrise01",
+"MogadishuHighrise02",
+"MogadishuHighrise03",
+"MogadishuHouse01",
+"MogadishuHouse02",
+"MogadishuHouse02Bib",
+"MogadishuHouse03",
+"MogadishuHouse03Bib",
+"MogadishuHouse04",
+"MogadishuHouse04Bib",
+"MogadishuHouse05",
+"MogadishuHouse06",
+"MogadishuHouse07",
+"MogadishuHouse08",
+"MogadishuHouse09",
+"MogadishuHouse10",
+"MogadishuHouse11",
+"MogadishuHouse12",
+"MogadishuHouse13",
+"MogadishuHouse15",
+"MogadishuHouse16",
+"MogadishuHouse17",
+"MogadishuMaleCivilian01",
+"MogadishuMaleCivilian02",
+"MogadishuMaleCivilian03",
+"MogadishuShop01",
+"MogadishuShop02",
+"MogadishuSmallApartment",
+"MogadishuSmallApartmentBib",
+"MogadishuTower04",
+"MogadishuTower04Bib",
+"MogadishuTower05",
+"MogadishuTower05Bib",
+"MogadishuWell",
+"MogodishuHighrise01Bib",
+"MonumentTrainBridge",
+"MonumentTrainBridgeHigh",
+"MoundRubble",
+"MoundSand",
+"MultiplayerBeacon",
+"NatureAnimalShark",
+"NoSymbol",
+"NuclearBunker",
+"NukeBunker01",
+"Nuke_ChinaAirfield",
+"Nuke_ChinaCommandCenter",
+"Nuke_ChinaJetMIG",
+"Nuke_ChinaNuclearMissileLauncher",
+"Nuke_ChinaPowerPlant",
+"Nuke_ChinaSpeakerTower",
+"Nuke_ChinaTankBattleMaster",
+"Nuke_ChinaTankECM",
+"Nuke_ChinaTankOverlord",
+"Nuke_ChinaVehicleHelix",
+"Nuke_ChinaVehicleNukeLauncher",
+"OceanConventionCenter",
+"OilRefinery",
+"OilStorageTank01",
+"OldStreetLamppost",
+"OldWoodenTelephonePoll",
+"OldWoodenWagon",
+"OutHouse",
+"Outhouse01",
+"Outhouse02",
+"Ox",
+"OxPlow",
+"POWPit",
+"ParkBench",
+"ParkGazebo",
+"ParkLinesDiag",
+"ParkPavilion",
+"ParkSpace",
+"ParkingLines",
+"ParkingMeter",
+"Partisan01",
+"Partisan02",
+"Partisan03",
+"PharmaceuticalFactory",
+"PhoneBooth",
+"PhoneBoothRed",
+"PhoneBoothYellow",
+"PicketFence01",
+"PicketFence02",
+"PlanterRound",
+"PlanterSquare",
+"PlaygroundSet",
+"PoisonFieldSmall",
+"PoliceBarracades",
+"PoliceCar",
+"Pump",
+"QuonsetHut01",
+"RRCrossingGate",
+"RRSign",
+"RadiationFieldLarge",
+"RadiationFieldMedium",
+"RadiationFieldSmall",
+"RailTie",
+"Rickshaw",
+"RiverHouse01",
+"RiverHouse02",
+"RoadBarricade01",
+"RoadBarricade02",
+"RoadBarricade03",
+"RoadCone",
+"RockClusterLarge01",
+"RockClusterLargeSnow01",
+"RockClusterMedium01",
+"RockClusterMediumSnow01",
+"RockClusterSmall01",
+"RockClusterSmallSnow01",
+"Rocks1",
+"Rocks10",
+"Rocks1Brown",
+"Rocks2",
+"Rocks2Brown",
+"Rocks3",
+"Rocks3Brown",
+"Rocks4",
+"Rocks5",
+"Rocks6",
+"Rocks7",
+"Rocks8",
+"Rocks9",
+"RocksG01",
+"RocksG02",
+"RocksG03",
+"RocksG04",
+"RocksG05",
+"RocksG06",
+"RocksG07",
+"RocksG08",
+"RocksG09",
+"RocksG10",
+"RocksG11",
+"RocksG12",
+"RocksG13",
+"RocksG14",
+"RocksG15",
+"RocksG16",
+"RocksG17",
+"RocksG18",
+"RocksG19",
+"RopeCoil",
+"RubbleMound",
+"SalvageCrate",
+"SandBagWall01",
+"SandBagWall02",
+"SandBagWallSmall",
+"SandRoad1",
+"SandbagPile01",
+"SandbagPile02",
+"SandbagPile03",
+"SandbagWall",
+"SandbagWallEnd",
+"ScareCrow",
+"Scooter",
+"Scorch",
+"SearchLight",
+"SecretLab",
+"SecretResearchLab",
+"Shack",
+"ShiekLimo",
+"ShippingContainer01",
+"ShippingContainer02",
+"ShippingContainer03",
+"ShippingCrate",
+"Sidewalk",
+"Sidewalk2",
+"Sidewalk3",
+"Sidewalk4",
+"SidewalkCafeSet",
+"SignalLights",
+"SingleWhiteLine",
+"Slide",
+"Slth_GLAArmsDealer",
+"Slth_GLABarracks",
+"Slth_GLABlackMarket",
+"Slth_GLACommandCenter",
+"Slth_GLADemoTrap",
+"Slth_GLAInfantryAngryMobNexus",
+"Slth_GLAInfantryRebel",
+"Slth_GLAInfantryTunnelDefender",
+"Slth_GLAInfantryWorker",
+"Slth_GLAStingerSite",
+"Slth_GLASupplyStash",
+"Slth_GLATankMarauder",
+"Slth_GLATankScorpion",
+"Slth_GLATunnelNetwork",
+"Slth_GLAVehicleQuadCannon",
+"Slth_GLAVehicleRadarVan",
+"Slth_GLAVehicleRocketBuggy",
+"Slth_GLAVehicleScudLauncher",
+"SmallLevelUpCrate",
+"Snowman",
+"SoccerStadiumBleacherEnd",
+"SoccerStadiumEntrance",
+"SoccerStadiumField",
+"SoccerStadiumGoal",
+"SoccerStadiumLight",
+"SoccerStadiumSideBleachers",
+"SovietBuilding",
+"SovietBuildingBib",
+"SovietGovernmentBuildingSmall",
+"SovietRadioBuilding",
+"SovietRadioBuildingBib",
+"SpectreHulk",
+"Sprinkler",
+"StackedBoxes",
+"StanApartment01",
+"StanApartment01Bib",
+"StanApartment02",
+"StanApartment02Bib",
+"StanApartmentSingle01",
+"StanConvenienceStore01",
+"StanConvenienceStore01Bib",
+"StanConvenienceStore02",
+"StanConvenienceStore02Bib",
+"StanGasStation",
+"StanGasStation02",
+"StanHanger01",
+"StanHanger02",
+"StanHotel01",
+"StanHotel01Bib",
+"StanHotel02",
+"StanNewsStand",
+"StanOilTank01",
+"StanOilTank02",
+"StanRestaurant01",
+"StanRestaurant02",
+"StanSchoolhouse02",
+"StanSmallRetail01",
+"StanSmallRetail02",
+"StanSmallRetail03",
+"StanSmallRetail03Bib",
+"StanSovietOffice01",
+"StanSovietOffice02",
+"StanTallTower",
+"StanTallTowerBib",
+"StanTownHall01",
+"StanTownHall02",
+"StanTownHall02Bib",
+"StanTownHall03",
+"StanWatchTowerTall",
+"StanWatchTowerTallBib",
+"StatueAngel",
+"StatueLenin",
+"StatueRoman",
+"StoneArch01",
+"StoneWall01",
+"StoneWall01_Column",
+"StoneWall02",
+"StoneWall03",
+"StoneWall04",
+"StoneWall05",
+"StoneWall06",
+"StoneWall06_Arch",
+"StoneWall06_Corner",
+"StopLight",
+"StreetLamp",
+"StreetLamp02",
+"StreetLamp03",
+"StreetLight03",
+"StreetLight04",
+"StreetSign",
+"StreetSign01",
+"StreetSign02",
+"StreetSign03",
+"StreetSign04",
+"Subway01",
+"SupW_AmericaAirfield",
+"SupW_AmericaCommandCenter",
+"SupW_AmericaCruiseMissileLauncher",
+"SupW_AmericaFireBase",
+"SupW_AmericaInfantryColonelBurton",
+"SupW_AmericaInfantryMissileDefender",
+"SupW_AmericaInfantryPathfinder",
+"SupW_AmericaInfantryRanger",
+"SupW_AmericaJetAurora",
+"SupW_AmericaNuclearMissileLauncher",
+"SupW_AmericaParticleCannonUplink",
+"SupW_AmericaPatriotBattery",
+"SupW_AmericaPowerPlant",
+"SupW_AmericaSupplyCenter",
+"SupW_AmericaTankAvenger",
+"SupW_AmericaTankCrusader",
+"SupW_AmericaTankPaladin",
+"SupW_AmericaVehicleComanche",
+"SupW_AmericaVehicleDozer",
+"SupW_AmericaVehicleHumvee",
+"SupW_AmericaVehicleSentryDrone",
+"SupW_AmericaVehicleTomahawk",
+"SupplyDock",
+"SupplyDropZoneCrate",
+"SupplyPile",
+"SupplyPileSmall",
+"SupplyTruck",
+"SupplyWarehouse",
+"Swing",
+"TallSmokeStack",
+"TallTower02",
+"TallTower02Bib",
+"Tampico",
+"Tank_ChinaCommandCenter",
+"Tank_ChinaNuclearMissileLauncher",
+"Tank_ChinaTankBattleMaster",
+"Tank_ChinaTankDragon",
+"Tank_ChinaTankECM",
+"Tank_ChinaTankEmperor",
+"Tank_ChinaTankGattling",
+"Tank_ChinaVehicleHelix",
+"Tank_ChinaWarFactory",
+"TankerTruck",
+"TechArtilleryPlatform",
+"TechFlakCannonBunker",
+"TechHospital",
+"TechHospitalBib",
+"TechMachinGunBunker",
+"TechOilDerrick",
+"TechOilRefinery",
+"TechOilRefineryMeC",
+"TechReinforcementPad",
+"TechRepairPad",
+"TechRepairbay",
+"TempleOfHeavenFrontHouse",
+"TempleOfHeavenGateHouse",
+"TempleOfHeavenLargeLantern",
+"TempleOfHeavenMainTemple",
+"TempleOfHeavenMonumentBib",
+"TempleOfHeavenSideHouse",
+"TempleOfHeavenSmallLights",
+"Tent",
+"Tent01",
+"Tent02",
+"Tent03",
+"Tent04",
+"TheBomb",
+"ThickLine",
+"TiananmenGate",
+"Tire",
+"Tire02",
+"TireObstacle",
+"TirePile",
+"Tollbooth",
+"Tombs",
+"Tombstones01",
+"Torches",
+"TorturingRack",
+"TourBus",
+"ToxicSupplyTruck",
+"ToxinRepository",
+"Tractor",
+"TractorBackhoe",
+"TractorCombine",
+"TrainCab",
+"TrainCab3",
+"TrainCabUngarrisonable",
+"TrainCar01",
+"TrainCar013",
+"TrainCar02",
+"TrainCar023",
+"TrainCar03",
+"TrainCar033",
+"TrainCar04",
+"TrainCarFlat",
+"TrainCarRocket",
+"TrainCoal",
+"TrainCoal3",
+"TrainCoalOrnament",
+"TrainEngine",
+"TrainEngine3",
+"TrainEngineAlpine",
+"TrainEngineNoCars",
+"TrainEngineVerySlow",
+"TrainRocketTransport",
+"TrainRocketTransportWithRocket",
+"TrainTank",
+"TrainTank3",
+"TrainTankOrnament",
+"TrainTrack",
+"TrainTrack2",
+"TrainTrack3",
+"TrainTunnel",
+"TrashCan01",
+"TrashCan02",
+"TrashCanA",
+"TrashCanB",
+"TrashDumpster",
+"TrashPaper01",
+"TrashPaper02",
+"TrashPaper03",
+"TrashPile01",
+"TrashPile02",
+"TreeBamboo01",
+"TreeBamboo01Snow",
+"TreeBamboo02",
+"TreeBamboo02Snow",
+"TreeBamboo03",
+"TreeBirch01",
+"TreeBirch02",
+"TreeBirch03",
+"TreeBirch04",
+"TreeBirch05",
+"TreeBirch06",
+"TreeBirch07",
+"TreeBonsai01",
+"TreeBonsai01Snow",
+"TreeBonsai02",
+"TreeBonsai02Snow",
+"TreeBurnedStump",
+"TreeCherryBlossom01",
+"TreeCherryBlossom02",
+"TreeCypress01",
+"TreeCypress02",
+"TreeDogwood1",
+"TreeDogwood1Snow",
+"TreeDogwood2",
+"TreeDogwood3",
+"TreeDogwood4",
+"TreeDogwood5",
+"TreeDogwood6",
+"TreeDogwood7",
+"TreeDogwood8",
+"TreeFir01",
+"TreeFir01B",
+"TreeFir01snow",
+"TreeFir02",
+"TreeFir03",
+"TreeFir04",
+"TreeFir05",
+"TreeFir06Snow",
+"TreeFir07Snow",
+"TreeFir08Snow",
+"TreeFir09Snow",
+"TreeFir10Snow",
+"TreeMaple03",
+"TreeMaple03Snow",
+"TreeMaple04",
+"TreeMaple04Snow",
+"TreeMaple05",
+"TreeMaple06",
+"TreeMaple1",
+"TreeMaple2",
+"TreeMapleStump",
+"TreeOak01",
+"TreeOak01Snow",
+"TreeOak02",
+"TreeOak02Snow",
+"TreeOak05",
+"TreeOak06",
+"TreeOak1",
+"TreeOakFall1",
+"TreeOakFall2",
+"TreeOakFall3",
+"TreeOakFall4",
+"TreeOakFall5",
+"TreeOakFall6",
+"TreeOakFall7",
+"TreeOakFall8",
+"TreeOakStump",
+"TreeOrangeTree01",
+"TreePalm03",
+"TreePalm04",
+"TreePalm1",
+"TreePalm1short",
+"TreePalm2",
+"TreePalm2short",
+"TreePine",
+"TreePine2",
+"TreePine3",
+"TreePine3snow",
+"TreePine4",
+"TreePine4snow",
+"TreePine4snow2",
+"TreePine5",
+"TreePine5snow",
+"TreePine5snow2",
+"TreePineSnow",
+"TreePineStump",
+"TreeSpruce",
+"TreeSpruce03",
+"TreeSpruce03Snow",
+"TreeSpruce04",
+"TreeSpruce04Snow",
+"TreeSpruce05",
+"TreeSpruce05Snow",
+"TreeSpruce2",
+"TreeSpruceSnow",
+"TreeSpruceStump",
+"TreeWillow01",
+"TreeWillow02",
+"TreeWillow03",
+"TruckChicken",
+"TruckFarmer",
+"TruckWork",
+"TruckWork2",
+"TsingMaLandmarkBridge",
+"TwoLane",
+"TwoLaneDark",
+"TwoLaneDarkDotted",
+"TwoLaneOld",
+"TwoLaneOld2",
+"TwoLaneOld2Snow",
+"TwoLaneOld3",
+"TwoLaneOld3Snow",
+"UNSoldier",
+"ValveStation",
+"VehicleHanger01",
+"VendingMachine",
+"VinesBrown",
+"VinesGreen",
+"VisionObject",
+"WatchTower03",
+"WaterPlant",
+"WaterSpray",
+"WaterStorageTank01",
+"WaterTower",
+"WaterTower02",
+"WaterfrontWherehouse01",
+"WaterfrontWherehouse02",
+"WaveGuide",
+"WineVat",
+"WoodBeams01",
+"WoodBeams02",
+"WoodTower",
+"WoodWall01",
+"WoodWall02",
+"WoodenSectional",
+"WordCaution",
+"WordStopHere",
+"WordYield"
+]
+}

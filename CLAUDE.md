@@ -1,0 +1,47 @@
+# zerohour_map_builder
+
+Tools to inspect, analyse, render and generate C&C Generals Zero Hour maps, and the
+maps we make with them. Maps are Python scripts in `maps/`: edit the script and
+rebuild, never hand-edit a generated `.map`. Status and next steps: `docs/PLAN.md`.
+
+## Commands
+```
+uv venv .venv --python 3.12 && uv pip install -e '.[dev]'   # setup
+.venv/bin/python maps/pinwheel_river.py          # build -> out/<Name>/<Name>.map + .tga
+.venv/bin/zhmap validate MAP...                  # engine and gameplay faults
+.venv/bin/zhmap info MAP                         # per-player balance
+.venv/bin/zhmap compare MAP...                   # markdown table across maps
+.venv/bin/zhmap render MAP out.png --scale 3     # add --blocked to tint impassable ground
+.venv/bin/python -m pytest -q -n 8               # tests, about 10 s
+```
+After changing a map: build, `validate`, `info`, then render and look at the PNG.
+Reference maps are git-ignored. To fetch them again:
+`scripts/radarvan_capture.py refs/stats map-stats manage-maps`, then `scripts/fetch_refs.py 8`.
+These use the site as a logged-out visitor; the API itself needs a key.
+
+## Layout
+- `zhmap/mapfile.py` format reader/writer (`ZHMap`), `refpack.py` compression
+- `zhmap/analyze.py` passability, distances, supplies; `validate.py`; `render.py`
+- `zhmap/build.py` create maps: `new_map`, `paint`, `add`, `waypoint`, `path`, `area`, `export`
+- `zhmap/data/` facts learned from about 1,200 maps by `scripts/learn_data.py`
+- `scripts/check_pack.py DIR` round-trips every map in a folder; run it after touching `mapfile.py`
+
+## Facts that are easy to get wrong
+- Arrays are `[y, x]`, y points north. World = (index - border) * 10. Height step = 0.625.
+- A cell is a cliff when its corners differ by more than 9.8 units, but the pathfinder
+  uses the **stored** cliff flags. Call `m.pack_cliffs()` after changing heights.
+- Water is a trigger area with a whole-number z; ground below it is impassable. Use 4 points.
+- `new_map` arrays are cells + 1, so `a[::-1, ::-1]` is an exact 180-degree turn for heights.
+  Cell data turns on `a[:-1, :-1]`.
+- Texture order in `new_map` is blend priority: later textures blend over earlier ones.
+- Supplies, tech and buildings need `owner="teamPlyrCivilian"`.
+- Starts are waypoints `Player_1_Start`...; AI players use paths `Center<n>`, `Flank<n>`,
+  `Backdoor<n>` and areas `InnerPerimeter<n>`, `OuterPerimeter<n>`.
+- Only use textures and objects in `data/known.json`; others may not exist in the game.
+- Dock 30,000, pile 11,250, small pile 3,750 (75 per box).
+
+## Related repos
+- `../GeneralsOnlineClient` game source. Format: `WHeightMapEdit.cpp` (`saveToFile`),
+  `WorldHeightMap.cpp`, `SidesList.cpp`, `PolygonTrigger.cpp`. INIs: `assets/Data/INI`.
+  Terrain textures are not included.
+- `../mapparse` Go map parser, a useful second opinion: `mapparse -json MAP`.

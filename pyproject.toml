@@ -6,7 +6,7 @@ requires-python = ">=3.12"
 dependencies = ["numpy", "scipy", "pillow"]
 
 [project.optional-dependencies]
-dev = ["pytest", "playwright"]
+dev = ["pytest", "pytest-xdist", "playwright"]
 
 [project.scripts]
 zhmap = "zhmap.cli:main"

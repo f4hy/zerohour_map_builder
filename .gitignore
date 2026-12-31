@@ -6,3 +6,5 @@ __pycache__/
 refs/maps/
 refs/stats/
 refs/renders/
+*.egg-info/
+out/
